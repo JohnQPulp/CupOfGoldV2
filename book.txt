@@ -1,6 +1,6 @@
 Cup of Gold<br>A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference to History<br>John Steinbeck
 
-## I
+## Chapter I
 
 ### I
 
@@ -188,7 +188,7 @@ But Robert answered her impatiently.
 
 Mother Morgan said, “Nonsense!” and went back to her work. She would dissolve this thing by disbelieving it. Oh, the thousand things she chained to Limbo with her incredulity! For many years she had beaten Robert’s wild thoughts with a heavy phalanx of common sense; her troop simply charged in and overwhelmed him. Always he retired wearily and sat smiling for a time. He was sure to come back to sanity in this case as in others.
 
-------------------------------------------------------------------------
+—
 
 Robert was working the soil about the roots of a rose bush with his strong brown hands. His fingers lifted the black loam and then patted it gently back into place. Now and again he stroked the gray trunk of the bush with the touch of great love. It was as though he smoothed the covers over one about to sleep and touched its arm to be reassured of its safety.
 
@@ -384,7 +384,7 @@ Her mind which had been always a scalpel of reality, her imagination which dealt
 
 He was being baptized in a long white dress. All the water of baptism collected in one big drop and rolled down his blobby nose, and she, in her passion for tidiness, wiped it off with a handkerchief and then wondered if he shouldn’t be baptized again. The young Curate was perspiring and choking over his words. He was lately come to the parish and was only a local boy anyway. He was really too young, she thought, to be trusted with an affair of this importance. Perhaps it wouldn’t take. He might get the words in the wrong order or something. And then﻿—Robert had made a mess of his waistcoat again. He never could get the right button in the right hole to save him. It made him look all wracked to one side. She must go and tell Robert about his waistcoat before people in the church noticed it. Small things like that were surest to cause talk. But could she trust this foolish young Curate not to let the baby fall while she went?
 
-------------------------------------------------------------------------
+—
 
 Supper was over, and aged Gwenliana rose from the table to struggle back to her seat before the fire. Quietly she was slipping back into her friendly future.
 
@@ -466,7 +466,7 @@ Still he went on into the gathering storm until it was armed with sleet which pr
 
 At length, when his hands were blue and his face raw with the wild sleet, he crawled into a lonely, stone barn filled with the summer’s hay. It was warm, there, and quiet after the screaming of the wind in his ears. The hay was sweet with the honey dried in its stems. Henry burrowed into the soft bed and slept.
 
-------------------------------------------------------------------------
+—
 
 It was dark night when he awakened. Half-dreaming, he remembered where he was, and at once the thoughts which he had shut from him the day before thronged back with clamoring, strident voices.
 
@@ -484,7 +484,7 @@ He had been alone before, but never so thoroughly alone, among new things, in a 
 
 The boy’s overstrung nerves snapped, and he ran whimpering from the barn and down the road toward Cardiff.
 
-## II
+## Chapter II
 
 For more than a century Britain had watched with impatience while Spain and Portugal, with the permission of the Pope, divided the New World and patrolled their property to keep out interlopers. It was a bitter thing to England there imprisoned by the sea. But finally Drake had burst the barrier and sailed the forbidden oceans in his little *Golden Hind*. The great red ships of Spain considered Drake only a tiny, stinging fly, an annoying thing to be killed for its buzzing; but when the fly had gutted their floating castles, burned a town or two, and even set a trap for the sacred treasure train across the isthmus, they were forced to alter their conception. The fly was a hornet, a scorpion, a viper, a dragon. They named him El Draque, and a fear of the English grew up in the New World.
 
@@ -670,7 +670,7 @@ And in the nights he lay back quietly while the men talked of wonders seen and i
 
 “Well, three of us came floating ashore on an extra spar, and two of them crazed﻿—poor souls﻿—and wild like cats. I never did be hearing whether any others were saved or not, but I’m thinking not. And that’s the nearest I’ve ever seen with my eyes the things you do be talking of. But they say on clear nights in the Indian Ocean you can be seeing the poor murdered Hindu ghosts chasing the dead da Gama about in the sky. And I have heard that these same Hindus are a very unfruitful people to pick out, and you going in for murder.”
 
-------------------------------------------------------------------------
+—
 
 From the first day, the cook had taken it upon himself to instruct young Henry. The man seemed to crave to give information. It was a wistful instruction, as though he feared every minute to be contradicted. He was a gray man, the cook, with sad brown eyes like a dog’s eyes. There was something of a priest about him, and something of a dull lecturer, and something of a thug. His speech had the university in it, and his unclean habits the black, bitter alleys of London. He was gentle and kind and stealthily insincere. No one would ever give him a chance to prove himself trustworthy, because the whisper seemed to come from him that if it were in the least worthwhile he would be treacherous.
 
@@ -718,7 +718,7 @@ The cook shifted uneasily. “There’s peace between Spain and England,” he s
 
 “Still,” said Henry with a grown finality, “still, I think it could be done, so only a man thought about it and considered it.”
 
-------------------------------------------------------------------------
+—
 
 In a few days they were coming close to land. One morning the pale ghost of a mountain was sitting on the edge of the circle. Logs and branches of trees went floating by now and again, and land birds flew out to them and rested in the rigging.
 
@@ -774,7 +774,7 @@ James Flower was not a hard man, and certainly he was not a very brilliant man. 
 
 His father had been a stolid English curate who wrote stout sermons which were actually published, though very few ever bought them. His mother wrote poetry which was a kind of summary of the sermons. Her verses were appended to the volume of rugged orthodoxy. And both his father and mother had ideas. Both were creators in a small way.
 
-------------------------------------------------------------------------
+—
 
 James Flower had been reared in an atmosphere of﻿—
 
@@ -820,7 +820,7 @@ Henry’s breath still came in little miserable chokes.
 
 “I can show you in the works of Holmaron on the practices of the Inquisition, a dissertation on this very thing you feel. ‘The first time one sees human suffering,’ he says, ‘it is an unnatural thing, because, within one’s experience, placid, comfortable people are the rule. But, after a number of such experiences, the sight of torture becomes a normal thing, and normal humans come to relish it to various extents.’ Remind me to show you the passage sometime; though I must say I have never come to relish the matter.”
 
-------------------------------------------------------------------------
+—
 
 In the evenings of the months that came, the two of them sat in the black depths of the veranda, and James Flower poured his unrelated facts into the ears of young Henry Morgan. The boy listened eagerly, for often the planter spoke of ancient wars and their conduct.
 
@@ -856,7 +856,7 @@ One evening, after Henry had been there a year, he gained the paramount respect 
 
 “I had not thought of it,” said James Flower just a trifle jealously. And that awe he felt for people of ideas went out to Henry. But the planter took great comfort in telling himself that, after all, he was the teacher who had awakened these ideas.
 
-------------------------------------------------------------------------
+—
 
 Two years after Henry had come, the overseer was released by the years from his bondage. He found his freedom too strong a drug for the mind that had been used to outside control. That mind snapped, and fury flooded in on him, so that he went shouting along the roads, striking at every passerby. And in the night his mania became a terrible, frantic thing. He rolled on the ground under his gallows, and bloody foam frothed from his mouth while the slaves looked on in terror. At length he arose, with ragged hair and maniac, flaming eyes. He seized a torch and rushed into the fields. And Henry Morgan shot him dead as he entered the close growing rows of cane.
 
@@ -904,7 +904,7 @@ James Flower raised his eyes from his book and laid his head back in the chair.
 
 “What will be seven hundred pounds? You seem not to pay attention as you used, Henry. Do listen to this paragraph; it is both entertaining and instructive﻿—”
 
-------------------------------------------------------------------------
+—
 
 Henry careened the ship, and when he had scraped and painted her, he named her *Elizabeth* and put to sea. He had what is known as “hands” to a horseman, a warm feeling of the personality of his boat. He must learn the rules of navigation, of course; but even before that something of the spirit of the ship crept into his soul, and part of him went back to her. It was a steadfast love, a steady understanding of the sea. By the thrill of her deck and the smooth touch of the wheel, he knew instinctively how close he could bring her into the wind. He was like a man who, laying his head on his mistress’ breast, reads the flux of her passions in her breathing.
 
@@ -1040,7 +1040,7 @@ Now Henry was dipped in a kind of shame, for in the box under his bed there glis
 
 “No,” he said, “no; I have more payment in your teaching and in the father you have been to me than money could ever equal.” Now he was going, Henry knew that he had grown to love this red-faced, wistful man.
 
-------------------------------------------------------------------------
+—
 
 Strong, glistening blacks pulled at the oars of the canoe, and it went skimming toward an anchored ship, a ship commissioned by the States-General to carry black slaves from Guinea to the islands. James Flower, sitting in the canoe’s stern, was very red and very silent. But as they neared the ship’s side, he lifted up his head and spoke pleadingly to Henry.
 
@@ -1168,7 +1168,7 @@ In the street, Henry walked moodily along. He saw his cousin a short distance ah
 
 He was bitter against these proud relatives who seemed to edge away from him as though he were foul. He could not call them silly, for they had impressed him too deeply. They had succeeded in making him feel alone and helpless and very young.
 
-------------------------------------------------------------------------
+—
 
 The narrow ways of Port Royal were deep with muddy filth, ground to thick liquid by the carts and the numberless bare feet. Port Royal bore the same resemblance to a city as the Palace of the Lieutenant-Governor did to Whitehall. The streets were only narrow alleys lined with dirty wooden houses. And each house had a balcony above the street where people sat and stared at Henry as he passed; stared not with interest, but wearily, as men in sickness watch flies crawling on the ceiling.
 
@@ -1236,7 +1236,7 @@ Grippo still looked into his empty cup, but suddenly he was filled with exciteme
 
 “Give me money,” he cried out. “Quick! give me the money.” Then﻿—“Oloto! Oloto! bring white wine﻿—white wine﻿—for the love of Christ.”
 
-## III
+## Chapter III
 
 There were many glittering reputations along the coast of Darien and among the green Caribbean islands when Henry Morgan came to be a buccaneer. In the wine shops of Tortuga were tales of a thousand fortunes made and spent, of fine ships taken and sunk, of gold and plate dumped on the docks like wood.
 
@@ -1666,7 +1666,7 @@ Old Robert rose to stretch himself. “Ah, well﻿—I must be going now. It tak
 
 And as he went down the path, the hanging harps crooned after him the Sorcerer’s Farewell.
 
-## IV
+## Chapter IV
 
 Panama was a great, lovely city in 1670 when Henry Morgan determined on its destruction; a rich, strong city, and justly called the Cup of Gold. No place in all the raw New World could compare with it in beauty and in wealth.
 
@@ -1704,7 +1704,7 @@ Don Juan Perez de Guzman was Governor of the Cup of Gold﻿—a quiet nobleman w
 
 Thus they lived happily in Panama, going to the green country places when the hot days were in, and returning to the balls and receptions of the town during the rainy season. And this was the Cup of Gold when Henry Morgan determined on its destruction.
 
-------------------------------------------------------------------------
+—
 
 One day the news crept into Panama that the terrible Morgan was coming in conquest. At first there was amused unbelief, but when more messengers came in, the city roused itself to frantic activity. The people rushed to the churches, confessed, kissed relics, and rushed home again. Hundreds of priests marched in procession bearing the Host through the streets. The dark brotherhood fiercely whipped themselves and dragged the heavy cross about for everyone to see. The broken walls went unmended; the rusty cannons were not replaced. Don Juan heard mass after mass, spoke to the frenzied people, and suggested a procession of all the priests in the city.
 
@@ -2574,7 +2574,7 @@ There was rage among the buccaneers. They would give chase; they would run down 
 
 Then there was cursing and violence on the beach. They swore brotherhood in the name of revenge. They planned the horror of the retribution. And they scattered. Some starved; some were tortured by the Indians. The Spaniards caught and strangled some of them, and England virtuously hanged a few.
 
-## V
+## Chapter V
 
 ### I
 
@@ -2630,7 +2630,7 @@ Henry reddened.
 
 “Why, on investigation, I found that she was an heiress. And as I say, she was nice looking, but still﻿—the legend flattered her.”
 
-------------------------------------------------------------------------
+—
 
 Meanwhile, in another room Lady Moddyford was earnestly talking to Elizabeth.
 
