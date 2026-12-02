@@ -1,4 +1,4 @@
-Cup of Gold<br>A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference to History<br>John Steinbeck
+Cup of Gold<br>A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference to History<br>John Steinbeck<e>Steinbeck, the pirate-adventure novelist. Obviously.</e>
 b=title
 
 ## Chapter I
@@ -7,10 +7,10 @@ b=title
 ### I
 
 
-All afternoon the wind sifted out of the black Welsh glens, crying notice that Winter was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice.
+All afternoon the wind sifted out of the black Welsh glens, crying notice that Winter was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, of discontent.<e>"Winter... of discontent": when in doubt, borrow Shakespeare. <book>The Winter of Our Discontent|Twice.</book></e>
 b=wales-valley
 
-It was a sad day, a day of gray unrest, of discontent. The gently moving air seemed to be celebrating the loss of some gay thing with a soft, tender elegy.
+The gently moving air seemed to be celebrating the loss of some gay thing with a soft, tender elegy.
 
 
 But in the pastures great work horses nervously stamped their feet, and all through the country small brown birds, in cliques of four or five, flew twittering from tree to tree and back again, seeking and calling in recruits for their southing.
@@ -31,7 +31,7 @@ Beside the high-road which lined the valley, ran up through a cleft in the hills
 Inside the house a fire was burning on the hearth; an iron kettle hung over the blaze, and a black iron oven hid in the coals which fell about the edges of the flame.
 b=morgan-hearth
 
-The brisk firelight glinted on the tips of long-handled pikes in racks upon the walls, weapons unused in the hundred years since Morgan clamored in Glendowers’ ranks and trembled with rage at the flinty lines of Iolo Goch.
+The brisk firelight glinted on the tips of long-handled pikes in racks upon the walls, weapons unused in the hundred years since Morgan clamored in Glendowers’ ranks and trembled with rage at the flinty lines of Iolo Goch.<e><i>…with Occasional Reference to History <small>(Don't Fact-Check My Math)</small></i></e>
 
 
 The wide brass bindings of a great chest, which stood in a corner, sucked in the light and glowed resplendently.
@@ -46,7 +46,10 @@ Here lay the history of the house, shameful and glorious. But the family was few
 There was Old Robert, for instance, sitting in his high-backed chair, sitting and smiling into the fire. His smile was perplexity and a strange, passive defiance.
 n:robert=Robert Morgan;a:robert=middle
 
-You would have said he sought to make that Fate which was responsible for his being, a little ashamed of itself by smiling at it. Often he wearily considered his existence, ringed around with little defeats which mocked it as street children torment a cripple.
+You would have said he sought to make that Fate which was responsible for his being, a little ashamed of itself by smiling at it.
+
+
+Often he wearily considered his existence, ringed around with little defeats which mocked it as street children torment a cripple.<e>Reconsider cripple analogy.</e>
 
 
 It was strange to Old Robert that he, who knew so much more than his neighbors, who had pondered so endlessly, should be not even a good farmer. Sometimes he imagined he understood too many things ever to do anything well.
@@ -199,11 +202,14 @@ s=none
 “I’m cold, Robert,” his queer, dry voice went on.
 s=dafydd;e:dafydd=weary
 
-“I can’t seem ever to get warm again. But anyway I’m rich,”﻿—as though he hoped these two might balance﻿—
+“I can’t seem ever to get warm again. But anyway I’m rich,”﻿—<e>"anyway"</e>
 m=break,1;m=nospace,1;e:dafydd=unhappy
 
+as though he hoped these two might balance﻿—
+s=;m=break,1;m=nospace,1
+
 “rich along with him they call Pierre le Grand.”
-e:dafydd=smirking
+e:dafydd=smirking;s=dafydd
 
 Young Henry had risen, and now he cried:
 s=none
@@ -241,8 +247,11 @@ She was gone out of the room﻿—gone into pure Time, and that the future.
 Old Robert watched the door close behind his wife, then settled himself with turnings as a dog settles.
 
 
-“Now, Dafydd,” he said, and peered smiling into the fire, while Henry, kneeling on the floor, gazed with awe at this mortal who held the very distances in his palm.
-s=robert;e:robert=sadsmile
+“Now, Dafydd,” he said,
+s=robert;e:robert=sadsmile;m=break,1
+
+and peered smiling into the fire, while Henry, kneeling on the floor, gazed with awe at this mortal who held the very distances in his palm.
+s=
 
 “Well, Robert﻿—it’s about the green jungle I wanted to tell and the brown Indians that live in it, and about him they call Pierre le Grand. But, Robert, there’s something gone out of me like a little winking light.”
 s=dafydd;e:dafydd=contemplative
@@ -337,7 +346,7 @@ s=dafydd;e:dafydd=fearful
 “Then the poor captive man stands in a circle of naked savages while they set light to the fluff. And that Indian that does not be singing while he burns there like a torch, is cursed and called a coward.”
 
 
-“Now, can you imagine any white man doing that?”
+“Now, can you imagine any white man doing that?”<e>It's the 1920s and ironical racism is <i>in</i>. (Also: regular racism.)</e>
 e:dafydd=wary
 
 “But dogs they fear, because the Spaniards hunt them with huge mastiffs when they’re at slave gathering for the mines; and slavery is horrible to them.”
@@ -412,10 +421,10 @@ s=robert;e:robert=unhappy
 “Why, I’ll go, now, as soon as I may,” said Henry; and it seemed that he was the older and Robert a little boy.
 s=henry;e:henry=serious
 
-“Henry, will you do two things for me before you go? Will you be thinking tonight of the long sleeplessness I’ll have because of you, and of how lost my days will be.”
+“Henry, will you do two things for me before you go? Will you be thinking tonight of the long sleeplessness I’ll have because of you, and of how lost my days will be. And will you remember the hours your mother will fret about your underclothing and the state of your religion.”
 s=robert
 
-“And will you remember the hours your mother will fret about your underclothing and the state of your religion. That’s the first thing, Henry; but second, will you go up to old Merlin on the crag-top tomorrow and tell him of your going and listen to his words?”
+“That’s the first thing, Henry; but second, will you go up to old Merlin on the crag-top tomorrow and tell him of your going and listen to his words?”<e><i>The Acts of King Arthur and His Obsessive Fanboy</i> <small>(Steinbeck is the fanboy.)</small></e>
 e:robert=serious
 
 “He is wiser than you or I may ever be. There is a kind of magic he practices which may be a help to you. Will you do these two things, son?”
@@ -511,8 +520,11 @@ s=robert;e:robert=unhappy
 “For whereas he runs about sticking his finger into pot after pot of cold porridge, grandly confident that each one will prove the pottage of his dreaming, I may not open any kettle, for I believe all porridge to be cold.”
 e:robert=contemplative
 
-“And so﻿—I imagine great dishes of purple porridge, drenched with dragon’s milk, sugared with a sweetness only to be envisioned. He tests his dreams Mother, and I﻿—God help me!﻿—am afraid to.”
+“And so﻿—I imagine great dishes of purple porridge, drenched with dragon’s milk, sugared with a sweetness only to be envisioned.”<e>The original ending to <book>Grapes of Wrath</book>.</e>
 e:robert=sadsmile
+
+“He tests his dreams Mother, and I﻿—God help me!﻿—am afraid to.”
+
 
 She was becoming impatient with his talking.
 s=none
@@ -3779,7 +3791,7 @@ A lean French gentleman came into a tavern at Tortuga one night, and when they a
 b=beach-tavern-night
 
 “Bras de Fer,” he said, and no one ever questioned him farther.
-n:bras=Bras de Fer;s=bras;e:bras=serious
+m=dialogue,1
 
 It was never known whether his name was hidden for a shame or a sorrow or a hatred, but all the Coast came to know of him as a great, brave captain.
 s=none
@@ -3788,13 +3800,10 @@ These were men who made phrases to be repeated.
 
 
 “No prey, no pay,” the Exterminator had bawled, and now everyone was saying it.
-n:exterminator=The Exterminator;s=exterminator;e:exterminator=smirking
+m=dialogue,1
 
-When Captain Lawrence, in a small boat, was assailed by two Spanish frigates, he said to his men,
-s=none
-
-“You have too much experience not to be sensible of your danger, and too much courage to fear it.”
-n:lawrence=Captain Lawrence;s=lawrence;e:lawrence=serious
+When Captain Lawrence, in a small boat, was assailed by two Spanish frigates, he said to his men, “You have too much experience not to be sensible of your danger, and too much courage to fear it.”
+m=dialogue,1
 
 This was a fine saying, and on the strength of it his followers captured the two Spanish ships and took them home to Goaves.
 s=none
