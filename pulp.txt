@@ -2,13 +2,13 @@ Cup of Gold<br>A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference 
 b=title;h=thinker-as-speaker
 
 ## Chapter I
-
+b=wales-valley
 
 ### I
 
 
 All afternoon the wind sifted out of the black Welsh glens, crying notice that Winter was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, of discontent.<e>"Winter... of discontent": when in doubt, borrow Shakespeare. <book>The Winter of Our Discontent|Twice.</book></e>
-b=wales-valley
+
 
 The gently moving air seemed to be celebrating the loss of some gay thing with a soft, tender elegy.
 
@@ -20,7 +20,7 @@ A few goats clambered to the tops of high lone rocks and long stared upward with
 
 
 The afternoon passed slowly, procession-like with an end of evening, and on the heels of the evening an excited wind rushed out, rustled in the dry grasses, and fled whimpering across the fields.
-b=wales-valley-night
+
 
 Night drew down like a black cowl, and Holy Winter sent his nuncio to Wales.
 
