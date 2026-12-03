@@ -1,5 +1,5 @@
 Cup of Gold<br>A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference to History<br>John Steinbeck<e>Steinbeck, the pirate-adventure novelist. Obviously.</e>
-b=title
+b=title;h=thinker-as-speaker
 
 ## Chapter I
 
@@ -4463,7 +4463,7 @@ s=none
 t=henry;e:henry=nervous
 
 “You have distinguished yourself in this fight, my friend.”
-s=henry;t=none;e:henry=sadsmile
+t=;s=henry;;e:henry=sadsmile
 
 “I have done what was necessary, sir.”
 s=coeur;x:coeur=hat;e:coeur=serious
@@ -7979,7 +7979,7 @@ s=none
 t=henry;e:henry=happy
 
 “I am sure yours were great, if your modesty would let you admit it,” she was saying demurely.
-s=elizabeth;t=none;e:elizabeth=happy
+t=;s=elizabeth;;e:elizabeth=happy
 
 “Do you know, I used to tremble at the tales they told of you, and hope that you were not in need or trouble.”
 e:elizabeth=nervous
@@ -8189,7 +8189,7 @@ e:henry=contemplative
 e:henry=sadsmile
 
 “Oh, surely I meant marry. What else could you have thought I meant? I am only clumsy and crude about it. I have startled you and hurt you. But, dear Elizabeth, there is no crime or sin about it.”
-s=henry;t=none;e:henry=wary
+t=;s=henry;;e:henry=wary
 
 “Many cousins marry. And we know all about each other, and our family is one. You must marry me, Elizabeth. Truly I love you, Elizabeth.”
 e:henry=serious
@@ -8924,7 +8924,7 @@ t=henry;x:henry=night;e:henry=weary
 e:henry=sadsmile
 
 “Oh, my husband﻿—Oh, Henry, my husband.”
-s=elizabeth;t=none;e:elizabeth=unhappy
+t=;s=elizabeth;;e:elizabeth=unhappy
 
 He turned his head and looked at her curiously, and his gaze went deep into her eyes. Suddenly he was seized with despair.
 s=none
@@ -9041,7 +9041,7 @@ e:henry=unhappy
 e:henry=thinking
 
 “Have you repented your sins, Sir Henry?”
-s=vicar;t=none;e:vicar=serious
+t=;s=vicar;;e:vicar=serious
 
 He realized, then, that he had not been talking at all. It was difficult to talk. His tongue had become lazy and sluggish.
 s=none
