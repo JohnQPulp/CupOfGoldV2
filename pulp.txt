@@ -728,7 +728,7 @@ There was the music of singing in it, the quiet singing of a man working with to
 
 
 The single room was thick carpeted in black, and on the walls were hung harp and spearhead, harp and spearhead all the way around; small Welsh harps and the great bronze leaf spears of the Britons, and these against the unfinished stone.
-b=merlin-room;o=
+
 
 Below these were the all-seeing windows wherefrom you might look out on three valleys and a mighty family of mountains; and lower still, a single bench circled around the room against the wall.
 
@@ -908,7 +908,7 @@ e:merlin=serious
 e:merlin=weary
 
 Dusk was stealing into the mountain creases, filling them with purple mist. The sun cut itself on a sharp hill and bled into the valleys. Long shadows of the peaks crept out into the fields like stalking gray cats.
-b=merlin-room-dusk;s=none
+s=
 
 When Merlin spoke, it was with a little laugh.
 
@@ -947,7 +947,7 @@ s=none
 s=merlin;e:merlin=happy
 
 Henry looked back once as the black silhouette of the house sank behind the crag’s shoulder, but no light had flashed behind the windows. Old Merlin sat there pleading with his harps, and they echoed him jeeringly.
-b=crag-path-night;s=none
+b=crag-path;o=;f:b:crag-path=;s=
 
 The boy quickened his steps down the path. All below was a black lake; and the farm lights stars’ reflections in its deep. The wind had died, leaving a thick silence on the hills.
 
@@ -1057,17 +1057,20 @@ s=henry;e:henry=serious
 “I must go home.”
 
 
-“Indies.” The road-mender sighed with longing.
+“Indies.”
 s=william;e:william=sadsmile
 
-Then he spat in the trail.
+The road-mender sighed with longing. Then he spat in the trail.
 s=none
 
 “Ah, well﻿—I’ll stake it’s all thieves there, too.”
 s=william;e:william=annoyed
 
-The night was very black when Henry came at last to the poor hut where Elizabeth lived. There was a fire in the middle of the floor, he knew, and the smoke drifted up and tried to get out at a small hole in the thatch.
-b=twym-cottage-night;s=none
+The night was very black when Henry came at last to the poor hut where Elizabeth lived.
+b=twym-cottage-night;s=none;f=fade
+
+There was a fire in the middle of the floor, he knew, and the smoke drifted up and tried to get out at a small hole in the thatch.
+
 
 The house had no flooring, but only rushes strewn on the packed ground, and when the family slept they wrapped themselves in sheepskins and lay in a circle with their feet to the fire.
 
@@ -1325,7 +1328,7 @@ s=none
 r=title
 
 All night Old Robert tossed nervously in his bed, and his wife lay motionless beside him. At last, when the darkness was changing to silver gray in the window, she rose quietly.
-b=morgan-bedroom
+b=morgan-hearth
 
 “What? Have you not been sleeping, Mother? And where are you going?”
 s=robert;x:robert=night;e:robert=wary
@@ -1373,7 +1376,7 @@ s=none
 r=title
 
 He had crept from the house in the false dawn, and started briskly walking on the road to Cardiff. There was a frozen, frightened thing in his heart, and a wondering whether he wanted to go at all.
-b=wales-road-dawn
+b=wales-valley
 
 To his mind the fear had argued that if he waited to say goodbye he would not be able to leave the stone house, not even for the Indies.
 
@@ -1421,13 +1424,13 @@ In the late afternoon an army of black clouds drew over the sky. A wind rushed o
 
 
 Still he went on into the gathering storm until it was armed with sleet which pricked his face viciously, and until the cold went piercing through his jacket.
-b=wales-road-storm
+f:b:wales-valley=blur(3px)
 
 There were occasional houses to either side of the road, but Henry would seek shelter and food at none of them. He did not know the customs of this place, nor the prices of things, and his five pounds must be intact when he came at last to Cardiff.
 
 
 At length, when his hands were blue and his face raw with the wild sleet, he crawled into a lonely, stone barn filled with the summer’s hay. It was warm, there, and quiet after the screaming of the wind in his ears.
-b=barn-night
+b=barn-night;f:b:barn-night=blur(3px)
 
 The hay was sweet with the honey dried in its stems. Henry burrowed into the soft bed and slept.
 
@@ -1436,7 +1439,7 @@ The hay was sweet with the honey dried in its stems. Henry burrowed into the sof
 
 
 It was dark night when he awakened. Half-dreaming, he remembered where he was, and at once the thoughts which he had shut from him the day before thronged back with clamoring, strident voices.
-
+;f:b:barn-night=
 
 “You are a fool,” said one.
 t=henry;e:henry=fearful
@@ -1487,10 +1490,10 @@ At last an owl flew in and circled above him, screeching maniacally.
 
 
 The boy’s overstrung nerves snapped, and he ran whimpering from the barn and down the road toward Cardiff.
-
+f:b:barn-night=blur(3px)
 
 ## Chapter II
-r=title
+r=atlantic
 
 For more than a century Britain had watched with impatience while Spain and Portugal, with the permission of the Pope, divided the New World and patrolled their property to keep out interlopers.
 b=atlantic
@@ -1553,7 +1556,7 @@ England was becoming a sea power with her governors and palaces and clerks in th
 
 
 ### I
-r=title
+b=cardiff-street
 
 With breaking day, Henry was in the outskirts of Cardiff, all his terror gone and a new blossoming wonder in him.
 b=cardiff-street
@@ -1562,7 +1565,7 @@ For it was an unbelievable thing, this city of houses, rank on rank﻿—no two 
 
 
 The shops were opening their shutters, putting their goods on display, and Henry stared wide-eyed into every one as he passed.
-b=cardiff-harbor
+
 
 Down a long street he went until he came at last to the docks with their fields of masts like growing wheat, and their clouds and cobwebs of brown rigging in an apparent frenzy of disorder.
 
@@ -1600,7 +1603,10 @@ Seamen on shore leave rubbed their puffed eyes and looked into the sky for weath
 He stepped aside for a line of carts and tumbrels loaded with boxes and bales for the ships, and immediately had to dodge another line coming away, loaded with goods from across the sea.
 
 
-He came at last to a busy inn. “The Three Dogs” it was called, and there they were on the sign looking very like three startled dromedaries. Henry entered and found a large apartment crowded with people.
+He came at last to a busy inn. “The Three Dogs” it was called, and there they were on the sign looking very like three startled dromedaries.
+
+
+Henry entered and found a large apartment crowded with people.
 b=three-dogs
 
 Of a fat man in an apron he asked whether he could get breakfast.
@@ -8879,7 +8885,7 @@ It was disquieting.
 r=title
 
 Sir Henry Morgan lay in an enormous bed; a bed so wide that his body, under the coverlid, seemed a snow-covered mountain range dividing two great plains. From the walls about the room the shiny eyes of his ancestors regarded him.
-b=morgan-bedroom;a:henry=old;a:elizabeth=old;
+b=morgan-death-bedroom;a:henry=old;a:elizabeth=old;
 
 On their faces were smirks which said,
 
@@ -8987,7 +8993,7 @@ s=henry;e:henry=weary
 s=vicar
 
 Suddenly Henry remembered a moment of his childhood. He was being tortured with an earache, and his mother was holding him in her arms. She stroked his wrist with her finger tips.
-f:b:morgan-bedroom=blur(3px);s=none
+f:b:morgan-death-bedroom=blur(3px);s=none
 
 “This is all nonsense,” she was saying. He remembered how she said it.
 m=dialogue,1
@@ -9002,7 +9008,7 @@ It was as though she administered a medicine. In the same tone she would have co
 m=dialogue,1
 
 Henry felt the warm fingers of the Vicar creep to his wrist and begin a stroking movement.
-f:b:morgan-bedroom=
+f:b:morgan-death-bedroom=
 
 “ ‘The Lord is my shepherd. I shall not want,’ ”
 s=henry;m=break,1;e:henry=contemplative
