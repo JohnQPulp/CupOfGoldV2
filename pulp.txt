@@ -461,10 +461,10 @@ e:robert=thinking
 e:robert=sadsmile
 
 ### II
-t=none
+r=title;t=none
 
 Old Robert came in from his rose garden late the next morning and stood in the room where his wife was sweeping. She eyed the good soil on his hands with disapproval.
-f=fade
+b=morgan-hearth
 
 “He’ll be wanting to go now, Mother,” Robert said nervously.
 s=robert;e:robert=nervous
@@ -644,7 +644,7 @@ Old Robert’s hands slipped away slowly to the ground and lay, half-open, on th
 s=none
 
 ### III
-
+r=title
 
 Young Henry turned soon from the road to climb up a broad trail which soared to Crag-top and then over the wild mountains. Its windings could be seen from below until it disappeared into the great cleft.
 b=crag-path
@@ -710,7 +710,7 @@ There was no desire in him for a state or a condition, no picture in his mind of
 
 
 The path broke on a top of solid stone, semispherical like the crown of a hat; and on the peak of its rise was the low, round house of Merlin, all fitted of irregular rough rocks, and a conical roof on it like a candle-snuffer.
-b=merlin-house
+o=merlin-house;f:b:crag-path=blur(5px)
 
 The old man met him at the door before he could knock.
 
@@ -728,7 +728,7 @@ There was the music of singing in it, the quiet singing of a man working with to
 
 
 The single room was thick carpeted in black, and on the walls were hung harp and spearhead, harp and spearhead all the way around; small Welsh harps and the great bronze leaf spears of the Britons, and these against the unfinished stone.
-b=merlin-room
+b=merlin-room;o=
 
 Below these were the all-seeing windows wherefrom you might look out on three valleys and a mighty family of mountains; and lower still, a single bench circled around the room against the wall.
 
@@ -956,10 +956,10 @@ Everywhere the sad, soundless ghosts flitted about their haunting. Henry walked 
 
 
 ### IV
-
+r=title
 
 On the path there in the dark, Henry’s mind went back to the first speech of Merlin. Should he see Elizabeth before he went sailing away?
-
+b=crag-path
 
 He did not like her; sometimes he thought he had discovered hatred for her, and this he nursed and warmed only to feel it grow to a desire to see her.
 
@@ -1085,10 +1085,10 @@ Without thought and without reason he ran away into the dark, gasping and almost
 
 
 ### V
-
+r=title
 
 Old Robert looked up hopefully when the boy came into the room, and then the hope died away and he turned quickly to the fire. But Mother Morgan jumped from her seat and went angrily to Henry.
-b=morgan-hearth;f=fade
+b=morgan-hearth
 
 “What is this foolishness? You going to the Indies!” she demanded.
 s=mother;e:mother=angry
@@ -1322,10 +1322,10 @@ She closed her eyes contentedly and went to dozing.
 s=none
 
 ### VI
-
+r=title
 
 All night Old Robert tossed nervously in his bed, and his wife lay motionless beside him. At last, when the darkness was changing to silver gray in the window, she rose quietly.
-b=morgan-bedroom-dawn;f=fade
+b=morgan-bedroom
 
 “What? Have you not been sleeping, Mother? And where are you going?”
 s=robert;x:robert=night;e:robert=wary
@@ -1370,10 +1370,10 @@ Very softly he stroked the still cheek beside him with his great tender fingers.
 s=none
 
 ### VII
-
+r=title
 
 He had crept from the house in the false dawn, and started briskly walking on the road to Cardiff. There was a frozen, frightened thing in his heart, and a wondering whether he wanted to go at all.
-b=wales-road-dawn;f=fade
+b=wales-road-dawn
 
 To his mind the fear had argued that if he waited to say goodbye he would not be able to leave the stone house, not even for the Indies.
 
@@ -1553,10 +1553,10 @@ England was becoming a sea power with her governors and palaces and clerks in th
 
 
 ### I
-
+r=title
 
 With breaking day, Henry was in the outskirts of Cardiff, all his terror gone and a new blossoming wonder in him.
-b=cardiff-street;f=fade
+b=cardiff-street
 
 For it was an unbelievable thing, this city of houses, rank on rank﻿—no two of them exactly alike﻿—the lines of them stretching out endlessly like an army in the mud. He had never considered such magnitude when people spoke of cities.
 
@@ -1871,10 +1871,10 @@ e:tim=smirking
 e:tim=sadsmile
 
 ### II
-s=none
+s=none;r=title
 
 They were starting for the Indies﻿—the fine, far Indies where boys’ dreams lived. The great sun of the morning lay struggling in gray mist, and on the deck the seamen swarmed like the angry populace of a broken hive.
-b=bristol-deck;f=fade
+b=bristol-deck
 
 There were short orders and sailors leaping up the shrouds to edge along the yards. Circling men were singing the song of the capstan while the anchors rose out of the sea and clung to the sides like brown, dripping moths.
 
@@ -2369,10 +2369,10 @@ And Henry, as he climbed over the side ahead of his new master, felt nothing at 
 
 
 ### III
-
+r=title
 
 So Henry Morgan came to be living in Barbados by authority of a white paper which forced his life and soul and body to kneel before the pleasure of one James Flower, planter.
-b=flower-library;n:flower=James Flower;f=fade
+b=flower-library;n:flower=James Flower
 
 James Flower was not a hard man, and certainly he was not a very brilliant man. His whole life had been a hunger for ideas﻿—any ideas﻿—the creation of them.
 
@@ -2465,7 +2465,7 @@ If a man stated any belief loudly enough he frightened James Flower, for, he sai
 t=flower;e:flower=unhappy
 
 ### IV
-t=none
+t=none;r=title
 
 There were few white men on the great green plantation, and those who did grub there were sullen, tattered wretches, serving for some forgotten felony against the Crown.
 b=plantation
@@ -2738,10 +2738,10 @@ It was not stealing, but only a kind of commission for his success. The little p
 
 
 ### V
-
+r=title
 
 Henry had served three years, and, though he was only eighteen, he was grown and strong. His crisp black hair seemed to curl more tightly to his head, and his mouth, from dealing with the slaves, was more firm than ever.
-b=plantation;a:henry=young;f=fade
+b=plantation;a:henry=young;
 
 He gazed about him and knew that he should be satisfied, but his eyes had never lost the trick of looking out beyond distance and over the edge of the present.
 
@@ -3092,10 +3092,10 @@ s=henry;e:henry=angry
 
 
 ### VI
-s=none
+s=none;r=title
 
 Christmas came to the Hot Tropics, the fourth Christmas of Henry’s servitude. And James Flower brought him a small box done up with colored string.
-b=flower-library;f=fade
+b=flower-library
 
 “It is a gift of the season,” he said, and his eyes sparkled with delight while Henry untied the package.
 s=flower;e:flower=happy
@@ -3260,10 +3260,10 @@ s=henry;e:henry=sadsmile
 s=flower;e:flower=confused
 
 ### VII
-s=none
+s=none;r=title
 
 Henry Morgan came to the English town of Port Royal and left his baggage on the beach while he went looking for his uncle.
-b=portroyal-street;f=fade
+b=portroyal-street
 
 “Do you know where I may find the Lieutenant-Governor?” he asked in the streets.
 s=henry;e:henry=curious
@@ -3887,10 +3887,10 @@ Mansveldt was living and Bras de Fer was an old man when Henry Morgan went saili
 
 
 ### I<e>The real book begins now.</e>
-
+r=title
 
 There was excitement and curiosity in Port Royal when Morgan was fitting out the *Ganymede* for sea. Strange stores and unusual weapons were going into her hold.
-b=portroyal-harbor;f=fade
+b=portroyal-harbor
 
 Drawn on by the quiet confidence of this young man, many sailors volunteered for his crew. The captain found five gunners of reputation in the port and signed them to go with him.
 
@@ -3989,10 +3989,10 @@ He did not try to buy his popularity, and all the Free Brotherhood showered it u
 
 
 ### II
-
+r=title
 
 Ten years of fighting and plundering and burning, and he was thirty. His graying hair seemed to coil more closely to his head.
-b=captain-cabin;a:henry=adult;f=fade
+b=captain-cabin;a:henry=adult
 
 Henry Morgan was successful, the most luck-followed freebooter the world had known, and the men of his profession gave him that admiration he had craved.
 
@@ -4115,10 +4115,10 @@ e:messenger=thinking
 s=henry;e:henry=serious
 
 ### III
-s=none
+s=none;r=title
 
 Through all his life his will had been like an iron weathervane, steadfastly pointing, always, but never long in one direction. The Indies and the sea and pillage and glory all seemed to have failed him.
-b=captain-cabin;f=fade
+b=captain-cabin
 
 He had touched all things and watched them pale and shrivel at his touch. And he was lonely.<e>Lonely as a plunder victim.</e>
 
@@ -4358,10 +4358,10 @@ s=none
 s=henry;e:henry=sadsmile
 
 ### IV
-s=none
+s=none;r=title
 
 The legend of the Red Saint grew in his brain like a powerful vine, and a voice came out of the west to coax and mock, to jeer and cozen Henry Morgan. He forgot the sea and his idling ships.
-
+b=captain-cabin
 
 The buccaneers were penniless from their long inactivity. They lay about the decks and cursed their captain for a dreaming fool. He struggled madly against the folding meshes of his dream and argued with the voice.
 
@@ -4559,10 +4559,10 @@ t=coeur;e:coeur=sadsmile
 e:coeur=unhappy
 
 ### V
-t=none
+t=none;r=title
 
 Sir Edward Morgan led forces against St. Eustatius, and, while the battle raged, a slim, brown Indian slipped up and drove a long knife into his stomach. The Lieutenant-Governor set his lips in a straight, hard line, and crumpled to the ground.
-b=battlefield;f=fade
+b=battlefield
 
 “My white breeches will be ruined,” he thought.
 t=edward;x:edward=hat;e:edward=annoyed
@@ -4640,10 +4640,10 @@ And when she came again, Sir Edward Morgan was dead.
 s=none
 
 ### VI
-
+r=title
 
 Spring had come to Cambria, welling up out of the Indies and out of the hot, dry heart of Africa, and this the fifteenth Spring since Henry went away.
-b=morgan-garden;a:robert=old;f=fade
+b=morgan-garden;a:robert=old;
 
 Old Robert liked to think, and then came curiously to believe, that his son sent the Spring to Cambria out of the tropic places. There was a green fur climbing up the hills, and the trees were testing new, fragile leaves in the winds.
 
@@ -4907,7 +4907,7 @@ b=crag-path;s=none
 r=title
 
 Panama was a great, lovely city in 1670 when Henry Morgan determined on its destruction; a rich, strong city, and justly called the Cup of Gold.<e>Dates and names: wait until halfway through your book to define them.</e>
-b=panama-wide;f=fade
+b=panama-wide
 
 No place in all the raw New World could compare with it in beauty and in wealth.
 
@@ -5156,10 +5156,10 @@ Meanwhile, another mass would not hurt matters.
 
 
 ### I
-
+r=title
 
 While the buccaneers were throwing away the savings of plundered Maracaibo, Henry Morgan plunged deeply into plans for his new conquest. It would require more fighting men than had ever before been assembled.
-b=tortuga-harbor;f=fade
+b=tortuga-harbor;
 
 The messengers of Captain Morgan went out to the four corners of the Spanish Main. His words found their way to Plymouth, and Nieuw Amsterdam. Even to the wooded islands where men lived like apes, went his invitation to the great pillage.
 
@@ -5414,10 +5414,10 @@ e:otherburgundian=contemplative
 e:otherburgundian=smirking
 
 ### II
-s=none
+s=none;r=title
 
 An army of flatboats was floating on the River Chagres, each one taxed to the limit of its buoyancy with the men of the Free Brotherhood.
-b=chagres-river;f=fade
+b=chagres-river;
 
 Frenchmen there were, wearing striped nightcaps and full, loose pantaloons; Frenchmen who had sailed out of St. Malo or Calais one time, and now had no fatherland to sail back to.
 
@@ -5774,7 +5774,7 @@ s=coeur;e:coeur=weary
 e:coeur=smirking
 
 ### III
-s=none
+s=none;r=title
 
 Onward the buccaneers drove themselves toward Panama. They had eaten leather and bitter jungle roots, rodents and snakes and monkeys. Their cheeks were shallow cups under their cheek bones; their eyes glittered with fever.
 
@@ -6122,10 +6122,10 @@ There was a clash of golden service thrown on the pile.
 s=none
 
 ### IV
-
+r=title
 
 A yellow dawn crept out of the little painted hills of Panama and grew bolder as it edged across the plain. The sun flashed up from behind a peak, and its golden rays sought for their city.
-b=panama-audience;f=fade
+b=panama-audience;
 
 But Panama had died, had felt the quick decay of fire in one red night. But then, as the sun is a fickle sphere, the seeking beams found joy in the new thing.
 
@@ -6680,7 +6680,7 @@ He walked away stroking Chico’s head with his forefinger.
 
 
 ### V
-
+r=title
 
 Henry Morgan lifted a golden cup from the heap of loot. It was a lovely, slender chalice with long curved handles and a rim of silver.
 b=panama-audience;f:b:panama-audience=blur(3px)
@@ -7094,10 +7094,10 @@ The men went out of the Hall of Audience grumbling a little.
 s=none
 
 ### VI
-
+r=title
 
 The buccaneers were rioting in Panama. Barrels of wine had been rolled to a large warehouse. The floor had been cleared of its clutter of merchandise, and now a wild dance was in progress.
-b=panama-warehouse;f=fade
+b=panama-warehouse;
 
 Numbers of women were there, women who had gone over to the pirates. They danced and flung about to the shrieking of flutes as though their feet did not sound on the grave of Panama at all.
 
@@ -7376,10 +7376,10 @@ s=ysobel;e:ysobel=sadsmile
 e:ysobel=unhappy
 
 ### VII
-s=none
+s=none;r=title
 
 Henry Morgan stood in the doorway of the Hall of Audience and watched a little troupe of Spaniards ride through the streets toward the palace. The troupe was surrounded on all sides by a mob of buccaneers.
-b=panama-palace;f=fade
+b=panama-palace
 
 First in the line came the messenger, but a changed messenger. Now he was dressed in scarlet silk. The plume of his hat and his sword’s scabbard were white in token of peace.
 
@@ -7664,10 +7664,10 @@ e:henry=serious;t=henry
 e:henry=smirking
 
 ### VIII
-t=none
+t=none;r=title
 
 The buccaneers went out of ruined Panama. They carried all of the treasure with them across the isthmus on the backs of mules. When at last Chagres was reached, they were exhausted; nevertheless, the following day was set for the division of spoils.
-b=chagres-camp;f=fade
+b=chagres-camp
 
 In order that this might be facilitated, the whole of the treasure was stored in one ship, the great galleon which had been commanded by a Duke before the pirates captured it.
 
@@ -7697,10 +7697,10 @@ The Spaniards caught and strangled some of them, and England virtuously hanged a
 r=title
 
 ### I
-
+b=portroyal-harbor
 
 A multifarious population was crowded on the beach at Port Royal. They had come to see the Captain Morgan who had plundered Panama.
-b=portroyal-harbor;f=fade
+b=portroyal-harbor;
 
 Great ladies, dressed in the silken stuffs of China, were there because, after all, Henry Morgan came of a good family﻿—the nephew of the poor dear Lieutenant-Governor who was killed.
 
@@ -8201,10 +8201,10 @@ s=elizabeth;e:elizabeth=happy
 e:elizabeth=upset
 
 ### II
-s=none
+s=none;r=title
 
 King Charles the Second and John Evelyn were sitting in a tiny library. A bright fire crackled on the hearth, throwing its flickerings on the books which lined the walls. On a table beside the two men were bottles and glasses.
-b=royal-library;f=fade
+b=royal-library;
 
 “I knighted him this afternoon,” the King was saying.
 n:charles=King Charles II;s=charles;e:charles=smirking
@@ -8471,10 +8471,10 @@ s=evelyn;e:evelyn=smirking
 s=charles;e:charles=annoyed
 
 ### III
-s=none
+s=none;r=title
 
 Sir Henry Morgan sat on the Judge’s Bench at Port Royal. Before him, on the floor, lay a slab of white sunlight like a blinding tomb. Throughout the room an orchestra of flies sang their symphony of boredom.
-b=portroyal-court;f=fade
+b=portroyal-court;
 
 The droning voices of counsel were only louder instruments against the humming obbligato. Court officials went about sleepily, and the cases moved on.
 
@@ -8876,10 +8876,10 @@ It was disquieting.
 
 
 ### IV
-
+r=title
 
 Sir Henry Morgan lay in an enormous bed; a bed so wide that his body, under the coverlid, seemed a snow-covered mountain range dividing two great plains. From the walls about the room the shiny eyes of his ancestors regarded him.
-b=morgan-bedroom;a:henry=old;a:elizabeth=old;f=fade
+b=morgan-bedroom;a:henry=old;a:elizabeth=old;
 
 On their faces were smirks which said,
 
