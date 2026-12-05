@@ -947,10 +947,10 @@ s=none
 s=merlin;e:merlin=happy
 
 Henry looked back once as the black silhouette of the house sank behind the crag’s shoulder, but no light had flashed behind the windows. Old Merlin sat there pleading with his harps, and they echoed him jeeringly.
-b=crag-path;s=
+;s=
 
 The boy quickened his steps down the path. All below was a black lake; and the farm lights stars’ reflections in its deep. The wind had died, leaving a thick silence on the hills.
-
+b=crag-path
 
 Everywhere the sad, soundless ghosts flitted about their haunting. Henry walked carefully, his eyes on the path which glimmered pale blue before him.
 
@@ -1493,7 +1493,7 @@ The boy’s overstrung nerves snapped, and he ran whimpering from the barn and d
 f:b:barn-night=blur(3px)
 
 ## Chapter II
-r=atlantic
+r=title
 
 For more than a century Britain had watched with impatience while Spain and Portugal, with the permission of the Pope, divided the New World and patrolled their property to keep out interlopers.
 b=atlantic
@@ -1556,7 +1556,7 @@ England was becoming a sea power with her governors and palaces and clerks in th
 
 
 ### I
-b=cardiff-street
+r=title
 
 With breaking day, Henry was in the outskirts of Cardiff, all his terror gone and a new blossoming wonder in him.
 b=cardiff-street
@@ -1748,7 +1748,7 @@ e:tim=happy
 e:tim=sadsmile
 
 Breakfast over, they went into the street, busy with the trade of carters and orange boys and peddling old women.
-b=cardiff-street;s=none
+b=cardiff-street;s=none;f:b:cardiff-street=;f=fade
 
 The town was crying its thousand wares, and it seemed that delicate things from the far, unearthly corners of the world had been brought by the ships and dumped like clods on the dusty counters of Cardiff:
 
