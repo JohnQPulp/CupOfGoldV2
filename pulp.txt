@@ -710,7 +710,7 @@ There was no desire in him for a state or a condition, no picture in his mind of
 
 
 The path broke on a top of solid stone, semispherical like the crown of a hat; and on the peak of its rise was the low, round house of Merlin, all fitted of irregular rough rocks, and a conical roof on it like a candle-snuffer.
-o=merlin-house;f:b:crag-path=blur(5px)
+b=merlin-house
 
 The old man met him at the door before he could knock.
 
@@ -947,7 +947,7 @@ s=none
 s=merlin;e:merlin=happy
 
 Henry looked back once as the black silhouette of the house sank behind the crag’s shoulder, but no light had flashed behind the windows. Old Merlin sat there pleading with his harps, and they echoed him jeeringly.
-b=crag-path;o=;f:b:crag-path=;s=
+b=crag-path;s=
 
 The boy quickened his steps down the path. All below was a black lake; and the farm lights stars’ reflections in its deep. The wind had died, leaving a thick silence on the hills.
 
@@ -1760,7 +1760,7 @@ Standing in the streets were barrels and earthen jugs of wine from the banks of 
 
 
 They came again to the docks and the beautiful ships. The smell of tar and sunburned hemp and the sweetness of the sea breathed in to them from off the water.
-b=cardiff-harbor
+
 
 At last, far down the row, Henry saw a great black ship, and *Bristol Girl* painted in letters of gold on her prow. And the town and all the flat hulks became ugly and squalid beside this beauty of the sea.
 
@@ -1781,7 +1781,7 @@ s=none
 s=tim;x:tim=hat;e:tim=excited
 
 Henry stood in the waist while the big seaman walked aft and pulled his cap before a lean skeleton of a man in a worn uniform.
-b=bristol-deck;s=none
+;s=none
 
 “I have a boy,” he said, though Henry could not hear;
 s=tim;e:tim=wary
@@ -1838,7 +1838,7 @@ s=henry
 s=tim;e:tim=happy
 
 They sat in a dusty shop whose walls were lined with bottles of all shapes and volumes, little pudgy flasks to giant demijohns. After a time they sang together, beating out the measures with their hands and smiling foolishly at each other.
-b=cardiff-wineshop;f=fade;s=none
+s=none
 
 But at length the warm wine of Oporto filled the boy with a pleasant sadness. He felt that there were tears coming to his eyes, and he was rather glad of it.
 
@@ -1904,7 +1904,7 @@ Cornwall was slipping off behind them, league on blue league. Then Land’s End,
 
 
 The sea rose up and snarled at them, while the ship ran before the crying dogs of the wind like a strong, confident stag, ran bravely under courses and spritsail.
-b=bristol-deck-storm
+
 
 The wind howled out of Winter’s home in the north, and the *Bristol Girl* mocked it across its face to the southwest.
 
@@ -2018,7 +2018,7 @@ To his lips came the peculiar, clean swearing of sailors; phrases of filth and b
 
 
 And in the nights he lay back quietly while the men talked of wonders seen and imagined;
-b=bristol-deck-night
+
 
 of mile-long serpents which coiled about ships and crushed and swallowed them, and of turtles so huge that they had trees and streams and whole villages on their backs and only sank once in five hundred years.
 
@@ -2162,7 +2162,7 @@ e:cook=contemplative
 e:cook=thinking
 
 The sun had rushed below the water as they spoke. Far off, one black cloud whipped out tongue after tongue of dazzling lightning, but all the sky save that one spot was silken blue-black, littered with swarm of stars.
-b=bristol-deck-night;s=none
+;s=none
 
 “You promised to speak with me of those same buccaneers,” Henry begged;
 s=henry;e:henry=excited
@@ -2252,7 +2252,7 @@ For months and years they seemed to slip onward, but there was no impatience in 
 
 
 One day there was a little island floating in the sea, shaped like a haycock and green as the first spears of barley. It was thickly covered with a tangling, fierce growth, vines and creepers and a few dark trees.
-b=barbados-harbor
+
 
 Henry saw it with eyes that looked out on enchantment. They passed that island, and another and another, until, at last, in the blackness of a tropic early morning, the ship came in to Barbados.
 
@@ -2273,7 +2273,7 @@ Shining black men sang rich cadenced chants as they pulled at the oars, and Henr
 
 
 Tim was standing near, looking crestfallen and sad. At length he came and stood in front of Henry.
-b=bristol-deck
+
 
 “It’s grieving me to be hurting a fine boy that bought my breakfast,” he said.
 s=tim;e:tim=unhappy
