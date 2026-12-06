@@ -2843,7 +2843,7 @@ They hoped that of his favor they might receive more food or a jug of rum as a g
 
 
 Once, in the slave dock at Port Royal, he found Paulette and bought her for a servant in the house. She was lithe, yet rounded; fierce and gentle in a moment.
-b=portroyal-harbor;f=fade
+
 
 Poor little slave of the jumbled bloods, she was Spanish and Carib and Negro and French. The heritage of this ragbag ancestry was hair like a cataract of black water, eyes as blue as the sea, set in oriental slits, and a golden, golden skin.<e>Define "oriental" here.</e>
 
@@ -2855,13 +2855,13 @@ She was a Christian, but she worshiped wood spirits and sang low chants in honor
 
 
 Henry thought of her as a delicate machine perfectly made for pleasure, a sexual contraption.<e>"sexual contraption"</e>
-b=paulette-hut-night
+
 
 She was like those tall, cool women of the night who ride with the wings of sleep﻿—soulless bodies﻿—bodies of passionate dreams.
 
 
 He built for her a tiny, vine-clad house roofed with banana leaves and there he played at love.
-
+b=paulette-hut-night
 
 At first Paulette was only grateful to him for bringing her to a lazy, easy life, with comfort and days of little toil, but later she fell frenziedly in love with him.
 
@@ -2960,7 +2960,7 @@ Paulette would have her whipped on the cross.
 
 
 While Henry was away a trading ship came into port, and Paulette went to the beach to see the things she brought and to watch the wind-brown sailors come ashore.
-b=barbados-harbor;f=fade
+b=caribbean;f=fade
 
 And one of them, a great, broad Irishman, laden with black rum, pursued and captured her against a pile of boxes. Strong and quick, she struggled to elude him, but he held her tightly, swaying though he was.
 
@@ -3224,7 +3224,7 @@ s=none
 
 
 Strong, glistening blacks pulled at the oars of the canoe, and it went skimming toward an anchored ship, a ship commissioned by the States-General to carry black slaves from Guinea to the islands.
-b=barbados-harbor;f=fade
+b=caribbean;f=fade
 
 James Flower, sitting in the canoe’s stern, was very red and very silent. But as they neared the ship’s side, he lifted up his head and spoke pleadingly to Henry.
 
@@ -3278,7 +3278,7 @@ s=henry;e:henry=curious
 n:passerby=A Passerby;s=passerby;x:passerby=hat;e:passerby=neutral
 
 His palace﻿—it was like a British gentleman become an official far from home. It was like the man Robert Morgan had described. His letters dated from the Palace of the Lieutenant-Governor.
-b=governor-palace;s=none
+;s=none
 
 Henry found the palace, a low grubby house with walls of whitewashed mud and a roof of red tiles badly molded.
 
@@ -3602,7 +3602,7 @@ s=dawes;e:dawes=excited
 e:dawes=happy
 
 Henry walked onward in despair. In the harbor a number of ships were lying at anchor. He approached a sailor sitting in the sand.
-b=portroyal-harbor;s=none
+b=portroyal-street;s=none
 
 “That one’s fast,” he said, to open the acquaintance.
 s=henry;e:henry=contemplative
@@ -3716,7 +3716,7 @@ s=grippo;e:grippo=smirking
 r=title
 
 There were many glittering reputations along the coast of Darien and among the green Caribbean islands when Henry Morgan came to be a buccaneer.
-b=caribbean
+b=reputation
 
 In the wine shops of Tortuga were tales of a thousand fortunes made and spent, of fine ships taken and sunk, of gold and plate dumped on the docks like wood.
 
@@ -3767,7 +3767,7 @@ There were fine names among the Brotherhood, and exploits to make Henry Morgan s
 
 
 Bartolomeo Portugues there was, who took a great prize. But before he could get away with it, he was captured near Campeche. The gibbet was erected on the shore for his hanging.
-b=action
+
 
 He watched them put it up from his prison aboard ship. And in the night before his execution, he stabbed his guard and swam away, supported by a keg.
 
@@ -3827,7 +3827,7 @@ They built a fire and danced for hours, and then they burned the Frenchman’s b
 
 
 A lean French gentleman came into a tavern at Tortuga one night, and when they asked his name, seized a large rum keg and hurled it from him.
-b=beach-tavern-night
+
 
 “Bras de Fer,” he said, and no one ever questioned him farther.
 m=dialogue,1
@@ -3848,7 +3848,7 @@ This was a fine saying, and on the strength of it his followers captured the two
 s=none
 
 Not all were cruel or even violent men. Some had a curious streak of piety. There was Captain Watling who made it a point to hold divine service every Sabbath, with the whole crew standing uncovered.
-b=caribbean
+
 
 Daniel once shot a sailor for an irreverence.<e>Ctrl+f "Daniel" -> "1 of 1 match"</e>
 
@@ -3896,7 +3896,7 @@ Mansveldt was living and Bras de Fer was an old man when Henry Morgan went saili
 r=title
 
 There was excitement and curiosity in Port Royal when Morgan was fitting out the *Ganymede* for sea. Strange stores and unusual weapons were going into her hold.
-b=portroyal-harbor
+b=portroyal-street
 
 Drawn on by the quiet confidence of this young man, many sailors volunteered for his crew. The captain found five gunners of reputation in the port and signed them to go with him.
 
