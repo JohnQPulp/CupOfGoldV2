@@ -3914,7 +3914,7 @@ When the *Ganymede* dropped her sails and slipped from the harbor, a crowd of id
 
 
 They cruised to the coast of Darien looking for prey, but the sea appeared to be swept clean of Spanish craft. One morning, near the port of Cartagena, they sighted the tall red hull of a trading ship.
-b=buccaneer-deck
+f:b:portroyal-street=blur(3px)
 
 Captain Morgan hid his men. No soul was allowed to show himself. Even the steersman worked in a tiny house, while a dummy wheel swung idly on the deck. Then down on the Spanish boat they bore, and the Spanish crew was overwhelmed.
 
@@ -3923,7 +3923,7 @@ Here came a boat and no man working her. It smacked of witchcraft, or of one of 
 
 
 But when they were close, three masked guns spouted flame; they fired only at one spot, and when they had done, the rudder of the Spanish ship hung in splinters and she floundered about in no control.
-
+b=action
 
 Then Captain Morgan, hanging aft, out of range of her broadside, poured shot into her hull until the flag fluttered down. It was the first prize of his planning.
 
@@ -3935,16 +3935,16 @@ And immediately the air was filled with clay powder pots which landed in the thi
 
 
 When Henry Morgan came at last to Tortuga, four prizes followed in his wake, and he had not lost a man. It was as easy as he had known it would be. Here were four monuments to his planning.
-
+b=tortuga-harbor
 
 One had only to do the unexpected thing quickly. This was the secret of successful war.
 
 
 Mansveldt was in Tortuga when Henry Morgan came, and his little eyes glittered as he looked at this plunder. Soon he sent for this new leader.
-b=tortuga-harbor
+
 
 “You are Captain Morgan who took the four prizes in the harbor?”
-b=captain-cabin;n:mansveldt=Edward Mansveldt;s=mansveldt;e:mansveldt=curious
+n:mansveldt=Edward Mansveldt;s=mansveldt;e:mansveldt=curious
 
 “Yes, sir, I am.”
 s=henry;e:henry=happy
@@ -3986,7 +3986,7 @@ He went up against Puerto Bello and sacked the town. The houses were burned and 
 
 
 For ten years he sailed about the ocean, among the islands and along the green coasts of Tropic America, and his was the greatest name of all who had gone out for plunder.
-b=buccaneer-deck
+b=reputation
 
 The pirates of the world came flocking to his reputation. People cheered him in Tortuga and Goaves. Numberless men volunteered for every expedition.
 
@@ -4007,7 +4007,7 @@ He did not try to buy his popularity, and all the Free Brotherhood showered it u
 r=title
 
 Ten years of fighting and plundering and burning, and he was thirty. His graying hair seemed to coil more closely to his head.
-b=captain-cabin;a:henry=adult
+b=time;a:henry=adult
 
 Henry Morgan was successful, the most luck-followed freebooter the world had known, and the men of his profession gave him that admiration he had craved.
 
@@ -4403,7 +4403,7 @@ s=none
 s=henry;e:henry=excited
 
 His ships flew out to the bay of Maracaibo and the town was frantic in defense.
-b=maracaibo-fort;f=fade;s=none
+b=action;f=fade;s=none
 
 “Run into this bottle harbor! Yes, under the guns!”
 s=henry;x:henry=hat;e:henry=serious
@@ -4439,7 +4439,7 @@ s=none
 s=henry;e:henry=angry
 
 And Maracaibo lay pleading at his feet. Doors were torn from the houses, and the rooms gutted of every movable thing. They herded the women to a church and locked them in. Then the prisoners were brought to Henry Morgan.
-b=maracaibo-ruins;s=none
+;s=none
 
 “Here is an old man, sir. We are sure he has riches, but he has hidden them away and we can never find any.”
 n:buccaneer=A Buccaneer;s=buccaneer;x:buccaneer=hat;e:buccaneer=serious
@@ -4454,7 +4454,7 @@ s=none
 s=henry;e:henry=serious
 
 A fleet of Spanish ships came sailing to the rescue.<e>"sailing to the rescue"</e>
-b=buccaneer-deck;s=none
+s=none
 
 “A Spanish squadron coming? We will fight them! No, no; we shall run from them if we can get away. Our hulls lag in the water with their weight of gold. Kill the prisoners!”
 s=henry;e:henry=wary
@@ -4463,7 +4463,7 @@ s=henry;e:henry=wary
 s=none
 
 And Captain Morgan sailed from broken Maracaibo. Two hundred and fifty thousand pieces of eight were in his ships, and rolls of silken stuffs and plates of silver and sacks of spices.
-
+b=captain-cabin
 
 There were golden images from the Cathedral, and vestments crusted with embroidery of pearls. And the city was a fire-swept wreck.
 
@@ -4712,7 +4712,7 @@ Once he had led all comers in the mountain race, but now he climbed a bit, then 
 
 
 Merlin met him at the door before he had time to knock, and Merlin had no more changed than the harps and spearheads hanging to his walls. He seemed to have discarded time like a garment.
-b=merlin-room
+b=merlin-house
 
 Merlin came to Robert with no surprise. It was as though he had known of this slow pilgrimage a thousand years before the day had happened.
 
