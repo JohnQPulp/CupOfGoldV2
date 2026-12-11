@@ -7,11 +7,11 @@ b=wales-valley
 ### I
 
 
-All afternoon the wind sifted out of the black Welsh glens, crying notice that Winter was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, of discontent.<e>"Winter... of discontent": when in doubt, borrow Shakespeare. <book>The Winter of Our Discontent|Twice.</book></e>
-
+All afternoon the wind sifted out of the black Welsh glens, crying notice that <u>Winter</u> was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, <u>of discontent</u>.<e>TODO: quality</e>
+b=wales-valley-richard
 
 The gently moving air seemed to be celebrating the loss of some gay thing with a soft, tender elegy.
-
+b=wales-valley
 
 But in the pastures great work horses nervously stamped their feet, and all through the country small brown birds, in cliques of four or five, flew twittering from tree to tree and back again, seeking and calling in recruits for their southing.
 
@@ -31,7 +31,7 @@ Beside the high-road which lined the valley, ran up through a cleft in the hills
 Inside the house a fire was burning on the hearth; an iron kettle hung over the blaze, and a black iron oven hid in the coals which fell about the edges of the flame.
 b=morgan-hearth
 
-The brisk firelight glinted on the tips of long-handled pikes in racks upon the walls, weapons unused in the hundred years since Morgan clamored in Glendowers’ ranks and trembled with rage at the flinty lines of Iolo Goch.<e><i>…with Occasional Reference to History <small>(Don't Fact-Check The Math)</small></i></e>
+The brisk firelight glinted on the tips of long-handled pikes in racks upon the walls, weapons unused in the hundred years since Morgan clamored in Glendowers’ ranks and trembled with rage at the flinty lines of Iolo Goch.<e>TODO: wikipedia + occasional reference + get out of jail free</e>
 
 
 The wide brass bindings of a great chest, which stood in a corner, sucked in the light and glowed resplendently.
@@ -49,7 +49,7 @@ n:robert=Robert Morgan;a:robert=middle
 You would have said he sought to make that Fate which was responsible for his being, a little ashamed of itself by smiling at it.
 
 
-Often he wearily considered his existence, ringed around with little defeats which mocked it as street children torment a cripple.<e>Reconsider cripple analogy.</e>
+Often he wearily considered his existence, ringed around with little defeats which mocked it as street children torment a cripple.<e>TODO: confused cat</e>
 
 
 It was strange to Old Robert that he, who knew so much more than his neighbors, who had pondered so endlessly, should be not even a good farmer. Sometimes he imagined he understood too many things ever to do anything well.
@@ -202,7 +202,7 @@ s=none
 “I’m cold, Robert,” his queer, dry voice went on.
 s=dafydd;e:dafydd=weary
 
-“I can’t seem ever to get warm again. But anyway I’m rich,”﻿—<e>"anyway"</e>
+“I can’t seem ever to get warm again. But anyway I’m rich,”﻿—<e>TODO: anyway</e>
 m=break,1;m=nospace,1;e:dafydd=unhappy
 
 as though he hoped these two might balance﻿—
@@ -313,7 +313,7 @@ e:dafydd=nervous
 He rolled back his sleeve, and Robert in disgust motioned him to cover the sick white horror which festered on his arm.
 s=none
 
-“It was only a little scratch of an arrow﻿—you could hardly see it; but it’ll be killing me before years, I guess. There’s other things in me, Robert. Even the humans are poisonous, and a song the sailors sing about that.”
+“It was only a little scratch of an arrow﻿—you could hardly see it; but it’ll be killing me before years, I guess. There’s other things in me, Robert. Even the humans are poisonous, and a song the sailors sing about that.”<e>TODO: syphilis</e>
 s=dafydd;e:dafydd=wary
 
 Now young Henry started up excitedly.
@@ -424,7 +424,7 @@ s=henry;e:henry=serious
 “Henry, will you do two things for me before you go? Will you be thinking tonight of the long sleeplessness I’ll have because of you, and of how lost my days will be. And will you remember the hours your mother will fret about your underclothing and the state of your religion.”
 s=robert
 
-“That’s the first thing, Henry; but second, will you go up to old Merlin on the crag-top tomorrow and tell him of your going and listen to his words?”<e><i>The Acts of King Arthur and His Obsessive Fanboy</i> <small>(Steinbeck is the fanboy.)</small></e>
+“That’s the first thing, Henry; but second, will you go up to old Merlin on the crag-top tomorrow and tell him of your going and listen to his words?”<e>TODO: acts of king arthur image</e>
 e:robert=serious
 
 “He is wiser than you or I may ever be. There is a kind of magic he practices which may be a help to you. Will you do these two things, son?”
@@ -520,7 +520,7 @@ s=robert;e:robert=unhappy
 “For whereas he runs about sticking his finger into pot after pot of cold porridge, grandly confident that each one will prove the pottage of his dreaming, I may not open any kettle, for I believe all porridge to be cold.”
 e:robert=contemplative
 
-“And so﻿—I imagine great dishes of purple porridge, drenched with dragon’s milk, sugared with a sweetness only to be envisioned.”<e>The original ending to <book>Grapes of Wrath</book>.</e>
+“And so﻿—I imagine great dishes of purple porridge, drenched with dragon’s milk, sugared with a sweetness only to be envisioned.”<e>TODO: grapes point</e>
 e:robert=sadsmile
 
 “He tests his dreams Mother, and I﻿—God help me!﻿—am afraid to.”
@@ -673,10 +673,10 @@ Then, without known cause, and Merlin a young man, too, he had shut up his song 
 The Crag-top house was round like a low gray tower with windows letting sight on the valley and on the mountains.
 
 
-Some said that it was built by a beleaguered giant, centuries ago, to keep his virgins hidden while they were in that state;
+Some said that it was built by a beleaguered giant, centuries ago, to keep his virgins hidden while they were in that state;<e>TODO: virgin<s>ia</s></e>
 
 
-and others, that King Harold had fled there after Hastings to live out his life ever watching and peering, with his one eye, down the valley and over the mountains for the coming of Normans.
+and others, that King Harold had fled there after Hastings to live out his life ever watching and peering, with his one eye, down the valley and over the mountains for the coming of Normans.<e>todo: arrow</e>
 
 
 Merlin was old now; his hair and long, straight beard were white and soft as spring clouds. There was much about him of an ancient Druid priest with clear, farseeing eyes which watched the stars.
@@ -796,7 +796,7 @@ e:merlin=weary
 “But there is no change here,” young Henry interposed. “Year on top of year are the crops put in and new calves licked by their mothers; year on top of year is a pig slaughtered and the hams smoked.”
 s=henry;e:henry=annoyed
 
-“Spring comes surely, but nothing happens.”<e>The winter of our nothing-ever-happens.</e>
+“Spring comes surely, but nothing happens.”<e>TODO: nothing</e>
 
 
 “True enough, blind boy; and I see that we are talking of different things.”
@@ -856,7 +856,7 @@ e:henry=wary
 “Oh, the fool!” cried Merlin in disgust.
 s=merlin;e:merlin=angry
 
-“The fool breaking these things! And he offers instead a story to the world by twelve collaborators with rather slovenly convictions in some matters. Why must you go boy?”
+“The fool breaking these things! And he offers instead a story to the world by twelve collaborators with rather slovenly convictions in some matters. Why must you go boy?”<e>todo: apostles</e>
 e:merlin=annoyed
 
 “Do you not see that the enemies of Cambria fight no more with the sword, but with little pointed tongues?”
@@ -883,7 +883,7 @@ s=merlin;e:merlin=contemplative
 “You are a little boy. You want the moon to drink from as a golden cup; and so, it is very likely that you will become a great man﻿—if only you remain a little child.”
 e:merlin=thinking
 
-“All the world’s great have been little boys who wanted the moon; running and climbing, they sometimes caught a firefly.”<e>Or a Donna Reed.</e>
+“All the world’s great have been little boys who wanted the moon; running and climbing, they sometimes caught a firefly.”<e>TODO: lasso</e>
 e:merlin=contemplative
 
 “But if one grow to a man’s mind, that mind must see that it cannot have the moon and would not want it if it could﻿—and so, it catches no fireflies.”
@@ -964,7 +964,7 @@ b=crag-path
 He did not like her; sometimes he thought he had discovered hatred for her, and this he nursed and warmed only to feel it grow to a desire to see her.
 
 
-She was a thing of mystery. All girls and women hoarded something they never spoke of.<e>"Milk." —Steinbeck</e>
+She was a thing of mystery. All girls and women hoarded something they never spoke of.<e>TODO: milk</e>
 
 
 His mother had terrific secrets about biscuits, and cried, sometimes, for no known reason.
@@ -988,7 +988,10 @@ A time ago they had gone together to swim in the river, and she had been unconsc
 Her new character frightened and embarrassed Henry.
 
 
-Sometimes he dreamed of her, and waked in agony lest she should ever know his dream. And sometimes it was a strange, shadowy composite of Elizabeth and his mother that came to him in the night. After such a dream, the day brought loathing of himself and her.
+Sometimes he dreamed of her, and waked in agony lest she should ever know his dream.
+
+
+And sometimes it was a strange, shadowy composite of Elizabeth and his mother that came to him in the night. After such a dream, the day brought loathing of himself and her.<e>TODO: freud</e>
 
 
 He considered himself an unnatural monster and her a kind of succubus incarnate.<e>Self-insert btw.</e>
@@ -1048,7 +1051,7 @@ e:william=annoyed
 “What chance have I or you, say, with all the fine, soft places taken up by robbers?”
 
 
-“And can you tell me the thieving price of an egg at London?”<e>Cromwell "I Did That!" sticker.</e>
+“And can you tell me the thieving price of an egg at London?”<e>TODO: cromwell</e>
 e:william=upset
 
 “I must take this road now,” said Henry.
@@ -1528,7 +1531,7 @@ Younger sons, spendthrifts, ruined gentlemen sailed out for the Indies. It was a
 The king had only to grant him land in the Indies and then express the desire that he live on his property and cultivate the rich soil there for the good of the English crown.
 
 
-The outsailing ships were crowded with colonists; gamblers, touts, pimps, dissenters, papists﻿—all to own the land, and none to work it.<e>All the animals come out at sea.</e>
+The outsailing ships were crowded with colonists; gamblers, touts, pimps, dissenters, papists﻿—all to own the land, and none to work it.<e>TODO: taxi</e>
 
 
 The slave ships of Portugal and the Netherlands could not move black flesh from Africa fast enough to supply the increasing demands of those who clamored for workers.
@@ -1648,10 +1651,10 @@ A big hand took his elbow, a hand gloved in calluses; and Henry looked down into
 “Will you be sitting here, young man, alongside of an honest sailor out of Cork named Tim?”
 n:tim=Tim;s=tim;e:tim=happy
 
-As he spoke he squeezed violently against his neighbor, flinging him sideways and leaving a narrow space on the bench end for the boy.
+As he spoke he squeezed violently against his neighbor, flinging him sideways and leaving a narrow space on the bench end for the boy. There are no men like the Irish for being brutally gentle.
 s=none
 
-There are no men like the Irish for being brutally gentle. And Henry, as he took the seat, did not know that the sailor out of Cork had seen his gold piece.
+And Henry, as he took the seat, did not know that the sailor out of Cork had seen his gold piece.
 
 
 “Thank you,” he said.
@@ -1804,7 +1807,7 @@ s=none
 “He is a strong boy, all right; and good work for you, Tim.”
 s=captain;e:captain=smirking
 
-“You shall have drink money of it and a little extra ration of rum at sea.”<e>"…extra ration of <s>rum</s> Captain Morgan™ Genuine Quality Signature Spiced Rum (Caribbean Rum with Spice and Other Natural Flavors) at sea."</e>
+“You shall have drink money of it and a little extra ration of rum at sea.”<e>TODO: "…extra ration of <s>rum</s> Captain Morgan™ Genuine Quality Signature Spiced Rum (Caribbean Rum with Spice and Other Natural Flavors) at sea."</e>
 
 
 “But does he know anything about the arrangement?”
@@ -2050,7 +2053,7 @@ e:tim=wary
 “Well, anyway, as I’m telling you, one morning there was a little barque to the starboard, and we wetting sail to run her down; and so we did, too. Spanish, she was, and little enough in her but salt and green hides.”
 e:tim=excited
 
-“But when we turned out the cabin there was a tall, straight woman with black hair to her, and a long white forehead, and the slenderest fingers I ever looked on with my eyes.”<e>The <i>372 Pages</i> superlative.</e>
+“But when we turned out the cabin there was a tall, straight woman with black hair to her, and a long white forehead, and the <u>slenderest fingers</u> I ever looked on with my eyes.”<e>The <i>372 Pages</i> superlative.</e>
 e:tim=contemplative
 
 “So we took her aboard of us and didn’t take the rest. The captain was for leading the woman to the quarter deck alongside of him, when the bo’s’n stepped up.”
@@ -2497,7 +2500,7 @@ The overseer had been one of them, and now that he commanded those who had been 
 James Flower brought Henry to the shore, and something in the boy’s silent misery touched the planter. He had never been able to think of his slaves as men before.
 
 
-He had blindly followed the injunctions of the shrewd elder Cato in dealing with his slaves.<e>"the based elder Cato"</e>
+He had blindly followed the injunctions of the shrewd elder Cato in dealing with his slaves.<e>TODO: cato</e>
 
 
 But here was one who was very obviously a human, and possibly a gentleman. This boy had cried that he didn’t want to be a slave.
@@ -2605,7 +2608,7 @@ s=none
 “The Latin and the Greek!” he cried with enthusiasm.
 s=flower;e:flower=excited
 
-“You shall learn them from me; and the Hebrew, too, if you wish.”<e><book>East of Eden|Timshel</book> learn Hebrew.</e>
+“You shall learn them from me; and the Hebrew, too, if you wish.”<e>TODO: eden</e>
 e:flower=happy
 
 “I want to read the books of war and sailing,” young Henry said.
@@ -2644,10 +2647,10 @@ One evening, after Henry had been there a year, he gained the paramount respect 
 “Have you considered these ancient wars?” Henry asked.
 s=henry;e:henry=thinking
 
-“I have been reading of Alexander and Xenophon and Caesar in their wars. And the thought is on me that battle and tactics﻿—that is, successful tactics﻿—are nothing more than a glorified trickery.”
+“I have been reading of Alexander and Xenophon and Caesar in their wars. And the thought is on me that battle and tactics﻿—that is, successful tactics﻿—are nothing more than a glorified trickery.”<e>TODO: cloth</e>
 
 
-“The force is necessary, and the arms, of course; but the war is really won by the man who sits back, like one cheating at cards, and confounds the enemy with his trickery.”<e>High-IQ analysis.</e>
+“The force is necessary, and the arms, of course; but the war is really won by the man who sits back, like one cheating at cards, and confounds the enemy with his trickery.”
 e:henry=contemplative
 
 “Have you considered that, sir? Anyone who can guess the minds of ordinary generals, as I can guess the minds of the slaves, can win battles. Such a man would have only to shun what was expected of him. Isn’t that the secret of tactics, sir?”
@@ -2755,7 +2758,10 @@ He gazed about him and knew that he should be satisfied, but his eyes had never 
 A little hectoring wish ran through his waking and dreaming like a thin red line. He must get back to the sea and ships. The sea was his mother and his mistress, and the goddess who might command and find him ready and alert for service.
 
 
-Why, his very name, in the ancient Briton tongue, signified one who lived by the sea. Yes, the ships were calling to him cruelly now. His heart sailed out, away from him with every passing merchantman.
+Why, his very name, in the ancient Briton tongue, signified one who lived by the sea.<e>TODO: Morgan/morcant, more you know</e>
+
+
+Yes, the ships were calling to him cruelly now. His heart sailed out, away from him with every passing merchantman.
 
 
 In the big house he had studied and considered what navigation there was in books, and in the plantation’s little sloop he had gone cruising in the near waters.
@@ -2815,7 +2821,7 @@ He must learn the rules of navigation, of course; but even before that something
 By the thrill of her deck and the smooth touch of the wheel, he knew instinctively how close he could bring her into the wind.
 
 
-He was like a man who, laying his head on his mistress’ breast, reads the flux of her passions in her breathing.<e>Elizabeth the ship, Elizabeth the toaster.</e>
+He was like a man who, laying his head on his mistress’ breast, reads the flux of her passions in her breathing.<e>TODO: toaster</e>
 
 
 Now he could have run away from Barbados and gone to plundering in the staunch *Elizabeth*, but there was no need. His hoard was not great enough and he was too young; and in addition, he felt a curious, shamefaced love for James Flower.
@@ -2845,7 +2851,7 @@ They hoped that of his favor they might receive more food or a jug of rum as a g
 Once, in the slave dock at Port Royal, he found Paulette and bought her for a servant in the house. She was lithe, yet rounded; fierce and gentle in a moment.
 
 
-Poor little slave of the jumbled bloods, she was Spanish and Carib and Negro and French. The heritage of this ragbag ancestry was hair like a cataract of black water, eyes as blue as the sea, set in oriental slits, and a golden, golden skin.<e>Define "oriental" here.</e>
+Poor little slave of the jumbled bloods, she was <u>Spanish and Carib and Negro and French</u>. The heritage of this ragbag ancestry was hair like a cataract of black water, eyes as blue as the sea, set in <u>oriental</u> slits, and a golden, golden skin.<e>TODO: confused</e>
 
 
 Hers was a sensuous, passionate beauty﻿—limbs that twinkled like golden flames. Her lips could writhe like slender, twisting serpents or bloom like red flowers. She was a little child, yet old in life.
@@ -2854,7 +2860,7 @@ Hers was a sensuous, passionate beauty﻿—limbs that twinkled like golden flam
 She was a Christian, but she worshiped wood spirits and sang low chants in honor of the Great Snake.
 
 
-Henry thought of her as a delicate machine perfectly made for pleasure, a sexual contraption.<e>"sexual contraption"</e>
+Henry thought of her as a delicate machine perfectly made for pleasure, a <u>sexual contraption</u>.<e>TODO: sus</e>
 
 
 She was like those tall, cool women of the night who ride with the wings of sleep﻿—soulless bodies﻿—bodies of passionate dreams.
@@ -2908,7 +2914,7 @@ As the year went on, the soil of her love thrust up strong vines of choking fear
 She might be forced to kneel in the field rows and dig about the plants with her fingers as the other women did.
 
 
-And then, one day, she would be led to the hut of a great Negro with powerful muscles, and he would bruise her little golden body in his beast’s clutch and make her pregnant of a black child﻿—a strong, black child that could toil and strain in the sun when it was grown.<e>"What an odd thing to say."</e>
+And then, one day, she would be led to the hut of a great Negro with powerful muscles, and he would bruise her little golden body in his beast’s clutch and make her pregnant of a black child﻿—a strong, black child that could toil and strain in the sun when it was grown.<e>TODO: bort</e>
 
 
 This happened to all the other slave women of the island. The half of her mind that was very old shuddered at this thought, and that same old mind knew well that Henry would leave her one day.
@@ -2929,7 +2935,7 @@ And Paulette knew﻿—had she not been told?﻿—that in their homes they lay 
 This was the blessed state she dared to hope for. And her body was not enough, she knew. Often it failed in its soft potency.
 
 
-If she fed him full of love, he did not come again to her bower for a time; and when she refused him to make his passion mount, either he went sullenly away or laughed and flung her roughly on the low, palm couch.<e>"passion mount"</e>
+If she fed him full of love, he did not come again to her bower for a time; and when she refused him to <u>make his passion mount</u>, either he went sullenly away or laughed and flung her roughly on the low, palm couch.<e>TODO: sus</e>
 
 
 She must cast about for some compelling force, some very powerful means to make him marry her.
@@ -3019,7 +3025,7 @@ s=henry;e:henry=happy
 Another cup, and still, persistently﻿—
 s=none;m=break,1;m=nospace,1
 
-“Are you so sure you love Paulette?”<e>1929's interminable-dialogue novels: <i>Cup of Gold</i> and <book>A Farewell to Arms</book>. One at least has a fun premise, and the other is by Steinbeck.</e>
+“Are you so sure you love Paulette?”<e>TODO: 1929 *farewell to arms* / *cup of gold* handshake</e>
 s=paulette;e:paulette=nervous
 
 “Paulette is a little star hanging to my breast by a silver chain.”
@@ -3115,7 +3121,7 @@ s=flower;e:flower=excited
 “Now you are my son, whom I have taught strange knowledges﻿—and I shall teach you more, far more.”
 e:flower=happy
 
-“We will live here always and talk together in the evenings.”<e>"Whenever Henry's not on-screen…"</e>
+“We will live here always and talk together in the evenings.”<e>TODO: poochie</e>
 
 
 Henry raised his head.
@@ -3625,8 +3631,11 @@ s=harborsailor
 “Which is his ship?” Henry asked.
 s=henry;e:henry=curious
 
-“Why, there she is. They call her *Ganymede*. They tell that Grippo stole her in Saint Malo when her crew was drunk. He and nine others tumbled the poor stiff wretches overside and made off with the ship for the Indies.”
+“Why, there she is. They call her *Ganymede*.”<e>TODO: ganymede cup-bearer</e>
 s=harborsailor;e:harborsailor=contemplative
+
+“They tell that Grippo stole her in Saint Malo when her crew was drunk. He and nine others tumbled the poor stiff wretches overside and made off with the ship for the Indies.”
+
 
 “Yes, she’s a good craft, but Grippo is no master. A wonder it is that he’s not wrecked her before now. Take Mansveldt; there’s a master for you﻿—a real master. But Mansveldt is in Tortuga.”
 e:harborsailor=thinking
@@ -3748,7 +3757,7 @@ France had the good of her wayward children at heart, for she sent out twelve hu
 The whole twelve hundred turned to a business more profitable than wifehood immediately they landed, but France could not help that.
 
 
-They had got their name, these buccaneers, of a time when they were nothing more than cattle-hunters. There was a way of smoking meat by burning small bits of fat and flesh in the fire. This made the meat more savory than usual. It was called the “boucan” process, and from it the pirates were named.<e>h/t wikipedia.org</e>
+They had got their name, these buccaneers, of a time when they were nothing more than cattle-hunters. There was a way of smoking meat by burning small bits of fat and flesh in the fire. This made the meat more savory than usual. It was called the “boucan” process, and from it the pirates were named.<e>TODO: wikipedia copy/paste</e>
 
 
 But after a time these hunters came out of the woods in little, careful groups; then bands formed, and then whole fleets of eight or ten vessels.
@@ -3799,7 +3808,7 @@ He had pulled out tongues, and carved his prisoners to pieces with his sword. Th
 The whisper of his name emptied the villages in his path of every living unit.
 
 
-It was said that the mice fled to the jungle when he came.<e>And men.</e>
+It was said that the mice fled to the jungle when he came.<e>TODO: and men</e>
 
 
 Maracaibo he took, and New Gibraltar, and St. James de Leon. Everywhere he slaughtered men for the fierce love of it.
@@ -3850,7 +3859,7 @@ s=none
 Not all were cruel or even violent men. Some had a curious streak of piety. There was Captain Watling who made it a point to hold divine service every Sabbath, with the whole crew standing uncovered.
 
 
-Daniel once shot a sailor for an irreverence.<e>Ctrl+f "Daniel" -> "1 of 1 match"</e>
+Daniel once shot a sailor for an irreverence.<e>TODO: ctrl+f</e>
 
 
 These buccaneers prayed loudly before battle, and, if they were successful, half of them trooped off to a captured cathedral to sing the Te Deum, while the other half plundered the prize.
@@ -3892,7 +3901,7 @@ These stories and these men were well enough, but they fell short in the large a
 Mansveldt was living and Bras de Fer was an old man when Henry Morgan went sailing with black Grippo in the *Ganymede*.
 
 
-### I<e>The real book begins now.</e>
+### I
 r=title
 
 There was excitement and curiosity in Port Royal when Morgan was fitting out the *Ganymede* for sea. Strange stores and unusual weapons were going into her hold.
@@ -3943,7 +3952,7 @@ s=henry;e:henry=happy
 “And how did you do this thing? The Spanish ships are strongly armed and wary.”
 s=mansveldt
 
-“I did it, sir, with my planning. Many nights have I considered how to do these things. I work with surprise, sir, when other men use only force.”<e>High-IQ "planning" techniques.</e>
+“I did it, sir, with my planning. Many nights have I considered how to do these things. I work with surprise, sir, when other men use only force.”<e>TODO: brain</e>
 s=henry;e:henry=contemplative
 
 Mansveldt regarded him with admiration.
@@ -4291,7 +4300,7 @@ e:coeur=sadsmile
 “And no one has ever seen her that we know of. We do not know certainly that there exists such a woman as the Red Saint in the Cup of Gold. Ah! she has spread the sea with dreams﻿—with longing dreams.”
 e:coeur=contemplative
 
-“I have been thinking, sir, that perhaps, sometime, the Cup of Gold may go the way of Troy town on account of her.”
+“I have been thinking, sir, that perhaps, sometime, the Cup of Gold may go the way of Troy town on account of her.”<e>TODO: homer</e>
 e:coeur=smirking
 
 Henry Morgan had filled the glasses again and again. He was slumped forward in his chair, and a little crooked smile was on his mouth.
@@ -4981,7 +4990,7 @@ But when the peoples of Nicaragua and Peru and Darien had become gangs of whimpe
 These were the merchants, keenly decisive when there was a farm to be wrested by law from its owner, or when the price of food was raised for outland colonists, but fearful and cowardly when steel was rattling about on steel.
 
 
-The merchant class soon dominated all the isthmus.<e>Steinbeck's influences include his time spent in Manhattan.</e>
+The merchant class soon dominated all the isthmus.<e>TODO: """merchant"""</e>
 
 
 Some of the soldiers had died; others grew restless in security and marched away to new, dangerous lands, leaving the battle of foodstuffs and extravagances in the hands of the traders who doled out flour and wine, and gathered, in return, jewels and bars of gold for their coffers.
@@ -5023,7 +5032,7 @@ b=panama-plaza
 While it played, the people strolled about, proving their positions by those to whom they spoke; the merchant aristocracy was very tender in its pride.
 
 
-A man might argue over the price of flour like a Jew in the daytime, but at night, in the Plaza, he bowed stiffly to acquaintances not so rich as he, and imperceptibly fawned on those richer.
+A man might argue over the price of flour like a Jew in the daytime, but at night, in the Plaza, he bowed stiffly to acquaintances not so rich as he, and imperceptibly fawned on those richer.<e>TODO: """merchant"""</e>
 
 
 They had grown soft in their security. The city was considered impregnable. On one side the sea protected it, and there were no foreign ships on the southern ocean anyway; to the landward side were walls and a broad morass which might be flooded in time of danger, making the city a veritable island.
@@ -7039,7 +7048,7 @@ s=henry;e:henry=serious
 The messenger was staggered.
 s=none
 
-“Twenty thous﻿—*viente mil*﻿—”
+“Twenty thous﻿—*viente mil*﻿—”<e>TODO: scan spell check</e>
 s=ransom;e:ransom=surprised
 
 He translated fully to comprehend the enormity of the amount.
@@ -7429,7 +7438,7 @@ s=henry;e:henry=serious
 Then he went to the bags to count the ransom. He made little towers of shining coins and moved the towers about on the floor.
 s=none
 
-Money was bright, he thought.<e>"Please be patient…"</e>
+Money was bright, he thought.<e>TODO: please be patient</e>
 
 
 It could have been cut in no more charming shape, either.
@@ -7771,7 +7780,7 @@ s=henry;x:henry=hat;e:henry=wary
 “Under arrest!” The man laughed.
 n:cavalier=The Cavalier;s=cavalier;x:cavalier=hat;e:cavalier=happy
 
-“No! We couldn’t arrest you if we would.”<e>Groucho?</e>
+“No! We couldn’t arrest you if we would.”<e>TODO: groucho</e>
 
 
 “The mob would tear us to pieces. And if we did succeed in the arrest, they would rip out the stones of the jail with their fingers to free you.”
@@ -8074,7 +8083,7 @@ s=henry;e:henry=serious
 “Did any of them fall in love with you?”
 s=elizabeth;e:elizabeth=wary
 
-“I know I am not delicate, but you are my cousin, and almost my﻿—my brother.”<e>Reconsider belaboring the incest.</e>
+“I know I am not delicate, but you are my cousin, and almost my﻿—my brother.”<e>TODO: sus</e>
 
 
 “Oh, some said they did﻿—but I suspect they wanted my money.”
@@ -8323,7 +8332,7 @@ s=charles;e:charles=smirking
 He motioned a servant to keep Henry’s glass filled.
 s=none
 
-“I have heard of a certain woman in Panama. Tell us about her.”<e>"Whenever Ysobel's not on screen…"</e>
+“I have heard of a certain woman in Panama. Tell us about her.”<e>TODO: poochie</e>
 s=charles;e:charles=curious
 
 Henry drained his glass. His face was becoming flushed.
@@ -8446,7 +8455,7 @@ s=evelyn;e:evelyn=serious
 “You believe that if a man do one thing magnificently, he should be able to do all things equally well.”
 e:evelyn=contemplative
 
-“If a man be eminently successful in creating an endless line of mechanical doodads of some excellence, you conceive him capable of leading armies or maintaining governments.”<e>"doodads"</e>
+“If a man be eminently successful in creating an endless line of mechanical doodads of some excellence, you conceive him capable of leading armies or maintaining governments.”<e>TODO: "doodads" (henry ford)</e>
 
 
 “You think that because you are a good king you should be as good a lover﻿—or vice-versa.”
@@ -8557,7 +8566,7 @@ s=none
 “Charged with harlotry and incontinence, my lord.”
 s=courtguard;e:courtguard=serious
 
-“Incontinence is illegal,” said Sir Henry irritatedly, “but since when have we been punishing people for harlotry?”<e>Womp womp.</e>
+“Incontinence is illegal,” said Sir Henry irritatedly, “but since when have we been punishing people for harlotry?”<e>TODO: drums</e>
 s=henry;e:henry=annoyed
 
 “My lord, the nature of this woman﻿—The public health demands﻿—We thought the case would be understood.”
@@ -9148,7 +9157,7 @@ b=death-grotto;t=none
 He saw with a little surprise that the room had gone. He was lying in an immeasurable dark grotto along the sides of which were rows of thick, squat columns made of some green, glittering crystal.
 
 
-He was still in a reclining position, and the long grotto was sliding past him. Of a sudden, the movement stopped. He was surrounded by strange beings, having the bodies of children, and bulbous, heavy heads, but no faces.<e>Literally <book>2001</book>.</e>
+He was still in a reclining position, and the long grotto was sliding past him. Of a sudden, the movement stopped. He was surrounded by strange beings, having the bodies of children, and bulbous, heavy heads, but no faces.<e>TODO: 2001</e>
 
 
 The flesh where their faces should have been was solid and unbroken. These beings were talking and chattering in dry, raucous voices. Henry was puzzled that they could talk without mouths.
@@ -9260,4 +9269,4 @@ The fire went out of the ember with a dry, hard snap. There was no light anywher
 b=dark;s=none
 
 <e>The End. Now stop trying to make Merlin a thing.</e>
-
+r=end
