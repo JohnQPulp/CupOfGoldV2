@@ -7,7 +7,7 @@ b=wales-valley
 ### I
 
 
-All afternoon the wind sifted out of the black Welsh glens, crying notice that <u>Winter</u> was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, <u>of discontent</u>.<e>TODO: quality</e>
+All afternoon the wind sifted out of the black Welsh glens, crying notice that <u>Winter</u> was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, <u>of discontent</u>.
 b=wales-valley-richard
 
 The gently moving air seemed to be celebrating the loss of some gay thing with a soft, tender elegy.
@@ -31,11 +31,11 @@ Beside the high-road which lined the valley, ran up through a cleft in the hills
 Inside the house a fire was burning on the hearth; an iron kettle hung over the blaze, and a black iron oven hid in the coals which fell about the edges of the flame.
 b=morgan-hearth
 
-The brisk firelight glinted on the tips of long-handled pikes in racks upon the walls, weapons unused in the hundred years since Morgan clamored in Glendowers’ ranks and trembled with rage at the flinty lines of Iolo Goch.<e>TODO: wikipedia + occasional reference + get out of jail free</e>
-
+The brisk firelight glinted on the tips of long-handled pikes in racks upon the walls, weapons unused in <u>the hundred years since</u> Morgan clamored in Glendowers’ ranks and trembled with rage at the flinty lines of <u>Iolo Goch</u>.
+b=morgan-hearth-years
 
 The wide brass bindings of a great chest, which stood in a corner, sucked in the light and glowed resplendently.
-
+b=morgan-hearth
 
 Papers there were in the chest, and parchments, and stiff untanned skins, written in English and Latin and the old Cumric tongue: Morgan was born, Morgan was married, Morgan became a knight, Morgan was hanged.
 
@@ -49,11 +49,11 @@ n:robert=Robert Morgan;a:robert=middle
 You would have said he sought to make that Fate which was responsible for his being, a little ashamed of itself by smiling at it.
 
 
-Often he wearily considered his existence, ringed around with little defeats which mocked it as street children torment a cripple.<e>TODO: confused cat</e>
-
+Often he wearily considered his existence, ringed around with little defeats which mocked it <u>as street children torment a cripple</u>.
+b=morgan-hearth-confused
 
 It was strange to Old Robert that he, who knew so much more than his neighbors, who had pondered so endlessly, should be not even a good farmer. Sometimes he imagined he understood too many things ever to do anything well.
-
+b=morgan-hearth
 
 And so Old Robert sipped the burned ale of his own experimenting and smiled into the fire. His wife would be whispering excuses for him, he knew, and the laborers in the fields removed their hats to Morgan, not to Robert.
 
@@ -202,11 +202,11 @@ s=none
 “I’m cold, Robert,” his queer, dry voice went on.
 s=dafydd;e:dafydd=weary
 
-“I can’t seem ever to get warm again. But anyway I’m rich,”﻿—<e>TODO: anyway</e>
-m=break,1;m=nospace,1;e:dafydd=unhappy
+“I can’t seem ever to get warm again. But anyway I’m rich,”﻿—
+m=break,1;m=nospace,1;e:dafydd=unhappy;b=morgan-hearth-anyway
 
 as though he hoped these two might balance﻿—
-s=;m=break,1;m=nospace,1
+s=;m=break,1;m=nospace,1;b=morgan-hearth
 
 “rich along with him they call Pierre le Grand.”
 e:dafydd=smirking;s=dafydd
