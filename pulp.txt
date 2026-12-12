@@ -6616,8 +6616,11 @@ She did not realize the significance of slavery, nor did she know the iron of He
 He turned about and walked back toward the palace. In the Hall of Audience he threw off his pistols, but the gray rapier remained at his side.
 b=panama-audience
 
-Ysobel was kneeling before a holy picture in her little whitewashed cell when Henry Morgan burst upon her. The dried duenna shrank into a corner at the sight of him, but Ysobel regarded him intently, noted his flushed face, his half-closed, fierce eyes.
+Ysobel was kneeling before a holy picture in her little whitewashed cell when Henry Morgan burst upon her.
 b=panama-cell
+
+The dried duenna shrank into a corner at the sight of him, but Ysobel regarded him intently, noted his flushed face, his half-closed, fierce eyes.
+
 
 She heard his heavy breathing, and with a smile of comprehension rose to her feet. Her laughter rang banteringly as she drew a pin from her bodice and assumed the position of a fencer.
 
@@ -7181,7 +7184,7 @@ One old woman had swallowed a diamond to save it, but the searchers dug for that
 
 
 Now a gray twilight was in the Hall of Audience. All through the day Henry Morgan had been sitting in his tall chair, and the day had changed him. His eyes, those peering eyes which had looked out over a living horizon, were turned inward.
-b=panama-audience-dusk;f=fade
+b=panama-audience
 
 He had been looking at himself, looking perplexedly at Henry Morgan. In the years of his life and of his adventuring, he had believed so completely in his purpose, whatever it may have been at the moment, that he had given the matter little thought.
 
@@ -7199,7 +7202,7 @@ As he sat in the half dark, the wrinkled duenna crept in and stood before him. H
 s=duenna;e:duenna=serious
 
 Henry rose and walked heavily after her toward the cell. A candle was burning before the holy picture on the wall. The Madonna represented was a fat, Spanish peasant, holding a flabby child at which she looked with sad astonishment.
-b=panama-cell-night;s=none
+b=panama-cell;s=none
 
 The priest who painted it meant to put reverence on her face, but he had so little experience with reverence. He had been successful, however, in making it a good portrait of his dull mistress and his child. Four reales, the picture brought him.
 
@@ -7403,7 +7406,7 @@ e:ysobel=unhappy
 s=none;r=title
 
 Henry Morgan stood in the doorway of the Hall of Audience and watched a little troupe of Spaniards ride through the streets toward the palace. The troupe was surrounded on all sides by a mob of buccaneers.
-b=panama-palace
+b=puertobello-room
 
 First in the line came the messenger, but a changed messenger. Now he was dressed in scarlet silk. The plume of his hat and his sword’s scabbard were white in token of peace.
 
@@ -7580,7 +7583,7 @@ The messenger entered from the street. He had drunk deeply, for the removed burd
 s=none
 
 “We must go, Señor,” he announced loudly.
-b=panama-palace;s=ransom;x:ransom=hat,silk
+b=puertobello-room;s=ransom;x:ransom=hat,silk
 
 “The way is long.”
 e:ransom=serious
@@ -7721,10 +7724,10 @@ The Spaniards caught and strangled some of them, and England virtuously hanged a
 r=title
 
 ### I
-b=portroyal-harbor
+b=portroyal-street
 
 A multifarious population was crowded on the beach at Port Royal. They had come to see the Captain Morgan who had plundered Panama.
-b=portroyal-harbor;
+
 
 Great ladies, dressed in the silken stuffs of China, were there because, after all, Henry Morgan came of a good family﻿—the nephew of the poor dear Lieutenant-Governor who was killed.
 
