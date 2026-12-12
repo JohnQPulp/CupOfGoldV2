@@ -7913,7 +7913,7 @@ s=henry;e:henry=thinking
 s=none
 
 Meanwhile, in another room Lady Moddyford was earnestly talking to Elizabeth.
-b=governor-parlor;f=fade
+
 
 “I find I must speak to you as a mother, my dear, a mother who is looking to your future. There is absolutely no doubt that your cousin will look out for you; but would you be happy that way?﻿—just hanging to his purse-strings, I mean?”
 n:ladymoddyford=Lady Moddyford;s=ladymoddyford;e:ladymoddyford=serious
@@ -8230,8 +8230,11 @@ e:elizabeth=upset
 ### II
 s=none;r=title
 
-King Charles the Second and John Evelyn were sitting in a tiny library. A bright fire crackled on the hearth, throwing its flickerings on the books which lined the walls. On a table beside the two men were bottles and glasses.
+King Charles the Second and John Evelyn were sitting in a tiny library.
 b=royal-library;
+
+A bright fire crackled on the hearth, throwing its flickerings on the books which lined the walls. On a table beside the two men were bottles and glasses.
+
 
 “I knighted him this afternoon,” the King was saying.
 n:charles=King Charles II;s=charles;e:charles=smirking
@@ -8500,8 +8503,11 @@ s=charles;e:charles=annoyed
 ### III
 s=none;r=title
 
-Sir Henry Morgan sat on the Judge’s Bench at Port Royal. Before him, on the floor, lay a slab of white sunlight like a blinding tomb. Throughout the room an orchestra of flies sang their symphony of boredom.
+Sir Henry Morgan sat on the Judge’s Bench at Port Royal.
 b=portroyal-court;
+
+Before him, on the floor, lay a slab of white sunlight like a blinding tomb. Throughout the room an orchestra of flies sang their symphony of boredom.
+
 
 The droning voices of counsel were only louder instruments against the humming obbligato. Court officials went about sleepily, and the cases moved on.
 
@@ -8789,7 +8795,7 @@ After they had been led out, Sir Henry sat at his bench and stared at the pearl.
 
 
 He came to the squat, white Palace of the Lieutenant-Governor. It was exactly as Sir Edward had left it. Lady Morgan would not have felt right if a detail had been changed. She met Henry at the door.
-b=governor-palace;n:elizabeth=Elizabeth, Lady Morgan;f=fade
+b=portroyal-street;n:elizabeth=Elizabeth, Lady Morgan;f=fade
 
 “We are to have dinner with the Vaughns. And what am I to do about the coachman? He’s drunk. I’ve told you and told you to lock your closet, but you will not pay attention to me.”
 s=elizabeth;e:elizabeth=annoyed
@@ -8905,13 +8911,10 @@ It was disquieting.
 ### IV
 r=title
 
-Sir Henry Morgan lay in an enormous bed; a bed so wide that his body, under the coverlid, seemed a snow-covered mountain range dividing two great plains. From the walls about the room the shiny eyes of his ancestors regarded him.
+Sir Henry Morgan lay in an enormous bed; a bed so wide that his body, under the coverlid, seemed a snow-covered mountain range dividing two great plains.
 b=morgan-death-bedroom;a:henry=old;a:elizabeth=old;
 
-On their faces were smirks which said,
-
-
-“Ah, yes! A knight, to be sure﻿—but we know how you bought your knighthood.”
+From the walls about the room the shiny eyes of his ancestors regarded him. On their faces were smirks which said, “Ah, yes! A knight, to be sure﻿—but we know how you bought your knighthood.”
 m=dialogue,1
 
 The air in the room was heavy and thick and hot. So always the air seems in a room where a man is about to die.
@@ -9164,7 +9167,7 @@ t=henry;e:henry=contemplative
 e:henry=thinking
 
 A low, sweet tone was flowing into his consciousness; a vibrant, rich organ tone, which filled him, seemed to emanate from his brain, to flood his body, and from it to surge out over the world.
-b=death-grotto;t=none
+;t=none
 
 He saw with a little surprise that the room had gone. He was lying in an immeasurable dark grotto along the sides of which were rows of thick, squat columns made of some green, glittering crystal.
 
