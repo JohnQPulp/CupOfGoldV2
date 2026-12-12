@@ -5027,7 +5027,7 @@ Above all was the north star of discovery, while the Lions and Castles of the tw
 
 
 The center of the Cup of Gold was a broad, paved plaza with a raised stand in the middle where music was played in the evening.
-b=panama-plaza
+
 
 While it played, the people strolled about, proving their positions by those to whom they spoke; the merchant aristocracy was very tender in its pride.
 
@@ -5120,7 +5120,7 @@ s=pedro
 s=citizen;e:citizen=fearful
 
 So the tales grew until the people were half mad. Stories of cruelty in other captured cities were recalled, and the merchants who had shrugged before, turned pale on remembering.
-b=panama-audience;s=none
+;s=none
 
 They could not believe; and yet they must believe, for the pirates were already on their way to Chagres, and their stated purpose was the conquest and pillage of the Cup of Gold.
 
@@ -5513,7 +5513,7 @@ All day they had watched for the plantation and had seen nothing but the green t
 
 
 In the evening, the first boat came abreast of a landing of sticks. A languid coil of smoke rose from behind a planted row of tall trees. With loud cries of joy, the buccaneers leaped from their boats and waded to the shore.
-b=chagres-landing
+
 
 Curses and despair; the buildings were burned and deserted. This little smoke drifted from the black heap of what had been a granary, in which no single grain remained for the men to eat.
 
@@ -5534,7 +5534,7 @@ These were the joys of life, and a fair thing it was if the man were stabbed bef
 
 
 But again the sun arose, a white, fevered ulcer in the sky. There was the river of mad turnings, and along its banks deserted farms, and no food at all.
-b=chagres-river;f=fade
+b=chagres-river
 
 News of this invasion had swept along before them like an appalling message of pestilence. No man or animal remained to greet the buccaneers.
 
@@ -5551,8 +5551,11 @@ The men hunted in the jungle, searched through the trees for any living thing wh
 No unit of life was left save the flying insects. Now and then a snake was caught and roasted, while its captor sullenly guarded his supper. A few mice came into the pirates’ hands, but these were bolted on the spot for fear of thievery.
 
 
-After four days of traveling, the river grew too shallow for the boats. The cannons were brought ashore to be dragged by manpower along a narrow path.
-b=darien-trail;f=fade
+After four days of traveling, the river grew too shallow for the boats.
+f:b:chagres-river=blur(3px)
+
+The cannons were brought ashore to be dragged by manpower along a narrow path.
+b=darien-trail
 
 The buccaneers straggled out in an unkempt column, while ahead of them a swarm of busy Indians, drawing energy from their sanguinary dream, hacked and slashed out the trail through the jungle with their heavy knives.
 
@@ -5792,7 +5795,7 @@ e:coeur=smirking
 s=none;r=title
 
 Onward the buccaneers drove themselves toward Panama. They had eaten leather and bitter jungle roots, rodents and snakes and monkeys. Their cheeks were shallow cups under their cheek bones; their eyes glittered with fever.
-
+b=darien-trail
 
 Now that their enthusiasm was gone, they were dragged onward by the knowledge of their captain’s infallibility. Morgan could not fail because he never had failed.
 
@@ -5806,14 +5809,17 @@ On the eighth morning a scout came to Captain Morgan.
 “The way is blocked, sir. They have thrown up a little earthwork in front of us and mounted cannons.”
 n:scout=The Scout;s=scout;x:scout=hat;e:scout=serious
 
-At a command, the head of the wriggling column swung to the left and began to gnaw its way through thicker underbrush. In the evening they came to the top of a small, round hill, and there below them was Panama laved in the golden light of the western sun.
-s=none
+At a command, the head of the wriggling column swung to the left and began to gnaw its way through thicker underbrush.
+s=
+
+In the evening they came to the top of a small, round hill, and there below them was Panama laved in the golden light of the western sun.
+s=none;b=panama-wide-battle
 
 Each man searched his neighbor’s face to be assured that this was not his own personal hallucination.
 
 
 One pirate moved to the hill’s edge. He stopped still and shouted crazily, and then his companions saw him running down the hill, dragging at his sword as he ran.
-b=panama-plain;f=fade
+
 
 A herd of cattle was feeding in the hollow below them, left there by some blundering Spaniard. In a moment the whole fourteen hundred men were stampeding down the hill.
 
@@ -5825,10 +5831,10 @@ During that night they gorged themselves into unconsciousness.
 
 
 While the dark was down, the pirate scouts were ranging over the plain like werewolves; they slipped to the walls and counted the soldiers before the town.
-b=panama-plain-night
+
 
 And early in the morning, Captain Morgan aroused his men and called them together to give them the orders for the day’s fight. Henry Morgan had come to know the buccaneering soul.
-b=panama-plain;f=fade
+
 
 He lifted out the brains of his men and molded them for battle. He spoke to their fears.
 
@@ -5966,7 +5972,7 @@ The Cup of Gold lay helpless before Henry Morgan.
 
 
 A crowd of shouting men poured through the undefended gate and up the broad street. At crossing alleys, part of the line changed its course, like a river flowing backwards into its tributaries.
-b=panama-street
+
 
 Now and then a party would detach itself from the main body and move on one of the imposing houses. There would be kicks on the door, a rush, and the door would fold inward like the cover of an enormous book.
 
@@ -5987,10 +5993,10 @@ She withdrew her head as though she renounced them for being only men.
 
 
 In the afternoon a fire broke out. Tall flames lanced into the sky. A section caught, a street; half the city was burning.
-b=panama-burning
+
 
 Henry Morgan went to the Palace of the Governor to establish his quarters, and there, in the doorway, stood Don Juan Perez de Guzman, with a naked rapier in his hand.
-b=panama-palace
+
 
 “I am the Governor,” he said brokenly.
 s=guzman;e:guzman=serious
@@ -6038,19 +6044,19 @@ Henry Morgan watched him drunkenly lurching out of the city.
 
 
 The black night came. Nearly all of the city was in flame, a garden of red fire. The tower of the Cathedral crashed down and threw a heaven of sparks into the air.
-b=panama-burning-night
+
 
 Panama was dying in a bed of flame, and the buccaneers were murdering the people in the streets.
 
 
 All night the captain sat in the audience chamber while his men brought in the gathered plunder. They piled golden bars on the floor like cordwood, bars so heavy that two men carried each of them with difficulty.
-b=panama-audience-night;f=fade
+b=panama-audience
 
 There were little stacks of jewels like glittering haycocks, and in a corner the precious vestments of the church were heaped, the stock of a heavenly old clothes market.
 
 
 Henry Morgan sat in a tall chair carved in the likeness of many serpents.
-
+b=panama-audience
 
 “Have you found La Santa Roja?”
 s=henry;x:henry=campaign;e:henry=weary
@@ -6160,8 +6166,11 @@ He was alone in this room, for all the men who had helped to pick the city’s b
 It was a high, long room, walled with panels of polished cedar. The beams of the ceiling were as black and heavy as old iron. It had been a court of justice, a place of wedding feasts, the hall where ambassadors were toasted or murdered.
 
 
-One door opened on the street; the other, a broad, arched opening, let into a lovely garden about which the palace lay curled. In the middle of the garden a little marble whale spouted its steady stream into a pool.
+One door opened on the street;
 
+
+the other, a broad, arched opening, let into a lovely garden about which the palace lay curled. In the middle of the garden a little marble whale spouted its steady stream into a pool.
+b=palace-garden
 
 There were giant plants in red glazed pots, plants with purple leaves and flowers whose petals bore arrow heads or hearts or squares in cardinal. There were shrubs, lined with harsh tracery in the mad colors of the jungle.
 
@@ -6170,7 +6179,7 @@ A monkey no larger than a rabbit picked over the gravel of the path, looking for
 
 
 On one of the stone seats of the garden a woman was sitting. She pulled a yellow flower to bits while she sang fragments of a tender, silly song﻿—
-b=panama-patio;m=break,1;m=nospace,1
+m=break,1;m=nospace,1
 
 “I would pluck the flower of the day for you, my love, where it grows in the dawning.”
 n:ysobel=?;s=ysobel;x:ysobel=mantilla;e:ysobel=happy
@@ -6455,7 +6464,7 @@ s=henry;e:henry=scowling
 e:henry=serious
 
 As she followed him across the garden to her jail, her clear laughter rang out.
-b=panama-cell;s=none
+b=palace-garden;s=none
 
 “Captain Morgan, it has just occurred to me﻿—I have begun to see that a great many different kinds of men make the same kind of husband.”
 s=ysobel;e:ysobel=smirking
@@ -6500,7 +6509,7 @@ The mad, endless rosary cankered in Henry’s brain. At last he seized his rapie
 s=none
 
 The streets about the Governor’s Palace had not been touched by the fire. Captain Morgan walked along the paved way until he came to the ways of ruin. Here blackened walls had spilled their stones into the road.
-b=panama-ruins
+b=puertobello-room
 
 Those houses which had been made of cedar were vanished into the frames of smoking ashes which marked their places. Here and there lay murdered citizens grinning their last agony into the sky.
 
