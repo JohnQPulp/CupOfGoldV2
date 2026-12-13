@@ -7,7 +7,7 @@ b=wales-valley
 ### I
 
 
-All afternoon the wind sifted out of the black Welsh glens, crying notice that <u>Winter</u> was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, <u>of discontent</u>.<d><book>Winter of Our Discontent</book></d>
+All afternoon the wind sifted out of the black Welsh glens, crying notice that <u>Winter</u> was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, <u>of discontent</u>.<d><book>Winter of Our Discontent</book><book>Richard III</book></d>
 b=wales-valley-richard
 
 The gently moving air seemed to be celebrating the loss of some gay thing with a soft, tender elegy.
@@ -1796,7 +1796,7 @@ The hungry master scowled at him.
 s=none
 
 “Is he a strong boy who might be some good in the Islands, Bo’s’n? So many of them die within the month, and there you have trouble the next trip.”
-n:captain=The Master of the Bristol Girl;s=captain;x:captain=hat;e:captain=serious
+n:captain=The Master of the Bristol Girl;s=captain;e:captain=serious
 
 “He is there, behind me, sir. You can see him yourself, standing there﻿—and very well made and close knit he is too.”
 s=tim;e:tim=happy
@@ -4442,7 +4442,7 @@ And Maracaibo lay pleading at his feet. Doors were torn from the houses, and the
 ;s=none
 
 “Here is an old man, sir. We are sure he has riches, but he has hidden them away and we can never find any.”
-n:buccaneer=A Buccaneer;s=buccaneer;x:buccaneer=hat;e:buccaneer=serious
+n:buccaneer1=Buck;s=buccaneer1;e:buccaneer1=serious
 
 “Then put his feet in the fire!﻿—why, he is a brazen fool! Break his arms!﻿—He will not tell? Put the whipcord about his temples!﻿—Oh, kill him! kill him and stop his screaming﻿—Perhaps he had no money﻿—”
 s=henry
@@ -5591,13 +5591,13 @@ Once Coeur de Gris was driven to his knees by the heat, but immediately he rose 
 
 
 “Perhaps we should be resting here,” he said.
-s=henry;x:henry=campaign,hat;e:henry=weary
+s=henry;x:henry=hat;e:henry=weary
 
 “The men are exhausted.”
 
 
 “But no. We must go on and go on,” Coeur de Gris replied.
-s=coeur;x:coeur=campaign,hat;e:coeur=serious
+s=coeur;x:coeur=hat;e:coeur=serious
 
 “If we stop here, the men will only be weaker when we start again.”
 e:coeur=weary
@@ -5903,7 +5903,7 @@ In one moment every sword glanced in the sunlight, then was made to disappear by
 
 
 “Look at them, my friends; look at Rodriguez, my beloved captain. Ah, Rodriguez! is it really I who have taught you these things? Can it be that this is the Rodriguez I held in my arms a little time ago?”
-s=guzman;x:guzman=hat
+s=guzman
 
 “He was a baby then, but now he is a man and a hero. See the line, the sureness, the precision. See Rodriguez with his troop, my friends. How may these beasts of buccaneers overcome horsemen like mine?”
 e:guzman=happy
@@ -5936,7 +5936,7 @@ The Spanish staff had grown frantic. Red and gold uniforms were rushing about in
 
 
 “Turn loose the bulls﻿—the bulls,” he cried, over and over, until the others were shouting it also.
-s=bullofficer;x:bullofficer=hat;e:bullofficer=nervous
+s=bullofficer;e:bullofficer=nervous
 
 The Indians who held the bulls tore out the nose rings and began prodding the great beasts forward with their goads. Slowly the herd moved out across the plain.
 s=none
@@ -6059,10 +6059,10 @@ Henry Morgan sat in a tall chair carved in the likeness of many serpents.
 b=panama-audience
 
 “Have you found La Santa Roja?”
-s=henry;x:henry=campaign;e:henry=weary
+s=henry;x:henry=;e:henry=weary
 
 “No, sir. The women of the town are more like devils.”
-s=buccaneer;e:buccaneer=wary
+n:buccaneer2=Buck II;s=buccaneer2;e:buccaneer2=wary
 
 Prisoners were brought in to be put to the torture with a thumbscrew taken from the Spanish prison.
 s=none
@@ -6095,7 +6095,7 @@ s=none
 s=henry;e:henry=upset
 
 “No one has seen her, sir. The men, except a few, are drunk.”
-s=buccaneer;e:buccaneer=nervous
+s=buccaneer2;e:buccaneer2=nervous
 
 All through the night﻿—With each confession of wealth concealed, the victim was led out by a party of searchers, and soon they would return, bearing cups and silver plates, jewels, and clothing of colored silk.
 s=none
@@ -6110,13 +6110,13 @@ And Captain Morgan, wearily:
 s=henry;e:henry=weary
 
 “We have not found her, sir, but we are seeking and inquiring over the whole city. Perhaps in the daylight, sir﻿—”
-s=buccaneer;e:buccaneer=wary
+s=buccaneer2;e:buccaneer2=wary
 
 “Where is Coeur de Gris?”
 s=henry;e:henry=curious
 
 “I think he is drunk, sir, but﻿—”
-s=buccaneer;e:buccaneer=nervous
+s=buccaneer2;e:buccaneer2=nervous
 
 He looked away from Henry Morgan.
 s=none
@@ -6125,19 +6125,19 @@ s=none
 s=henry;e:henry=angry
 
 “Nothing; I mean nothing at all, sir. It is almost certain that he is drunk. Only it takes such gallons of wine to make him drunk, and perhaps he has found a friend in the meantime.”
-s=buccaneer
+s=buccaneer2
 
 “Did you see him with anyone?”
 s=henry;e:henry=wary
 
 “Yes, sir, I saw him with a woman, and she was drunk. I could swear that Coeur de Gris was drunk, too.”
-s=buccaneer
+s=buccaneer2
 
 “Did you think the woman might have been La Santa Roja?”
 s=henry
 
 “Oh, no, sir; I am sure it was not she. Only one of the women of the town, sir.”
-s=buccaneer;e:buccaneer=wary
+s=buccaneer2;e:buccaneer2=wary
 
 There was a clash of golden service thrown on the pile.
 s=none
@@ -6515,7 +6515,7 @@ Those houses which had been made of cedar were vanished into the frames of smoki
 
 
 “Their faces will be black before the night,” Henry thought.
-t=henry;x:henry=campaign,hat;e:henry=serious
+t=henry;x:henry=hat;e:henry=serious
 
 “I must have them removed or the sickness will come.”
 
@@ -6770,10 +6770,10 @@ A draggled, unkempt figure came through the doorway. It was Coeur de Gris, a red
 f:b:panama-audience=
 
 “We are rich,” he said without enthusiasm.
-s=coeur;x:coeur=campaign;e:coeur=weary
+s=coeur;x:coeur=;e:coeur=weary
 
 “Where have you been, Coeur de Gris?”
-s=henry;x:henry=campaign,scratched;e:henry=wary
+s=henry;x:henry=scratched;e:henry=wary
 
 “Been? Why, I have been drunk. It is good to be drunk after fighting.”
 s=coeur;e:coeur=wary
@@ -6962,10 +6962,10 @@ The lace had been torn from his neck, and a little stream of blood ran from one 
 
 
 “Here is a Spaniard, sir,” the leader said.
-s=buccaneer;e:buccaneer=serious
+n:buccaneer3=Buck III;s=buccaneer3;e:buccaneer3=serious
 
 “He came to the city bearing a white flag. Shall we respect the white flag, sir? He has silver on his saddle. Shall we kill him, sir? Perhaps he is a spy.”
-e:buccaneer=nervous
+e:buccaneer3=nervous
 
 Henry Morgan ignored the speech. Instead he pointed to the body in the chair.
 s=none
@@ -6989,13 +6989,13 @@ s=none
 s=henry
 
 “This Spaniard, sir; what shall we do with him? Shall we kill him?”
-s=buccaneer;e:buccaneer=wary
+s=buccaneer3;e:buccaneer3=wary
 
 “What Spaniard?”
 s=henry;e:henry=confused
 
 “Why, this one before you, sir.”
-s=buccaneer;e:buccaneer=serious
+s=buccaneer3;e:buccaneer3=serious
 
 He shoved the man forward.
 s=none
@@ -7106,13 +7106,13 @@ As they were leaving, one man turned back and let his eyes lovingly caress the t
 s=none
 
 “When is the division to be, sir?”
-s=buccaneer;e:buccaneer=wary
+s=buccaneer3;e:buccaneer3=wary
 
 “In Chagres, fool! Do you think I would divide it now?”
 s=henry;e:henry=annoyed
 
 “But, sir, we would like to be having a bit of it in our hands﻿—for the feel of it, sir. We have fought hard, sir.”
-s=buccaneer;e:buccaneer=nervous
+s=buccaneer3;e:buccaneer3=nervous
 
 “Get out! You’ll have none of it in your hands until we come to the ships again. Do you think I want to have you throwing it to the women here? Let the Goaves women get it from you.”
 s=henry;e:henry=angry
@@ -7583,7 +7583,7 @@ The messenger entered from the street. He had drunk deeply, for the removed burd
 s=none
 
 “We must go, Señor,” he announced loudly.
-b=puertobello-room;s=ransom;x:ransom=hat,silk
+b=puertobello-room;s=ransom;x:ransom=silk
 
 “The way is long.”
 e:ransom=serious
@@ -7790,7 +7790,7 @@ Henry glanced with apprehension at the soldiers who surrounded him.
 s=henry;x:henry=hat;e:henry=wary
 
 “Under arrest!” The man laughed.
-n:cavalier=The Cavalier;s=cavalier;x:cavalier=hat;e:cavalier=happy
+n:cavalier=The Cavalier;s=cavalier;e:cavalier=happy
 
 “No! We couldn’t arrest you if we would.”<e>TODO: groucho</e>
 
@@ -7805,7 +7805,7 @@ They arrived at the mansion of the Governor.
 b=governor-study;s=none
 
 “Captain Morgan,” said Governor Moddyford, when they were alone,
-n:moddyford=Sir Charles Moddyford;s=moddyford;e:moddyford=serious
+n:moddyford=Governor Moddyford;s=moddyford;e:moddyford=serious
 
 “I don’t know whether my news is good or bad. Word of your conquest has come to the ears of the King. Both of us are ordered to England.”
 e:moddyford=thinking
@@ -7844,7 +7844,7 @@ s=none
 s=henry;e:henry=smirking
 
 “There is another thing, Captain,” said the Governor uneasily.
-s=moddyford;e:moddyford=wary
+s=moddyford;e:moddyford=wary;n:moddyford=Governor (Sir Charles) Moddyford
 
 “Your uncle was killed some time ago. His daughter is here in my house. Sir Edward was nearly penniless when he died. Of course, you understand, we would like to have her stay here with us always, but I do not think she is quite happy.”
 e:moddyford=serious
@@ -8948,7 +8948,7 @@ And then the room was cleared of people. Henry knew that his wife was sitting ne
 s=none
 
 “What a pity it is,” he thought,
-t=henry;x:henry=night;e:henry=weary
+t=henry;x:henry=death;e:henry=weary
 
 “that I cannot go to death in a ship so she might pack my bag for me. It would give her so much satisfaction to know that I was entering heaven with a decent supply of clean linen.”
 e:henry=sadsmile
@@ -9185,13 +9185,13 @@ When he knew their identity, the faceless little creatures turned on him and clu
 
 
 “Why did you do me?” one cried.
-n:phantoms=The Faceless Beings;s=phantoms;e:phantoms=angry
+m=dialogue,1;s=
 
 “I do not know; I do not remember you.”
 s=henry;e:henry=confused
 
 “Why did you think me?”
-s=phantoms;e:phantoms=serious
+m=dialogue,1;s=
 
 “I do not know. I must have known, but I have forgotten. My memory is slipping away from me here in this grotto.”
 s=henry;e:henry=thinking
@@ -9200,10 +9200,10 @@ Still insistently they questioned him, and their voices were becoming more and m
 s=none
 
 “Me! answer me!”
-s=phantoms;e:phantoms=angry
+m=dialogue,1;s=
 
 “No; me!”
-e:phantoms=upset
+m=dialogue,1;s=
 
 “Oh, leave me! Let me rest,” Henry said wearily.
 s=henry;e:henry=weary
