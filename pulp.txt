@@ -7,7 +7,7 @@ b=wales-valley
 ### I
 
 
-All afternoon the wind sifted out of the black Welsh glens, crying notice that <u>Winter</u> was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, <u>of discontent</u>.
+All afternoon the wind sifted out of the black Welsh glens, crying notice that <u>Winter</u> was come sliding down over the world from the Pole; and riverward there was the faint moaning of new ice. It was a sad day, a day of gray unrest, <u>of discontent</u>.<d><book>Winter of Our Discontent</book></d>
 b=wales-valley-richard
 
 The gently moving air seemed to be celebrating the loss of some gay thing with a soft, tender elegy.
