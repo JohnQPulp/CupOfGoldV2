@@ -5135,7 +5135,7 @@ n:guzman=Don Juan Perez de Guzman;s=guzman;e:guzman=serious
 e:guzman=curious
 
 “If we had bulls, sir﻿—if we had great numbers of wild bulls,” the officer cried excitedly.
-n:bullofficer=The Young Officer;s=bullofficer;e:bullofficer=excited
+n:bullofficer=The Young Officer;s=bullofficer;e:bullofficer=excited;z:bullofficer=64,,14
 
 “Get them! Have the whole country scoured for bulls! Let the men gather a thousand of them! But what are we going to do with them?”
 s=guzman;e:guzman=excited
