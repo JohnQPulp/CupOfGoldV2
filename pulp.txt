@@ -1334,10 +1334,10 @@ All night Old Robert tossed nervously in his bed, and his wife lay motionless be
 b=morgan-hearth
 
 “What? Have you not been sleeping, Mother? And where are you going?”
-s=robert;x:robert=night;e:robert=wary
+s=robert;e:robert=wary
 
 “I am going to Henry, now. I must talk with him. Perhaps he will listen to me.”
-s=mother;x:mother=night;e:mother=serious
+s=mother;e:mother=serious
 
 Only a moment she was gone, and then she returned and laid her head on Robert’s arm.
 s=none
@@ -1616,7 +1616,7 @@ Of a fat man in an apron he asked whether he could get breakfast.
 
 
 “Have you money?” the host asked suspiciously.
-n:innkeeper=The Innkeeper;s=innkeeper;e:innkeeper=suspicious
+n:innkeeper=John Q. Innkeeper;s=innkeeper;e:innkeeper=suspicious
 
 Henry let the light fall on a gold piece in his hand, and, as he had made the sign of power, the apron was bowing and gently pulling him by the arm. Henry ordered his breakfast and stood looking around the inn.
 s=none
@@ -1796,7 +1796,7 @@ The hungry master scowled at him.
 s=none
 
 “Is he a strong boy who might be some good in the Islands, Bo’s’n? So many of them die within the month, and there you have trouble the next trip.”
-n:captain=The Master of the Bristol Girl;s=captain;e:captain=serious
+n:captain=John Q. Master;s=captain;e:captain=serious
 
 “He is there, behind me, sir. You can see him yourself, standing there﻿—and very well made and close knit he is too.”
 s=tim;e:tim=happy
@@ -1943,7 +1943,7 @@ His fingers seemed each a nimble intelligence as they worked, for their master n
 
 
 “So you would know the secrets of the lines?” he said, without moving his gaze from the horizon.
-n:oldsailor=The Old Sailor;s=oldsailor;x:oldsailor=hat;e:oldsailor=happy
+n:oldsailor=John Q. Sailor;s=oldsailor;x:oldsailor=hat;e:oldsailor=happy
 
 “Well, you must just watch. It’s so long I’ve been doing it that my old head has forgotten how; only my fingers remember. If I think what I’m doing I get muddled up. Will you be a sailor and go aloft one day?”
 e:oldsailor=contemplative
@@ -2129,7 +2129,7 @@ Once the cook pointed to the brown birds with long, slender wings following them
 
 
 “See these restless ones,” the man said.
-n:cook=The Cook;s=cook;x:cook=hat;e:cook=contemplative
+n:cook=John Q. Cook;s=cook;x:cook=hat;e:cook=contemplative
 
 “Like questing souls they are indeed, and some say they are the souls of sailors drowned, souls so thick with sins that they never rest from one year to another.”
 
@@ -2969,7 +2969,7 @@ And one of them, a great, broad Irishman, laden with black rum, pursued and capt
 
 
 “I’ve caught a fairy to mend my shoes,” he laughed, and peered into her face.
-n:fairysailor=The Sailor;s=fairysailor;x:fairysailor=hat;e:fairysailor=happy
+n:fairysailor=John Q. Irishman;s=fairysailor;;e:fairysailor=happy
 
 “Sure enough, ’tis a fairy.”
 
@@ -3275,10 +3275,10 @@ Henry Morgan came to the English town of Port Royal and left his baggage on the 
 b=portroyal-street
 
 “Do you know where I may find the Lieutenant-Governor?” he asked in the streets.
-s=henry;e:henry=curious
+m=dialogue,1
 
 “His palace is yonder, young man, and who knows he may be in it.”
-n:passerby=A Passerby;s=passerby;x:passerby=hat;e:passerby=neutral
+m=dialogue,1
 
 His palace﻿—it was like a British gentleman become an official far from home. It was like the man Robert Morgan had described. His letters dated from the Palace of the Lieutenant-Governor.
 ;s=none
@@ -3296,7 +3296,7 @@ The halberd lowered across the pathway as Henry approached.
 s=henry;e:henry=serious
 
 “What do you wish with His Excellency?”
-n:guard=The Sentry;s=guard;x:guard=hat;e:guard=wary
+n:guard=John Q. Halberdier;s=guard;x:guard=hat;e:guard=wary
 
 “Why, you see, sir, he is my uncle, and I wish to speak with him.”
 s=henry;e:henry=nervous
@@ -3611,7 +3611,7 @@ b=portroyal-street;s=none
 s=henry;e:henry=contemplative
 
 “Aye, good enough.”
-n:harborsailor=The Sailor on the Beach;s=harborsailor;x:harborsailor=hat;e:harborsailor=thinking
+n:harborsailor=John Q. Sailor;s=harborsailor;x:harborsailor=hat;e:harborsailor=thinking
 
 “Are there any buccaneers of note in this town?” Henry asked.
 s=henry;e:henry=curious
@@ -4067,7 +4067,7 @@ He sent a messenger asking for a small sample of the weapons which had made this
 s=henry;e:henry=curious
 
 “I have not seen her, no; but I have heard of her. The young men put only the Blessed Virgin before her in their worship. It is said that she is lovely as the sun.”
-n:messenger=The Governor’s Messenger;s=messenger;e:messenger=contemplative
+n:messenger=John Q. Messenger;s=messenger;e:messenger=contemplative
 
 “What is her name besides La Santa Roja?”
 s=henry
@@ -4433,7 +4433,7 @@ And Maracaibo lay pleading at his feet. Doors were torn from the houses, and the
 ;s=none
 
 “Here is an old man, sir. We are sure he has riches, but he has hidden them away and we can never find any.”
-n:buccaneer1=Buck;s=buccaneer1;e:buccaneer1=serious
+n:buccaneer1=John Q. Buccaneer;s=buccaneer1;e:buccaneer1=serious
 
 “Then put his feet in the fire!﻿—why, he is a brazen fool! Break his arms!﻿—He will not tell? Put the whipcord about his temples!﻿—Oh, kill him! kill him and stop his screaming﻿—Perhaps he had no money﻿—”
 s=henry
@@ -5102,7 +5102,7 @@ And later:
 s=none
 
 “You say you had it of Don Guierrmo? Surely he would not tell a questionable thing﻿—a man of his wealth.”
-n:citizen=A Citizen of Panama;s=citizen;e:citizen=wary
+n:citizen=John Q. Spaniard;s=citizen;e:citizen=wary
 
 “I repeat only what he said﻿—that Morgan could fire bullets from his fingertips﻿—that he breathed out sulphurous flames. Don Guierrmo was certain of it.”
 s=pedro
@@ -5123,7 +5123,7 @@ At last, under pressure, Don Juan dragged himself from church long enough to sen
 n:guzman=Don Juan Perez de Guzman;s=guzman;e:guzman=serious
 
 “If we had bulls, sir﻿—if we had great numbers of wild bulls,” the officer cried excitedly.
-n:bullofficer=The Young Officer;s=bullofficer;e:bullofficer=excited;z:bullofficer=64,,14
+n:bullofficer=John Q. Officer;s=bullofficer;e:bullofficer=excited;z:bullofficer=64,,14
 
 “Get them! Have the whole country scoured for bulls! Let the men gather a thousand of them! But what are we going to do with them?”
 s=guzman;e:guzman=excited
@@ -5795,7 +5795,7 @@ On the eighth morning a scout came to Captain Morgan.
 
 
 “The way is blocked, sir. They have thrown up a little earthwork in front of us and mounted cannons.”
-n:scout=The Scout;s=scout;x:scout=hat;e:scout=serious
+n:scout=John Q. Scout;s=scout;x:scout=hat;e:scout=serious
 
 At a command, the head of the wriggling column swung to the left and began to gnaw its way through thicker underbrush.
 s=
@@ -5933,7 +5933,7 @@ Then a red monster broke into a slow run, and immediately the whole band was run
 
 
 “They will trample these robbers into the grass,” said a Spanish officer wisely.
-n:spanishofficer=A Spanish Officer;s=spanishofficer;x:spanishofficer=hat;e:spanishofficer=smirking
+n:spanishofficer=John Q. Officer;s=spanishofficer;x:spanishofficer=hat;e:spanishofficer=smirking
 
 “Where they pass, we shall find buttons, pieces of weapons﻿—nothing more﻿—on the bloody ground.”
 e:spanishofficer=serious
@@ -5969,7 +5969,7 @@ The men would crowd through the entrance﻿—cries and a scream or two. An old 
 
 
 “Hi!” she screamed to a window across the way.
-n:panamawoman=The Woman at the Window;s=panamawoman;e:panamawoman=annoyed
+n:panamawoman=Jane Q. Panamanian;s=panamawoman;e:panamawoman=annoyed
 
 “Look at this, will you! These thieves look very much like our own Spaniards. They are not devils at all, but only men.”
 
@@ -6050,13 +6050,13 @@ b=panama-audience
 s=henry;x:henry=;e:henry=weary
 
 “No, sir. The women of the town are more like devils.”
-n:buccaneer2=Buck II;s=buccaneer2;e:buccaneer2=wary
+n:buccaneer2=John Q. Buccaneer;s=buccaneer2;e:buccaneer2=wary
 
 Prisoners were brought in to be put to the torture with a thumbscrew taken from the Spanish prison.
 s=none
 
 “Kneel! Your wealth?”
-n:torturer=The Interrogator;s=torturer;e:torturer=serious
+n:torturer=John Q. Interrogator;s=torturer;e:torturer=serious
 
 Silence.
 s=none
@@ -6065,7 +6065,7 @@ s=none
 s=torturer;e:torturer=scowling
 
 “Mercy! Mercy! I will lead you; I swear it. A cistern near my house.”
-n:prisoner1=A Prisoner;s=prisoner1;e:prisoner1=fearful
+n:prisoner1=John Q. Prisoner;s=prisoner1;e:prisoner1=fearful
 
 Another﻿—
 s=none
@@ -6074,7 +6074,7 @@ s=none
 s=torturer;e:torturer=serious
 
 “I will lead you.”
-n:prisoner2=Another Prisoner;s=prisoner2;e:prisoner2=fearful
+n:prisoner2=John Q. Prisoner;s=prisoner2;e:prisoner2=fearful
 
 As regular, ruthless, and unfeeling they were as master slaughterers in a cow pen.
 s=none
@@ -6662,7 +6662,7 @@ Then a dawning relief came into her face. She motioned the aged duenna to her an
 s=none
 
 “It is true,” said the old woman.
-n:duenna=The Duenna;s=duenna;e:duenna=serious
+n:duenna=Jane Q. Duenna;s=duenna;e:duenna=serious
 
 “It is true.”
 e:duenna=excited
@@ -6950,7 +6950,7 @@ The lace had been torn from his neck, and a little stream of blood ran from one 
 
 
 “Here is a Spaniard, sir,” the leader said.
-n:buccaneer3=Buck III;s=buccaneer3;e:buccaneer3=serious
+n:buccaneer3=John Q. Buccaneer;s=buccaneer3;e:buccaneer3=serious
 
 “He came to the city bearing a white flag. Shall we respect the white flag, sir? He has silver on his saddle. Shall we kill him, sir? Perhaps he is a spy.”
 e:buccaneer3=nervous
@@ -6998,7 +6998,7 @@ The Spaniard struggled with his fright.
 s=none
 
 “It﻿—it is my wish and the wish of my padrone to have speech with one Captain Morgan, if he will have the goodness. I am a messenger, Señor﻿—not a spy, as these﻿—these gentlemen suggest.”
-n:ransom=The Ransom Messenger;s=ransom;e:ransom=nervous
+n:ransom=John Q. Spaniard;s=ransom;e:ransom=nervous
 
 “What is your message?”
 s=henry;e:henry=weary
@@ -7778,7 +7778,7 @@ Henry glanced with apprehension at the soldiers who surrounded him.
 s=henry;x:henry=hat;e:henry=wary
 
 “Under arrest!” The man laughed.
-n:cavalier=The Cavalier;s=cavalier;e:cavalier=happy
+n:cavalier=John Q. Cavalier;s=cavalier;e:cavalier=happy
 
 “No! We couldn’t arrest you if we would.”<e>TODO: groucho</e>
 
@@ -8501,13 +8501,13 @@ The droning voices of counsel were only louder instruments against the humming o
 
 
 “It was the fifteenth of the month, my lord. Williamson went to the Cartwright property for the purpose of determining﻿—determining to his own satisfaction, my lord, whether the tree stood as described. It was while he was there﻿—”
-n:lawyer=The Lawyer;s=lawyer;e:lawyer=serious
+n:lawyer=John Q. Lawyer;s=lawyer;e:lawyer=serious
 
 The case sang to its monotonous conclusion. Sir Henry, behind his broad table, stirred sleepily. Now the guards brought in a sullen vagrant, clothed in rags of old sail.
 s=none
 
 “Charged with stealing four biscuits and a mirror from So-and-So, my lord.”
-n:courtguard=The Court Officer;s=courtguard;e:courtguard=serious
+n:courtguard=John Q. Guard;s=courtguard;e:courtguard=serious
 
 “The proof?”
 s=henry;x:henry=judge;e:henry=weary
@@ -8522,7 +8522,7 @@ The prisoner’s face became even more sullen.
 s=none
 
 “I told ’em.”
-n:vagrant=The Vagrant;s=vagrant;e:vagrant=annoyed
+n:vagrant=John Q. Vagrant;s=vagrant;e:vagrant=annoyed
 
 “My lord,” the guard prompted.
 s=courtguard;e:courtguard=annoyed
@@ -8918,7 +8918,7 @@ He was too tired or too indifferent to keep them open. He heard the doctor come 
 
 
 “I am sorry, Lady Morgan. There is nothing to do now. I do not even know what is the matter with him. Some old jungle fever, perhaps. I could bleed him again, I suppose, but we have taken a great deal of blood already, and it seems to do no good.”
-n:doctor=The Doctor;s=doctor;e:doctor=contemplative
+n:doctor=John Q. Doctor;s=doctor;e:doctor=contemplative
 
 “However, if he begins to sink, I shall try it again.”
 e:doctor=thinking
@@ -8993,7 +8993,7 @@ Henry felt a warm, soft hand take his. A soothing voice was talking to him. But 
 
 
 “God is Love,” the voice was saying.
-n:vicar=The Vicar;s=vicar;e:vicar=sadsmile
+n:vicar=John Q. Vicar;s=vicar;e:vicar=sadsmile
 
 “You must put your faith in God.”
 e:vicar=serious
