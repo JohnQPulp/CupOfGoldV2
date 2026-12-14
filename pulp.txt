@@ -2402,16 +2402,13 @@ James Flower had been reared in an atmosphere of﻿—
 
 
 “I must be walking to my publisher’s now, Helen!”
-n:flowerfather=William Flower;s=flowerfather;e:flowerfather=serious
+m=dialogue,3
 
-“But William, a glorious thing burst upon me this morning as I was doing my hair﻿—such a conception! It must surely have come from God. It will be done in couplets I think. Oh! glorious!”
-n:flowermother=Helen Flower;s=flowermother;e:flowermother=excited
+“But William, a glorious thing burst upon me this morning as I was doing my hair﻿—such a conception! It must surely have come from God. It will be done in couplets I think. Oh! glorious! And it just fits in with those delightful words of yours on humility.”
 
-“And it just fits in with those delightful words of yours on humility.”
-e:flowermother=happy
 
 “Ah, well; I must be walking to my publisher’s now, to see how the sermons are going. I sent a copy to the Archbishop, and he may have been talking about them. Such a thing would start a great sale I think.”
-s=flowerfather
+
 
 Yes, they were people with ideas, and often they shook their heads over their dull son. He had held them in awe, had been frightened at their greatness and ashamed of himself.
 s=none
@@ -4417,17 +4414,14 @@ s=henry;e:henry=annoyed
 Powder pots flew over the walls, tearing and maiming the defenders in their burst.
 s=none
 
-“Who are these wolves?” they cried.
-n:defender=A Spanish Defender;s=defender;e:defender=fearful
-
-“Ah, brothers! we must fight until we die! We must ask no clemency, brothers. If we fall, our dear city﻿—”
-e:defender=serious
+“Who are these wolves?” they cried. “Ah, brothers! we must fight until we die! We must ask no clemency, brothers. If we fall, our dear city﻿—”
+m=dialogue,1
 
 Ladders rose against the fort, and a wave of roaring men swarmed over the walls.
 s=none
 
 “Ah, San Lorenzo! hide us! bear us away! These are no men, but devils. Hear me! Hear me! Quarter! Ah, Jesus! where art thou now?”
-s=defender;e:defender=fearful
+m=dialogue,1
 
 “Throw down the walls! Let no two stones stand together!”
 s=henry;e:henry=scowling
