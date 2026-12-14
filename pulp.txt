@@ -3661,11 +3661,8 @@ n:grippo=Grippo;s=grippo;e:grippo=fearful
 “I take no prizes. You have nothing to fasten on me for.”
 e:grippo=nervous
 
-Once in Saint Malo he had been accosted thus, and afterwards they had whipped him on the cross until a hundred sagging mouths opened on his body and every one laughed blood.
+Once in Saint Malo he had been accosted thus, and afterwards they had whipped him on the cross until a hundred sagging mouths opened on his body and every one laughed blood. Grippo had feared all semblance of authority since then.
 s=none
-
-Grippo had feared all semblance of authority since then.
-
 
 “Who are you?” he asked.
 s=grippo;e:grippo=wary
@@ -5122,11 +5119,8 @@ They could not believe; and yet they must believe, for the pirates were already 
 At last, under pressure, Don Juan dragged himself from church long enough to send five hundred soldiers for an ambush on the road across the isthmus. A young officer craved audience.
 
 
-“Well, young man,” the Governor began,
+“Well, young man,” the Governor began, “what is your wish?”
 n:guzman=Don Juan Perez de Guzman;s=guzman;e:guzman=serious
-
-“what is your wish?”
-e:guzman=curious
 
 “If we had bulls, sir﻿—if we had great numbers of wild bulls,” the officer cried excitedly.
 n:bullofficer=The Young Officer;s=bullofficer;e:bullofficer=excited;z:bullofficer=64,,14
@@ -5246,7 +5240,7 @@ He justified his murders with Scripture and offered prayers of thanksgiving from
 
 
 Black Grippo was there, an old man now, and sagging under his unimportant infamies. He had come, finally, to regard his God as a patient policeman whom one might possibly outwit.
-a:grippo=old
+
 
 Lately he had reasoned that he might flee his sins by a general confession and reconfirmation in his mother church, and this he intended to do when one more expedition should provide him with a golden candlestick to bear to the confessing priest by way of peace offering.
 
