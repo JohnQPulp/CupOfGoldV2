@@ -2129,7 +2129,7 @@ Once the cook pointed to the brown birds with long, slender wings following them
 
 
 “See these restless ones,” the man said.
-n:cook=John Q. Cook;s=cook;x:cook=hat;e:cook=contemplative
+n:cook=John Q. Cook;s=cook;e:cook=contemplative
 
 “Like questing souls they are indeed, and some say they are the souls of sailors drowned, souls so thick with sins that they never rest from one year to another.”
 
@@ -5305,11 +5305,8 @@ s=none
 There was long silence. Every man was recalling the things he had heard about Panama.
 
 
-“It is dangerous,” said Sawkins, at last,
+“It is dangerous,” said Sawkins, at last, “dangerous, but goodly rich. And the captain swore he knew the plan of the city and all the dangers of the fight.”
 s=sawkins;e:sawkins=thinking
-
-“dangerous, but goodly rich. And the captain swore he knew the plan of the city and all the dangers of the fight.”
-e:sawkins=serious
 
 These words brought sudden reassurance. If Captain Morgan knew, then they need not fear. Morgan was infallible.<e>The classic Freudian Stalin archetype.</e>
 s=none
