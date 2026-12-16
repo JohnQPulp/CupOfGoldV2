@@ -3365,7 +3365,7 @@ His uncle had been looking at him steadily, waiting for Henry to speak first.
 s=henry;x:henry=;e:henry=nervous
 
 “I see you are. There is a resemblance﻿—a faint likeness. And what may I do for you?”
-n:edward=Sir Edward Morgan;s=edward;e:edward=contemplative
+n:edward=Sir Edward Morgan;s=edward;e:edward=contemplative;x:edward=hat
 
 “Why, I﻿—I don’t know. I came to call on you and inform you of my existence.”
 s=henry
