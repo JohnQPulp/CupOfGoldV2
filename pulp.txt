@@ -1019,7 +1019,7 @@ Footsteps were coming down the path behind him, loud clashes in the quiet night,
 s=henry;x:henry=hat;e:henry=curious
 
 “It’s William right enough. And what are you doing on the path, and the dark come?”
-n:william=William;s=william;x:william=hat;e:william=annoyed
+n:william=William;s=william;;e:william=annoyed
 
 “I’ve been to see Merlin and to hear him talk.”
 s=henry;e:henry=serious
@@ -6047,7 +6047,7 @@ b=panama-audience
 s=henry;x:henry=;e:henry=weary
 
 “No, sir. The women of the town are more like devils.”
-n:buccaneer2=John Q. Buccaneer;s=buccaneer2;e:buccaneer2=wary
+n:buccaneer1=John Q. Buccaneer;s=buccaneer1;e:buccaneer1=wary
 
 Prisoners were brought in to be put to the torture with a thumbscrew taken from the Spanish prison.
 s=none
@@ -6080,7 +6080,7 @@ s=none
 s=henry;e:henry=upset
 
 “No one has seen her, sir. The men, except a few, are drunk.”
-s=buccaneer2;e:buccaneer2=nervous
+s=buccaneer1;e:buccaneer1=nervous
 
 All through the night﻿—With each confession of wealth concealed, the victim was led out by a party of searchers, and soon they would return, bearing cups and silver plates, jewels, and clothing of colored silk.
 s=none
@@ -6095,13 +6095,13 @@ And Captain Morgan, wearily:
 s=henry;e:henry=weary
 
 “We have not found her, sir, but we are seeking and inquiring over the whole city. Perhaps in the daylight, sir﻿—”
-s=buccaneer2;e:buccaneer2=wary
+s=buccaneer1;e:buccaneer1=wary
 
 “Where is Coeur de Gris?”
 s=henry;e:henry=curious
 
 “I think he is drunk, sir, but﻿—”
-s=buccaneer2;e:buccaneer2=nervous
+s=buccaneer1;e:buccaneer1=nervous
 
 He looked away from Henry Morgan.
 s=none
@@ -6110,19 +6110,19 @@ s=none
 s=henry;e:henry=angry
 
 “Nothing; I mean nothing at all, sir. It is almost certain that he is drunk. Only it takes such gallons of wine to make him drunk, and perhaps he has found a friend in the meantime.”
-s=buccaneer2
+s=buccaneer1
 
 “Did you see him with anyone?”
 s=henry;e:henry=wary
 
 “Yes, sir, I saw him with a woman, and she was drunk. I could swear that Coeur de Gris was drunk, too.”
-s=buccaneer2
+s=buccaneer1
 
 “Did you think the woman might have been La Santa Roja?”
 s=henry
 
 “Oh, no, sir; I am sure it was not she. Only one of the women of the town, sir.”
-s=buccaneer2;e:buccaneer2=wary
+s=buccaneer1;e:buccaneer1=wary
 
 There was a clash of golden service thrown on the pile.
 s=none
@@ -6167,7 +6167,7 @@ On one of the stone seats of the garden a woman was sitting. She pulled a yellow
 m=break,1;m=nospace,1
 
 “I would pluck the flower of the day for you, my love, where it grows in the dawning.”
-n:ysobel=?;s=ysobel;x:ysobel=mantilla;e:ysobel=happy
+n:ysobel=?;s=ysobel;x:ysobel=;e:ysobel=happy
 
 Her eyes were black, but opaque.
 s=none
@@ -6947,10 +6947,10 @@ The lace had been torn from his neck, and a little stream of blood ran from one 
 
 
 “Here is a Spaniard, sir,” the leader said.
-n:buccaneer3=John Q. Buccaneer;s=buccaneer3;e:buccaneer3=serious
+n:buccaneer1=John Q. Buccaneer;s=buccaneer1;e:buccaneer1=serious
 
 “He came to the city bearing a white flag. Shall we respect the white flag, sir? He has silver on his saddle. Shall we kill him, sir? Perhaps he is a spy.”
-e:buccaneer3=nervous
+e:buccaneer1=nervous
 
 Henry Morgan ignored the speech. Instead he pointed to the body in the chair.
 s=none
@@ -6974,13 +6974,13 @@ s=none
 s=henry
 
 “This Spaniard, sir; what shall we do with him? Shall we kill him?”
-s=buccaneer3;e:buccaneer3=wary
+s=buccaneer1;e:buccaneer1=wary
 
 “What Spaniard?”
 s=henry;e:henry=confused
 
 “Why, this one before you, sir.”
-s=buccaneer3;e:buccaneer3=serious
+s=buccaneer1;e:buccaneer1=serious
 
 He shoved the man forward.
 s=none
@@ -7091,13 +7091,13 @@ As they were leaving, one man turned back and let his eyes lovingly caress the t
 s=none
 
 “When is the division to be, sir?”
-s=buccaneer3;e:buccaneer3=wary
+s=buccaneer1;e:buccaneer1=wary
 
 “In Chagres, fool! Do you think I would divide it now?”
 s=henry;e:henry=annoyed
 
 “But, sir, we would like to be having a bit of it in our hands﻿—for the feel of it, sir. We have fought hard, sir.”
-s=buccaneer3;e:buccaneer3=nervous
+s=buccaneer1;e:buccaneer1=nervous
 
 “Get out! You’ll have none of it in your hands until we come to the ships again. Do you think I want to have you throwing it to the women here? Let the Goaves women get it from you.”
 s=henry;e:henry=angry
