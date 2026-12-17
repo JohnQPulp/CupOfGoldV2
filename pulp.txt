@@ -4589,7 +4589,7 @@ His men sadly bore him to Port Royal.
 b=edward-bedroom;f=fade;s=none
 
 “It was unavoidable,” he told the Governor;
-s=edward;x:edward=;e:edward=serious
+s=edward;x:edward=dying;e:edward=serious
 
 “slipped up on me with a knife and stabbed me in the stomach. Such a little devil he couldn’t reach any higher, I suppose. Report the affair to the Crown, will you, Sir?”
 e:edward=smirking
