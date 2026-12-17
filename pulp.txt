@@ -161,7 +161,7 @@ Now Mother flurried to the fireplace.
 
 
 “Robert, you will never be paying attention to the fire. You should be poking at it now and again.”
-s=mother;e:mother=annoyed
+s=mother;e:mother=annoyed;z:mother=80,,26
 
 Such was her method. She poked a large fire to make it smaller, and, when it died, she stirred the embers violently to restore the flame.
 s=none
@@ -176,7 +176,7 @@ The door opened softly, and there, lighted against the black night, stood a bent
 s=none
 
 “Will you be knowing me, I wonder, Robert Morgan? Will you be knowing me that have been out so long?”
-n:dafydd=?;s=dafydd;e:dafydd=nervous
+n:dafydd=?;s=dafydd;e:dafydd=nervous;z:dafydd=80,55,18
 
 His words were a plea.
 s=none
@@ -215,7 +215,7 @@ Young Henry had risen, and now he cried:
 s=none
 
 “Where have you been to, man﻿—where?”
-s=henry;e:henry=excited
+s=henry;e:henry=excited;z:henry-aboy=65,,15
 
 “Where? Why, I’ve been out to the Indies, that’s where I’ve been; to Goaves and to Tortuga﻿—that’s the turtle﻿—and to Jamaica and the thick woods of Hispaniola for the hunting of cattle. I’ve been all there.”
 s=dafydd;e:dafydd=weary
@@ -719,7 +719,7 @@ The old man met him at the door before he could knock.
 s=henry;e:henry=excited
 
 “Indeed, and are you? Will you come in and talk to me about it?”
-n:merlin=Merlin;s=merlin;e:merlin=curious
+n:merlin=Merlin;s=merlin;e:merlin=curious;z:merlin=90,40,25
 
 The voice was clear and low and lovely as a young wind crooning in a springtime orchard.
 s=none
@@ -1019,7 +1019,7 @@ Footsteps were coming down the path behind him, loud clashes in the quiet night,
 s=henry;x:henry=hat;e:henry=curious
 
 “It’s William right enough. And what are you doing on the path, and the dark come?”
-n:william=William;s=william;;e:william=annoyed
+n:william=William;s=william;;e:william=annoyed;z:william=72,47,20
 
 “I’ve been to see Merlin and to hear him talk.”
 s=henry;e:henry=serious
@@ -1226,7 +1226,7 @@ The ancient woman paused in her journey and looked sharply at him.
 
 
 “Now where is Henry going?” she asked.
-s=gwenliana;e:gwenliana=curious
+s=gwenliana;e:gwenliana=curious;z:gwenliana=65,55,15
 
 “Why, don’t you know? Henry is going away from us in the morning. He is going to the Indies.”
 s=robert;e:robert=serious
@@ -1616,7 +1616,7 @@ Of a fat man in an apron he asked whether he could get breakfast.
 
 
 “Have you money?” the host asked suspiciously.
-n:innkeeper=John Q. Innkeeper;s=innkeeper;e:innkeeper=suspicious
+n:innkeeper=John Q. Innkeeper;s=innkeeper;e:innkeeper=suspicious;z:innkeeper=78,60,18
 
 Henry let the light fall on a gold piece in his hand, and, as he had made the sign of power, the apron was bowing and gently pulling him by the arm. Henry ordered his breakfast and stood looking around the inn.
 s=none
@@ -1649,7 +1649,7 @@ A big hand took his elbow, a hand gloved in calluses; and Henry looked down into
 
 
 “Will you be sitting here, young man, alongside of an honest sailor out of Cork named Tim?”
-n:tim=Tim;s=tim;e:tim=happy
+n:tim=Tim;s=tim;e:tim=happy;z:tim=72,65,18
 
 As he spoke he squeezed violently against his neighbor, flinging him sideways and leaving a narrow space on the bench end for the boy. There are no men like the Irish for being brutally gentle.
 s=none
@@ -1805,7 +1805,7 @@ The hungry master appraised Henry, running his eyes from the sturdy legs to the 
 s=none
 
 “He is a strong boy, all right; and good work for you, Tim.”
-s=captain;e:captain=smirking
+s=captain;e:captain=smirking;z:captain=72,55,20
 
 “You shall have drink money of it and a little extra ration of rum at sea.”<e>TODO: "…extra ration of <s>rum</s> Captain Morgan™ Genuine Quality Signature Spiced Rum (Caribbean Rum with Spice and Other Natural Flavors) at sea."</e>
 
@@ -1943,7 +1943,7 @@ His fingers seemed each a nimble intelligence as they worked, for their master n
 
 
 “So you would know the secrets of the lines?” he said, without moving his gaze from the horizon.
-n:oldsailor=John Q. Sailor;s=oldsailor;x:oldsailor=hat;e:oldsailor=happy
+n:oldsailor=John Q. Sailor;s=oldsailor;x:oldsailor=hat;e:oldsailor=happy;z:oldsailor=90,13,19
 
 “Well, you must just watch. It’s so long I’ve been doing it that my old head has forgotten how; only my fingers remember. If I think what I’m doing I get muddled up. Will you be a sailor and go aloft one day?”
 e:oldsailor=contemplative
@@ -2129,7 +2129,7 @@ Once the cook pointed to the brown birds with long, slender wings following them
 
 
 “See these restless ones,” the man said.
-n:cook=John Q. Cook;s=cook;e:cook=contemplative
+n:cook=John Q. Cook;s=cook;e:cook=contemplative;z:cook=75,47,22
 
 “Like questing souls they are indeed, and some say they are the souls of sailors drowned, souls so thick with sins that they never rest from one year to another.”
 
@@ -2324,7 +2324,7 @@ Henry went back to where the Englishman and the captain were standing. He was am
 s=none
 
 “I might give ten,” he said to the captain.
-n:flower=?;s=flower;x:flower=hat;e:flower=wary
+n:flower=?;s=flower;x:flower=hat;e:flower=wary;z:flower=70,56,15
 
 “Twelve!” the captain snapped.
 s=captain
@@ -2774,7 +2774,7 @@ And so, one evening﻿—
 b=flower-library
 
 “There is a thing I should like to be speaking of, sir.”
-s=henry;x:henry=;e:henry=wary
+s=henry;x:henry=;e:henry=wary;z:henry-ayoung=92,81,25
 
 James Flower raised his eyes from his book and laid his head back in the chair.
 s=none
@@ -2885,7 +2885,7 @@ When he was gloomy﻿—
 
 
 “Do you love Paulette?” she would ask.
-n:paulette=Paulette;s=paulette;e:paulette=nervous
+n:paulette=Paulette;s=paulette;e:paulette=nervous;;z:paulette=69,41,10
 
 “Do you love Paulette? Are you sure you love Paulette?”
 
@@ -2969,7 +2969,7 @@ And one of them, a great, broad Irishman, laden with black rum, pursued and capt
 
 
 “I’ve caught a fairy to mend my shoes,” he laughed, and peered into her face.
-n:fairysailor=John Q. Irishman;s=fairysailor;;e:fairysailor=happy
+n:fairysailor=John Q. Irishman;s=fairysailor;;e:fairysailor=happy;z:fairysailor=70,46,18
 
 “Sure enough, ’tis a fairy.”
 
@@ -3296,7 +3296,7 @@ The halberd lowered across the pathway as Henry approached.
 s=henry;e:henry=serious
 
 “What do you wish with His Excellency?”
-n:guard=John Q. Halberdier;s=guard;x:guard=hat;e:guard=wary
+n:guard=John Q. Halberdier;s=guard;x:guard=hat;e:guard=wary;z:guard=58,38,7
 
 “Why, you see, sir, he is my uncle, and I wish to speak with him.”
 s=henry;e:henry=nervous
@@ -3365,7 +3365,7 @@ His uncle had been looking at him steadily, waiting for Henry to speak first.
 s=henry;x:henry=;e:henry=nervous
 
 “I see you are. There is a resemblance﻿—a faint likeness. And what may I do for you?”
-n:edward=Sir Edward Morgan;s=edward;e:edward=contemplative;x:edward=hat
+n:edward=Sir Edward Morgan;s=edward;e:edward=contemplative;x:edward=hat;z:edward=65,57,15
 
 “Why, I﻿—I don’t know. I came to call on you and inform you of my existence.”
 s=henry
@@ -3443,7 +3443,7 @@ She dropped a suggestion of a curtsey to Henry, and in a voice like her father�
 s=none
 
 “How d’ye do. Yes, sir, I think I had better practice. That last piece is difficult but beautiful.”
-n:elizabeth=Elizabeth Morgan;a:elizabeth=girl;s=elizabeth;e:elizabeth=serious
+n:elizabeth=Elizabeth Morgan;a:elizabeth=girl;s=elizabeth;e:elizabeth=serious;z:elizabeth-agirl=75,52,16
 
 And she disappeared behind the curtain whence came again the slow, accurate striking of the harp.
 s=none
@@ -3551,7 +3551,7 @@ Young Henry sought to pass them in his misery.
 
 
 “Come drink my health, young man.”
-n:dawes=Captain Dawes;s=dawes;x:dawes=hat;e:dawes=happy
+n:dawes=Captain Dawes;s=dawes;x:dawes=hat;e:dawes=happy;z:dawes=68,35,17
 
 “I do not wish to drink,” said Henry.
 s=henry;e:henry=annoyed
@@ -3656,7 +3656,7 @@ His eyes darted here and there like sentries before a camp of little fears.
 s=henry;x:henry=;e:henry=wary
 
 “I took no prize,” the man cried, starting back.
-n:grippo=Grippo;s=grippo;e:grippo=fearful
+n:grippo=Grippo;s=grippo;e:grippo=fearful;z:grippo=80,42,26
 
 “I take no prizes. You have nothing to fasten on me for.”
 e:grippo=nervous
@@ -3938,7 +3938,7 @@ Mansveldt was in Tortuga when Henry Morgan came, and his little eyes glittered a
 
 
 “You are Captain Morgan who took the four prizes in the harbor?”
-n:mansveldt=Edward Mansveldt;s=mansveldt;e:mansveldt=curious
+n:mansveldt=Edward Mansveldt;s=mansveldt;e:mansveldt=curious;z:mansveldt=75,,23
 
 “Yes, sir, I am.”
 s=henry;e:henry=happy
@@ -4064,10 +4064,10 @@ He sent a messenger asking for a small sample of the weapons which had made this
 
 
 “Have you seen the woman whom they call the Red Saint in Panama?” he asked.
-s=henry;e:henry=curious
+s=henry;e:henry=curious;z:henry=67,48,16
 
 “I have not seen her, no; but I have heard of her. The young men put only the Blessed Virgin before her in their worship. It is said that she is lovely as the sun.”
-n:messenger=John Q. Messenger;s=messenger;e:messenger=contemplative
+n:messenger=John Q. Messenger;s=messenger;e:messenger=contemplative;z:messenger=60,,11
 
 “What is her name besides La Santa Roja?”
 s=henry
@@ -4166,7 +4166,7 @@ The young man was overwhelmed by any show of warmth from this captain.
 s=none
 
 “Why, sir, I am very well. Have you orders for me?”
-n:coeur=Coeur de Gris;s=coeur;e:coeur=curious
+n:coeur=Coeur de Gris;s=coeur;e:coeur=curious;z:coeur=73,40,18
 
 “Orders? No; I﻿—I thought I would like to talk with you﻿—that is all.”
 s=henry
@@ -4601,7 +4601,7 @@ Elizabeth stood over him in a darkened room.
 s=none
 
 “Are you hurt badly, father?”
-a:elizabeth=adult;s=elizabeth;e:elizabeth=nervous
+a:elizabeth=adult;s=elizabeth;e:elizabeth=nervous;z:elizabeth=65,,13
 
 “Yes, quite badly. I shall die presently.”
 s=edward
@@ -4670,7 +4670,7 @@ For a long time he had wondered,
 
 
 “What is Henry doing now? what seeing now?”
-t=robert;x:robert=hat;e:robert=curious
+t=robert;x:robert=hat;e:robert=curious;z:robert=68,80,17
 
 And then the boy had faded slightly, had come to be like people in old books﻿—not quite real, yet real enough to be remembered.
 t=none
@@ -5081,10 +5081,10 @@ Horrible stories began to grow up﻿—how the buccaneers were not men at all, b
 
 
 “The blessing of the day, Don Pedro.”
-n:guierrmo=Don Guierrmo;s=guierrmo;e:guierrmo=serious
+n:guierrmo=Don Guierrmo;s=guierrmo;e:guierrmo=serious;z:guierrmo=66,55,12
 
 “The Virgin’s blessing, Don Guierrmo.”
-n:pedro=Don Pedro;s=pedro;e:pedro=serious
+n:pedro=Don Pedro;s=pedro;e:pedro=serious;z:pedro=65,,13
 
 “What is your thought of these robbers?”
 s=guierrmo;e:guierrmo=curious
@@ -5102,7 +5102,7 @@ And later:
 s=none
 
 “You say you had it of Don Guierrmo? Surely he would not tell a questionable thing﻿—a man of his wealth.”
-n:citizen=John Q. Spaniard;s=citizen;e:citizen=wary
+n:citizen=John Q. Spaniard;s=citizen;e:citizen=wary;z:citizen=82,54,18
 
 “I repeat only what he said﻿—that Morgan could fire bullets from his fingertips﻿—that he breathed out sulphurous flames. Don Guierrmo was certain of it.”
 s=pedro
@@ -5120,7 +5120,7 @@ At last, under pressure, Don Juan dragged himself from church long enough to sen
 
 
 “Well, young man,” the Governor began, “what is your wish?”
-n:guzman=Don Juan Perez de Guzman;s=guzman;e:guzman=serious
+n:guzman=Don Juan Perez de Guzman;s=guzman;e:guzman=serious;z:guzman=66,46,15
 
 “If we had bulls, sir﻿—if we had great numbers of wild bulls,” the officer cried excitedly.
 n:bullofficer=John Q. Officer;s=bullofficer;e:bullofficer=excited;z:bullofficer=64,,14
@@ -5276,7 +5276,7 @@ When they were seated again, Sawkins spoke out.
 s=none
 
 “The rewards are four times as great as custom demands. Why is that?”
-n:sawkins=Captain Sawkins;s=sawkins;e:sawkins=annoyed
+n:sawkins=Captain Sawkins;s=sawkins;e:sawkins=annoyed;z:sawkins=60,52,10
 
 Sawkins’ training had made him abhor waste.
 s=none
@@ -5354,7 +5354,7 @@ The Other Burgundian bowed.
 
 
 “There would be no need,” he said.
-n:otherburgundian=The Other Burgundian;s=otherburgundian;e:otherburgundian=smirking
+n:otherburgundian=The Other Burgundian;s=otherburgundian;e:otherburgundian=smirking;z:otherburgundian=76,,23
 
 “My friend is very capable. Why, I could tell a tale﻿—”
 e:otherburgundian=happy
@@ -5792,7 +5792,7 @@ On the eighth morning a scout came to Captain Morgan.
 
 
 “The way is blocked, sir. They have thrown up a little earthwork in front of us and mounted cannons.”
-n:scout=John Q. Scout;s=scout;x:scout=hat;e:scout=serious
+n:scout=John Q. Scout;s=scout;x:scout=hat;e:scout=serious;z:scout=70,41,15
 
 At a command, the head of the wriggling column swung to the left and began to gnaw its way through thicker underbrush.
 s=
@@ -5930,7 +5930,7 @@ Then a red monster broke into a slow run, and immediately the whole band was run
 
 
 “They will trample these robbers into the grass,” said a Spanish officer wisely.
-n:spanishofficer=John Q. Officer;s=spanishofficer;x:spanishofficer=hat;e:spanishofficer=smirking
+n:spanishofficer=John Q. Officer;s=spanishofficer;x:spanishofficer=hat;e:spanishofficer=smirking;z:spanishofficer=70,47,17
 
 “Where they pass, we shall find buttons, pieces of weapons﻿—nothing more﻿—on the bloody ground.”
 e:spanishofficer=serious
@@ -5966,7 +5966,7 @@ The men would crowd through the entrance﻿—cries and a scream or two. An old 
 
 
 “Hi!” she screamed to a window across the way.
-n:panamawoman=Jane Q. Panamanian;s=panamawoman;e:panamawoman=annoyed
+n:panamawoman=Jane Q. Panamanian;s=panamawoman;e:panamawoman=annoyed;z:panamawoman=70,80,16
 
 “Look at this, will you! These thieves look very much like our own Spaniards. They are not devils at all, but only men.”
 
@@ -6053,7 +6053,7 @@ Prisoners were brought in to be put to the torture with a thumbscrew taken from 
 s=none
 
 “Kneel! Your wealth?”
-n:torturer=John Q. Interrogator;s=torturer;e:torturer=serious
+n:torturer=John Q. Interrogator;s=torturer;e:torturer=serious;z:torturer=60,,11
 
 Silence.
 s=none
@@ -6062,7 +6062,7 @@ s=none
 s=torturer;e:torturer=scowling
 
 “Mercy! Mercy! I will lead you; I swear it. A cistern near my house.”
-n:prisoner1=John Q. Prisoner;s=prisoner1;e:prisoner1=fearful
+n:prisoner1=John Q. Prisoner;s=prisoner1;e:prisoner1=fearful;z:prisoner1=63,42,13
 
 Another﻿—
 s=none
@@ -6071,7 +6071,7 @@ s=none
 s=torturer;e:torturer=serious
 
 “I will lead you.”
-n:prisoner2=John Q. Prisoner;s=prisoner2;e:prisoner2=fearful
+n:prisoner2=John Q. Prisoner;s=prisoner2;e:prisoner2=fearful;z:prisoner2=72,,15
 
 As regular, ruthless, and unfeeling they were as master slaughterers in a cow pen.
 s=none
@@ -6167,7 +6167,7 @@ On one of the stone seats of the garden a woman was sitting. She pulled a yellow
 m=break,1;m=nospace,1
 
 “I would pluck the flower of the day for you, my love, where it grows in the dawning.”
-n:ysobel=?;s=ysobel;x:ysobel=;e:ysobel=happy
+n:ysobel=?;s=ysobel;x:ysobel=;e:ysobel=happy;z:ysobel=94,29,24
 
 Her eyes were black, but opaque.
 s=none
@@ -6539,7 +6539,7 @@ The captain was pointing a heavy pistol.
 s=none
 
 “It’s nothing, sir﻿—only a little crucifix! I found it.”
-s=jones;e:jones=nervous
+s=jones;e:jones=nervous;z:jones=80,47,8
 
 He drew out a golden cross studded with diamonds, and on it a Christ of ivory.
 s=none
@@ -6659,7 +6659,7 @@ Then a dawning relief came into her face. She motioned the aged duenna to her an
 s=none
 
 “It is true,” said the old woman.
-n:duenna=Jane Q. Duenna;s=duenna;e:duenna=serious
+n:duenna=Jane Q. Duenna;s=duenna;e:duenna=serious;z:duenna=66,,15
 
 “It is true.”
 e:duenna=excited
@@ -6947,7 +6947,7 @@ The lace had been torn from his neck, and a little stream of blood ran from one 
 
 
 “Here is a Spaniard, sir,” the leader said.
-n:buccaneer1=John Q. Buccaneer;s=buccaneer1;e:buccaneer1=serious
+n:buccaneer1=John Q. Buccaneer;s=buccaneer1;e:buccaneer1=serious;z:buccaneer1=72,,16
 
 “He came to the city bearing a white flag. Shall we respect the white flag, sir? He has silver on his saddle. Shall we kill him, sir? Perhaps he is a spy.”
 e:buccaneer1=nervous
@@ -7031,7 +7031,7 @@ s=henry;e:henry=weary
 e:henry=wary
 
 “He offers ransom, Señor. He has reason to wish his wife with him again.”
-s=ransom;e:ransom=contemplative
+s=ransom;e:ransom=contemplative;z:ransom=90,125,29
 
 “What ransom does he offer?”
 s=henry;e:henry=curious
@@ -7124,7 +7124,7 @@ In a corner of the warehouse sat The Burgundian and his one-armed protector.
 n:otherburgundian=’Toine, the Other Burgundian;s=otherburgundian;e:otherburgundian=happy
 
 “I see her, ’Toine, and it is good of you. Do not think I do not appreciate your trouble for my pleasure. But I am silly enough to have an ideal, even in copulation. This proves to me that I am still an artist, if not a gentleman.”
-n:burgundian=Emil, the Burgundian;s=burgundian;e:burgundian=smirking
+n:burgundian=Emil, the Burgundian;s=burgundian;e:burgundian=smirking;z:burgundian=90,54,12
 
 “But see, Emil. Notice for a moment the fullness of her bosom.”
 s=otherburgundian
@@ -7774,11 +7774,14 @@ Henry glanced with apprehension at the soldiers who surrounded him.
 “Am I under arrest?” he asked of the cavalier who walked beside him.
 s=henry;x:henry=hat;e:henry=wary
 
-“Under arrest!” The man laughed.
-n:cavalier=John Q. Cavalier;s=cavalier;e:cavalier=happy
+“Under arrest!”
+n:cavalier=John Q. Cavalier;s=cavalier;e:cavalier=happy;z:cavalier=67,,16
+
+The man laughed.
+s=
 
 “No! We couldn’t arrest you if we would.”<e>TODO: groucho</e>
-
+s=cavalier
 
 “The mob would tear us to pieces. And if we did succeed in the arrest, they would rip out the stones of the jail with their fingers to free you.”
 
@@ -7790,7 +7793,7 @@ They arrived at the mansion of the Governor.
 b=governor-study;s=none
 
 “Captain Morgan,” said Governor Moddyford, when they were alone,
-n:moddyford=Governor Moddyford;s=moddyford;e:moddyford=serious
+n:moddyford=Governor Moddyford;s=moddyford;e:moddyford=serious;z:moddyford=65,52,13
 
 “I don’t know whether my news is good or bad. Word of your conquest has come to the ears of the King. Both of us are ordered to England.”
 e:moddyford=thinking
@@ -7904,7 +7907,7 @@ Meanwhile, in another room Lady Moddyford was earnestly talking to Elizabeth.
 n:ladymoddyford=Lady Moddyford;s=ladymoddyford;e:ladymoddyford=serious
 
 “Look at him in another light. He is rich, well-favored. You understand, my dear, that it is impossible to be delicate about this, and I do not know that it would be desirable even if it were possible.”
-e:ladymoddyford=smirking
+e:ladymoddyford=smirking;z:ladymoddyford=70,,18
 
 “Why don’t you marry your cousin? If nothing else came of it, you would be the one woman on earth who could not criticize her husband’s relatives.”
 e:ladymoddyford=smirking
@@ -8222,13 +8225,13 @@ A bright fire crackled on the hearth, throwing its flickerings on the books whic
 
 
 “I knighted him this afternoon,” the King was saying.
-n:charles=King Charles II;s=charles;e:charles=smirking
+n:charles=King Charles II;s=charles;e:charles=smirking;z:charles=76,49,21
 
 “He got pardon and a knighthood for two thousand pounds.”
 e:charles=serious
 
 “Well, two thousand pounds﻿—” murmured John Evelyn.
-n:evelyn=John Evelyn;s=evelyn;e:evelyn=wary
+n:evelyn=John Evelyn;s=evelyn;e:evelyn=wary;z:evelyn=73,48,18
 
 “Certain tradesmen will, perhaps, bless his knighthood.”
 e:evelyn=smirking
@@ -8498,13 +8501,13 @@ The droning voices of counsel were only louder instruments against the humming o
 
 
 “It was the fifteenth of the month, my lord. Williamson went to the Cartwright property for the purpose of determining﻿—determining to his own satisfaction, my lord, whether the tree stood as described. It was while he was there﻿—”
-n:lawyer=John Q. Lawyer;s=lawyer;e:lawyer=serious
+n:lawyer=John Q. Lawyer;s=lawyer;e:lawyer=serious;z:lawyer=73,53,18
 
 The case sang to its monotonous conclusion. Sir Henry, behind his broad table, stirred sleepily. Now the guards brought in a sullen vagrant, clothed in rags of old sail.
 s=none
 
 “Charged with stealing four biscuits and a mirror from So-and-So, my lord.”
-n:courtguard=John Q. Guard;s=courtguard;e:courtguard=serious
+n:courtguard=John Q. Guard;s=courtguard;e:courtguard=serious;z:courtguard=80,,27
 
 “The proof?”
 s=henry;x:henry=judge;e:henry=weary
@@ -8519,7 +8522,7 @@ The prisoner’s face became even more sullen.
 s=none
 
 “I told ’em.”
-n:vagrant=John Q. Vagrant;s=vagrant;e:vagrant=annoyed
+n:vagrant=John Q. Vagrant;s=vagrant;e:vagrant=annoyed;z:vagrant=72,49,18
 
 “My lord,” the guard prompted.
 s=courtguard;e:courtguard=annoyed
@@ -8915,7 +8918,7 @@ He was too tired or too indifferent to keep them open. He heard the doctor come 
 
 
 “I am sorry, Lady Morgan. There is nothing to do now. I do not even know what is the matter with him. Some old jungle fever, perhaps. I could bleed him again, I suppose, but we have taken a great deal of blood already, and it seems to do no good.”
-n:doctor=John Q. Doctor;s=doctor;e:doctor=contemplative
+n:doctor=John Q. Doctor;s=doctor;e:doctor=contemplative;z:doctor=75,73,19
 
 “However, if he begins to sink, I shall try it again.”
 e:doctor=thinking
@@ -8990,7 +8993,7 @@ Henry felt a warm, soft hand take his. A soothing voice was talking to him. But 
 
 
 “God is Love,” the voice was saying.
-n:vicar=John Q. Vicar;s=vicar;e:vicar=sadsmile
+n:vicar=John Q. Vicar;s=vicar;e:vicar=sadsmile;z:vicar=73,48,22
 
 “You must put your faith in God.”
 e:vicar=serious
@@ -9206,7 +9209,7 @@ She was girdled with cornflowers, and her eyes were strangely puzzled and bright
 
 
 “I am Elizabeth,” she said.
-n:welshliz=Elizabeth;s=welshliz;e:welshliz=contemplative
+n:welshliz=Elizabeth;s=welshliz;e:welshliz=contemplative;z:welshliz=72,58,15
 
 “You did not come to see me before you went away.”
 e:welshliz=sadsmile
