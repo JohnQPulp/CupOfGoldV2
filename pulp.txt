@@ -44,7 +44,7 @@ Here lay the history of the house, shameful and glorious. But the family was few
 
 
 There was Old Robert, for instance, sitting in his high-backed chair, sitting and smiling into the fire. His smile was perplexity and a strange, passive defiance.
-n:robert=Robert Morgan;a:robert=middle
+n:robert=Robert Morgan
 
 You would have said he sought to make that Fate which was responsible for his being, a little ashamed of itself by smiling at it.
 
@@ -6778,10 +6778,10 @@ s=coeur;e:coeur=annoyed
 He paused.
 s=none
 
-“It was told me, sir, that the Red Saint is here.” Coeur de Gris laughed at his own ill-concealed emotion.
+“It was told me, sir, that the Red Saint is here.”
 s=coeur;e:coeur=wary
 
-He changed his manner with an effort of will. His tone became jocular.
+Coeur de Gris laughed at his own ill-concealed emotion. He changed his manner with an effort of will. His tone became jocular.
 s=none
 
 “Tell me the truth, sir. It is a small gift to a man to know what he has missed. Many people have no other gift during their whole lives.”
