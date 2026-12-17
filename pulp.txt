@@ -1,5 +1,5 @@
 Cup of Gold<br>A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference to History<br>John Steinbeck<e>Steinbeck, the pirate-adventure novelist. Obviously.</e>
-b=title;h=thinker-as-speaker;t=author;z:author=80,41,20
+b=title;h=thinker-as-speaker;n:authorsprite=;t=authorsprite;z:authorsprite=80,41,20
 
 ## Chapter I
 r=wales-valley
