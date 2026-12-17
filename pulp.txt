@@ -215,7 +215,7 @@ Young Henry had risen, and now he cried:
 s=none
 
 “Where have you been to, man﻿—where?”
-s=henry;e:henry=excited;z:henry-aboy=65,,15
+s=henry;e:henry=excited;z:henry-aboy=64,49,14
 
 “Where? Why, I’ve been out to the Indies, that’s where I’ve been; to Goaves and to Tortuga﻿—that’s the turtle﻿—and to Jamaica and the thick woods of Hispaniola for the hunting of cattle. I’ve been all there.”
 s=dafydd;e:dafydd=weary
@@ -599,7 +599,7 @@ The day was light, for winter had inched back a bit and returned its hostage to 
 
 
 “You have been thinking as I asked you?”
-s=robert;x:robert=hat;e:robert=curious
+s=robert;x:robert=;e:robert=curious
 
 Robert spoke quietly.
 s=none
@@ -608,7 +608,7 @@ Henry started. He did not know that the man, kneeling as though in adoration of 
 
 
 “Yes, father,” he said.
-s=henry;x:henry=hat;e:henry=contemplative
+s=henry;x:henry=;e:henry=contemplative
 
 “How could I help be thinking?”
 e:henry=wary
@@ -1016,7 +1016,7 @@ Footsteps were coming down the path behind him, loud clashes in the quiet night,
 
 
 “Might it be William?” Henry asked politely, while the road-mender stopped in the path and shifted his pick from one shoulder to the other.
-s=henry;x:henry=hat;e:henry=curious
+s=henry;x:henry=;e:henry=curious
 
 “It’s William right enough. And what are you doing on the path, and the dark come?”
 n:william=William;s=william;;e:william=annoyed;z:william=72,47,20
@@ -1775,13 +1775,13 @@ She lay there lifting slightly on a slow swell, champing, impatient to be flying
 
 
 “Oh, it’s a grand ship﻿—a fine ship,” cried Henry, wonder-struck.
-s=henry;x:henry=hat;e:henry=excited
+s=henry;x:henry=;e:henry=excited
 
 Tim was proud.
 s=none
 
 “But only come aboard of her, and see the fittings﻿—all new. I’ll be talking with the master about you.”
-s=tim;x:tim=hat;e:tim=excited
+s=tim;x:tim=;e:tim=excited
 
 Henry stood in the waist while the big seaman walked aft and pulled his cap before a lean skeleton of a man in a worn uniform.
 ;s=none
@@ -1949,7 +1949,7 @@ n:oldsailor=John Q. Sailor;s=oldsailor;x:oldsailor=hat;e:oldsailor=happy;z:oldsa
 e:oldsailor=contemplative
 
 “Why, I’d like to, if I could learn the workings,” Henry said.
-s=henry;x:henry=hat;e:henry=excited
+s=henry;x:henry=;e:henry=excited
 
 “It’s not so hard to learn the workings. You must learn first to bear things that landsmen never heard of. That’s the first thing. It’s very cruel, but you may never leave it once you start.”
 s=oldsailor;e:oldsailor=wary
@@ -2000,7 +2000,7 @@ The Bo’s’n, Tim, had come up with his last words, and now he took Henry’s 
 s=none
 
 “True for you,” he said;
-s=tim;x:tim=hat;e:tim=serious
+s=tim;x:tim=;e:tim=serious
 
 “but do not let it get back to him that you say such things or even hear them with your ears, or he will be demonstrating the might of God to you with a rope’s end.”
 e:tim=wary
@@ -2324,7 +2324,7 @@ Henry went back to where the Englishman and the captain were standing. He was am
 s=none
 
 “I might give ten,” he said to the captain.
-n:flower=?;s=flower;x:flower=hat;e:flower=wary;z:flower=70,56,15
+n:flower=?;s=flower;x:flower=;e:flower=wary;z:flower=70,56,15
 
 “Twelve!” the captain snapped.
 s=captain
@@ -2507,7 +2507,7 @@ The others always landed knowing their lot, and displaying a sullen rancor which
 
 
 “Do not be so hurt, child,” the planter said.
-s=flower;x:flower=hat;e:flower=sadsmile
+s=flower;x:flower=;e:flower=sadsmile
 
 “You are very young to be coming to the islands. In a few years you will be a man, and strong.”
 e:flower=happy
@@ -2675,7 +2675,7 @@ He seized a torch and rushed into the fields. And Henry Morgan shot him dead as 
 
 
 “Who knows the work as well as I do, and whom can you trust more, sir?” young Henry asked the planter.
-s=henry;x:henry=hat
+s=henry;x:henry=
 
 “I have learned things in the books and from my watching that will make this plantation a hundred times more productive.”
 e:henry=excited
@@ -3233,10 +3233,10 @@ James Flower, sitting in the canoe’s stern, was very red and very silent. But 
 
 
 “There are books on the shelves that you have never read.”
-s=flower;x:flower=hat;e:flower=nervous
+s=flower;x:flower=;e:flower=nervous
 
 “I shall come back, one day, and read them.”
-s=henry;x:henry=hat;e:henry=happy
+s=henry;x:henry=;e:henry=happy
 
 “There are things in my mind I have never told you, boy.”
 s=flower
@@ -3506,7 +3506,7 @@ In the street, Henry walked moodily along. He saw his cousin a short distance ah
 b=portroyal-street
 
 “Perhaps she wishes to speak with me,” Henry thought, and quickened his steps to come up with her.
-t=henry;x:henry=hat;e:henry=curious
+t=henry;x:henry=;e:henry=curious
 
 He saw, incredulously, what the darkened room had hidden. She was only a little girl, not more than fourteen at the most. Elizabeth looked up as he came beside her.
 t=none
@@ -4400,7 +4400,7 @@ His ships flew out to the bay of Maracaibo and the town was frantic in defense.
 b=action;f=fade;s=none
 
 “Run into this bottle harbor! Yes, under the guns!”
-s=henry;x:henry=hat;e:henry=serious
+s=henry;x:henry=;e:henry=serious
 
 Cannon balls cried through the air and struck up clouds of dirt from the walls, but the defense held ground.
 s=none
@@ -4472,7 +4472,7 @@ t=henry;e:henry=nervous
 t=;s=henry;;e:henry=sadsmile
 
 “I have done what was necessary, sir.”
-s=coeur;x:coeur=hat;e:coeur=serious
+s=coeur;x:coeur=;e:coeur=serious
 
 “But you fought finely. I saw you when we engaged. Now I have made you my lieutenant in the field, my second in command. You are brave, you are sagacious, and you are my friend.”
 s=henry
@@ -4670,7 +4670,7 @@ For a long time he had wondered,
 
 
 “What is Henry doing now? what seeing now?”
-t=robert;x:robert=hat;e:robert=curious;z:robert=68,80,17
+t=robert;x:robert=;e:robert=curious;z:robert=68,80,17
 
 And then the boy had faded slightly, had come to be like people in old books﻿—not quite real, yet real enough to be remembered.
 t=none
@@ -5576,13 +5576,13 @@ Once Coeur de Gris was driven to his knees by the heat, but immediately he rose 
 
 
 “Perhaps we should be resting here,” he said.
-s=henry;x:henry=hat;e:henry=weary
+s=henry;x:henry=;e:henry=weary
 
 “The men are exhausted.”
 
 
 “But no. We must go on and go on,” Coeur de Gris replied.
-s=coeur;x:coeur=hat;e:coeur=serious
+s=coeur;x:coeur=;e:coeur=serious
 
 “If we stop here, the men will only be weaker when we start again.”
 e:coeur=weary
@@ -6500,7 +6500,7 @@ Those houses which had been made of cedar were vanished into the frames of smoki
 
 
 “Their faces will be black before the night,” Henry thought.
-t=henry;x:henry=hat;e:henry=serious
+t=henry;x:henry=;e:henry=serious
 
 “I must have them removed or the sickness will come.”
 
@@ -7145,7 +7145,7 @@ Grippo was seated in the middle of the floor, sullenly counting the buttons on h
 s=none
 
 “﻿—eight, nine﻿—There were ten. Some bastard has stolen my button. Ah, this world of thieves! It is too much. I would kill for that button. It was my favorite button. One, two, three﻿—Why there are ten. One, two, three, four﻿—”
-s=grippo;e:grippo=confused
+s=grippo;e:grippo=confused;a:grippo=old
 
 About him the dancers rocked and the air was reeking with the shrill cries of the flutes.
 s=none
@@ -7601,7 +7601,7 @@ Henry shook the hand from his shoulder.
 s=none
 
 “I have nothing to tell you,” he said brusquely.
-s=henry;x:henry=hat,scratched;e:henry=annoyed
+s=henry;x:henry=scratched;e:henry=annoyed
 
 “Ah; but then I will tell you something. Perhaps you wondered why the husband of this woman was willing to pay such a vast sum for her. She is only a woman, you say.”
 s=ransom;e:ransom=contemplative
@@ -7772,7 +7772,7 @@ Henry glanced with apprehension at the soldiers who surrounded him.
 
 
 “Am I under arrest?” he asked of the cavalier who walked beside him.
-s=henry;x:henry=hat;e:henry=wary
+s=henry;x:henry=;e:henry=wary
 
 “Under arrest!”
 n:cavalier=John Q. Cavalier;s=cavalier;e:cavalier=happy;z:cavalier=67,,16
@@ -8792,7 +8792,7 @@ s=elizabeth;e:elizabeth=annoyed
 e:elizabeth=suspicious
 
 “Open your hand, my dear. I have a gift for you.”
-s=henry;x:henry=hat;e:henry=sadsmile
+s=henry;x:henry=;e:henry=sadsmile
 
 He dropped the rose pearl into her palm.
 s=none
