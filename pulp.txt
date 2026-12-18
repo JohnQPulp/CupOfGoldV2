@@ -1,5 +1,5 @@
 Cup of Gold<br>A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference to History<br>John Steinbeck<e>Steinbeck, the pirate-adventure novelist. Obviously.</e>
-b=title;h=thinker-as-speaker;n:authorsprite=;t=authorsprite;z:authorsprite=80,41,20
+b=title;h=no-expressions;n:authorsprite=;t=authorsprite;z:authorsprite=80,41,20
 
 ## Chapter I
 r=wales-valley
@@ -80,22 +80,19 @@ Such matters as had so obviously no connection either with the church or with th
 
 
 Old Robert had loved his wife so well and so long that he could think sharp things about her, and the thoughts could not injure his affection.
-f:b:morgan-hearth=blur(3px)
+
 
 When she had come home this afternoon, raging over the price of a pair of shoes she hadn’t wanted anyway, he had considered:
-
+f:b:morgan-hearth=blur(3px)
 
 “Her life is like a book crowded with mighty events. Every day she rises to the peak of some tremendous climax which has to do with buttons or a neighbor’s wedding.”
 t=robert;e:robert=thinking
 
-“I think that when true tragedy comes in upon her, she will not see it over her range of anthills. Perhaps this is luck,” he thought, and then﻿—
-e:robert=contemplative;m=break,1;m=nospace,1
-
-“I wonder, now, how she would compare the king’s own death with the loss of one of the sow’s red pigs.”
-e:robert=smirking
+“I think that when true tragedy comes in upon her, she will not see it over her range of anthills. Perhaps this is luck,” he thought, and then﻿—“I wonder, now, how she would compare the king’s own death with the loss of one of the sow’s red pigs.”
+e:robert=contemplative;
 
 Mother Morgan was too busy with the day itself to be bothered with the foolishness of abstractions. Someone in the family had to be practical or the thatch would blow away﻿—and what could you expect of a pack of dreamers like Robert and Gwenliana and her son Henry?
-t=none
+t=none;
 
 She loved her husband with a queer mixture of pity and contempt born of his failings and his goodness.
 
@@ -104,12 +101,9 @@ Young Henry, her son, she worshiped, though of course she could not trust him to
 n:henry=Henry Morgan;a:henry=boy
 
 She had fed them and trimmed the lamp. Breakfast was on the fire. Now she searched about for something to mend, as though she did not mend everything the moment it was torn.
+f:b:morgan-hearth=
 
-
-In the midst of her search for busyness she paused and glanced sharply at young Henry. It was the kind of harsh, affectionate look which says,
-
-
-“I wonder, now, if he is not in the way of catching cold there on the floor.”
+In the midst of her search for busyness she paused and glanced sharply at young Henry. It was the kind of harsh, affectionate look which says, “I wonder, now, if he is not in the way of catching cold there on the floor.”
 m=dialogue,1
 
 And Henry squirmed, wondering what things he had neglected to do that afternoon. But immediately she caught up a cloth and went to dusting, and the boy was reassured.
@@ -121,29 +115,20 @@ He lay propped on one elbow and stared past the fire into his thoughts. The long
 It was a desire for a thing he could not name. Perhaps the same force moved him which collected the birds into exploring parties and made the animals nervously sniff upwind for the scent of winter.
 
 
-Young Henry was conscious, this night, that he had lived on for fifteen tedious years without accomplishing any single thing of importance. And had his mother known his feeling, she would have said,
-
-
-“He is growing.”
+Young Henry was conscious, this night, that he had lived on for fifteen tedious years without accomplishing any single thing of importance. And had his mother known his feeling, she would have said, “He is growing.”
 m=dialogue,1
 
-And his father would have repeated after her,
-
-
-“Yes, the boy is growing.”
+And his father would have repeated after her, “Yes, the boy is growing.” But neither would have understood what the other meant.
 m=dialogue,1
-
-But neither would have understood what the other meant.
-
 
 Henry, if you considered his face, drew from his parents almost equally. His cheek bones were high and hard, his chin firm, his upper lip short and thin like his mother’s.
 
 
-But there, too, were the sensual underlip, and the fine nose, and the eyes which looked out on dreams; these were Old Robert’s features, and his was the thick, wiry hair coiled like black springs against the head.
-
+But there, too, were the <u>sensual underlip</u>, and the fine nose, and the eyes which looked out on dreams; these were Old Robert’s features, and his was the thick, wiry hair coiled like black springs against the head.
+b=morgan-hearth-lips
 
 But though there was complete indecision in Robert’s face, there was a great quantity of decision in Henry’s if only he could find something about which to decide.
-
+b=morgan-hearth
 
 Here were three before the fire, Robert and Gwenliana and young Henry, whose eyes looked out beyond the walls and saw unbodied things﻿—looked into the night for the ghosts.
 
@@ -166,14 +151,20 @@ s=mother;e:mother=annoyed;z:mother=80,,26
 Such was her method. She poked a large fire to make it smaller, and, when it died, she stirred the embers violently to restore the flame.
 s=none
 
-A faint sound of footsteps came along the high-road﻿—a sound that might have been the wind or those walking things which cannot be seen. The steps grew louder, then stopped in front of the door from whence came a timid knocking.
+A faint sound of footsteps came along the high-road﻿—a sound that might have been the wind or those walking things which cannot be seen.
+
+
+The steps grew louder, then stopped in front of the door from whence came a timid knocking.
 
 
 “Come!” Robert called.
 s=robert;e:robert=sadsmile
 
-The door opened softly, and there, lighted against the black night, stood a bent, feeble man with eyes like weak flames. He paused on the threshold as though undecided, but in a moment advanced into the room, asking in a strange, creaking voice,
-s=none
+The door opened softly, and there, lighted against the black night, stood a bent, feeble man with eyes like weak flames.
+s=none;b=morgan-hearth-flames
+
+He paused on the threshold as though undecided, but in a moment advanced into the room, asking in a strange, creaking voice,
+b=morgan-hearth
 
 “Will you be knowing me, I wonder, Robert Morgan? Will you be knowing me that have been out so long?”
 n:dafydd=?;s=dafydd;e:dafydd=nervous;z:dafydd=80,55,18
@@ -184,44 +175,38 @@ s=none
 Robert searched the shrunken face.
 
 
-“Know you?” he said.
+“Know you?” he said. “I do not think﻿—wait!﻿—can it be Dafydd? our little farm lad Dafydd that went away to sea years past?”
 n:dafydd=Dafydd;s=robert;e:robert=curious
-
-“I do not think﻿—wait!﻿—can it be Dafydd? our little farm lad Dafydd that went away to sea years past?”
-e:robert=surprised
 
 A look of complete relief came into the face of the wayfarer. He might have been applying some delicate, fearful test to Robert Morgan. Now he chuckled.
 s=none
 
-“It’s Dafydd, sure, and rich﻿—and cold.” He finished with a wistfulness like a recurring pain.
+“It’s Dafydd, sure, and rich﻿—and cold.”
 s=dafydd;e:dafydd=sadsmile
+
+He finished with a wistfulness like a recurring pain.
+s=
 
 Dafydd was gray-white and toughened like a dry hide. The skin of his face was stiff and thick so that he seemed to change expression with slow, conscious effort.
 s=none
 
-“I’m cold, Robert,” his queer, dry voice went on.
+“I’m cold, Robert,” his queer, dry voice went on. “I can’t seem ever to get warm again.”
 s=dafydd;e:dafydd=weary
 
-“I can’t seem ever to get warm again. But anyway I’m rich,”﻿—
-m=break,1;m=nospace,1;e:dafydd=unhappy;b=morgan-hearth-anyway
-
-as though he hoped these two might balance﻿—
-s=;m=break,1;m=nospace,1;b=morgan-hearth
-
-“rich along with him they call Pierre le Grand.”
-e:dafydd=smirking;s=dafydd
+“<u>But anyway</u> I’m rich,”﻿—as though he hoped these two might balance﻿—“rich along with him they call Pierre le Grand.”
+e:dafydd=unhappy;b=morgan-hearth-anyway
 
 Young Henry had risen, and now he cried:
-s=none
+s=none;b=morgan-hearth
 
 “Where have you been to, man﻿—where?”
 s=henry;e:henry=excited;z:henry-aboy=64,49,14
 
 “Where? Why, I’ve been out to the Indies, that’s where I’ve been; to Goaves and to Tortuga﻿—that’s the turtle﻿—and to Jamaica and the thick woods of Hispaniola for the hunting of cattle. I’ve been all there.”
-s=dafydd;e:dafydd=weary
+s=dafydd;e:dafydd=weary;b=morgan-hearth-mix
 
 “You’ll be sitting down, Dafydd,” Mother Morgan interrupted.
-s=mother;e:mother=serious
+s=mother;e:mother=serious;b=morgan-hearth
 
 She spoke as though he had never been away.
 s=none
@@ -268,8 +253,11 @@ s=dafydd;e:dafydd=serious
 “Twenty-four of us there was﻿—only twenty-four and ragged﻿—but, Robert, we did horrid things with those same long knives. It’s no good for a man that was a farm lad to be doing such things and then thinking about them.”
 e:dafydd=upset
 
-“There was a fine captain﻿—and we hung him up by his thumbs before we killed him. I don’t know why we did it; I helped and I don’t know why. Some said he was a damned Papist, but then, so was Pierre le Grand, I think.”
+“There was a fine captain﻿—and we hung him up by his thumbs before we killed him. I don’t know why we did it; I helped and I don’t know why.”
 e:dafydd=unhappy
+
+“Some said he was a damned Papist, but then, so was Pierre le Grand, I think.”<e>"<a href='https://en.wikipedia.org/wiki/Pierre_le_Grand_(pirate)#:~:text=He%20then%20disappears%20from%20history.'>He then disappears from history</a>, I think."</e>
+
 
 “Some we pushed into the sea with their breast plates shining and shimmering as they went down﻿—grand Spanish soldiers and bubbles coming out of their mouths. You can see deep into the water there.”
 e:dafydd=weary
@@ -2227,11 +2215,8 @@ s=henry;e:henry=curious
 “Ah, but Pierre took one rich ship and then ran home to France! He was a fearful gambler, not a wise man. And he may yet come back to the Coast and lose it all and his head too.”
 s=cook;e:cook=smirking
 
-“Still,” said Henry with a grown finality,
+“Still,” said Henry with a grown finality, “still, I think it could be done, so only a man thought about it and considered it.”
 s=henry;e:henry=serious
-
-“still, I think it could be done, so only a man thought about it and considered it.”
-
 
 —
 s=none
