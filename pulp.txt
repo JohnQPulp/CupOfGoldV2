@@ -74,7 +74,7 @@ When, after one of her mystic recitations, the scissors were not discovered unde
 
 
 This play of claque to a simpleton was a harsh tax on the convictions of Mother Morgan. It outraged her nature, for she was one who had, apparently, come into the world to be a scourge to all foolishness.
-n:mother=Mother Morgan
+n:mother=“Mother” Morgan
 
 Such matters as had so obviously no connection either with the church or with the prices of things were plainly nonsense.
 
@@ -274,11 +274,8 @@ e:dafydd=sadsmile
 Robert was smiling with tightened lips. Now and then his eyes wandered to the boy where he knelt on the hearth. Henry was taut with attention, gluttonously feeding on the words. When Robert spoke, he avoided Dafydd’s eyes.
 s=none
 
-“Your soul’s burdening you,” he said.
+“Your soul’s burdening you,” he said. “You’d best have a talk with the Curate the morning﻿—but about what I don’t know.”
 s=robert;e:robert=wary
-
-“You’d best have a talk with the Curate the morning﻿—but about what I don’t know.”
-e:robert=serious
 
 “No, no; It’s not my soul at all,” Dafydd went on quickly.
 s=dafydd;e:dafydd=upset
@@ -301,23 +298,20 @@ e:dafydd=nervous
 He rolled back his sleeve, and Robert in disgust motioned him to cover the sick white horror which festered on his arm.
 s=none
 
-“It was only a little scratch of an arrow﻿—you could hardly see it; but it’ll be killing me before years, I guess. There’s other things in me, Robert. Even the humans are poisonous, and a song the sailors sing about that.”<e>TODO: syphilis</e>
-s=dafydd;e:dafydd=wary
+“It was only a little scratch of an arrow﻿—you could hardly see it; but it’ll be killing me before years, I guess.”
+s=dafydd;e:dafydd=wary;
+
+“There’s other things in me, Robert. Even the humans are poisonous, and a song the sailors sing about that.”
+b=morgan-hearth-bad-blood
 
 Now young Henry started up excitedly.
-s=none
+s=none;b=morgan-hearth
 
-“But the Indians,” he cried;
+“But the Indians,” he cried; “those Indians and their arrows. Tell me about them! Do they fight much? How do they look?”
 s=henry
 
-“those Indians and their arrows. Tell me about them! Do they fight much? How do they look?”
-e:henry=curious
-
-“Fight?” said Dafydd.
+“Fight?” said Dafydd. “Yes, they fight always; fight for a love that’s in it. When they do not be fighting the men of Spain, they’re at killing amongst themselves.”<e>Indians be fighting.</e>
 s=dafydd;e:dafydd=weary
-
-“Yes, they fight always; fight for a love that’s in it. When they do not be fighting the men of Spain, they’re at killing amongst themselves.”
-e:dafydd=serious
 
 “Lithe as snakes they are, and quick and quiet and brown as ferrets; the very devil for getting out of sight before a man might get a shot at them.”
 e:dafydd=contemplative
@@ -331,10 +325,7 @@ s=none
 “Why, boy, can you think what they would be doing to a man that might get himself taken in a skirmish? They stick him full of long jungle thorns from his head to his toes, and on the thick end of every thorn a ball of fluff like wool.”
 s=dafydd;e:dafydd=fearful
 
-“Then the poor captive man stands in a circle of naked savages while they set light to the fluff. And that Indian that does not be singing while he burns there like a torch, is cursed and called a coward.”
-
-
-“Now, can you imagine any white man doing that?”<e>It's the 1920s and ironical racism is in. (Also: regular racism.)</e>
+“Then the poor captive man stands in a circle of naked savages while they set light to the fluff. And that Indian that does not be singing while he burns there like a torch, is cursed and called a coward. Now, can you imagine any white man doing that?”
 e:dafydd=wary
 
 “But dogs they fear, because the Spaniards hunt them with huge mastiffs when they’re at slave gathering for the mines; and slavery is horrible to them.”
@@ -346,13 +337,10 @@ e:dafydd=unhappy
 He paused and stretched his thin hands into the fireplace until they were nearly touching the blaze. The light which had come into his eyes as he talked died out again.
 s=none
 
-“Oh, I’m tired, Robert﻿—so very tired,” he sighed,
+“Oh, I’m tired, Robert﻿—so very tired,” he sighed, “but there’s one thing I want to tell you before I sleep. Maybe the telling will ease me, and maybe I can speak it out and then forget about it for the one night.”
 s=dafydd;e:dafydd=weary
 
-“but there’s one thing I want to tell you before I sleep. Maybe the telling will ease me, and maybe I can speak it out and then forget about it for the one night. I must go back to the damned place.”
-e:dafydd=contemplative
-
-“I can never stay away from the jungle any more, because its hot breath is on me. Here, where I was born, I shiver and freeze. A month would find me dead.”
+“I must go back to the damned place. I can never stay away from the jungle any more, because its hot breath is on me. Here, where I was born, I shiver and freeze. A month would find me dead.”
 e:dafydd=fearful
 
 “This valley where I played and grew and worked has cast me out for a foul, hot thing. It cleans itself of me with the cold.”
@@ -386,19 +374,16 @@ s=robert;e:robert=serious
 e:robert=nervous
 
 “No‑o‑o,” Henry said slowly.
-s=henry;e:henry=contemplative
+s=henry;e:henry=contemplative;b=morgan-hearth-no
 
 “Of course not﻿—and how could they? The words have no meaning to you at all. But the sadness of Dafydd, and the hurt of him, and his poor, sick body﻿—aren’t you afraid of those? Do you want to go about the world weighed down with such a heart?”
-s=robert;e:robert=wary
+s=robert;e:robert=wary;b=morgan-hearth
 
 Young Henry considered long.
 s=none
 
-“I would not be like that,” he said at last.
+“I would not be like that,” he said at last. “I would be coming back very often for my blood’s sake.”
 s=henry;e:henry=serious
-
-“I would be coming back very often for my blood’s sake.”
-e:henry=sadsmile
 
 His father went on smiling valiantly.
 s=none
@@ -406,17 +391,20 @@ s=none
 “When will you be off, Henry? It will be lonely here without you.”
 s=robert;e:robert=unhappy
 
-“Why, I’ll go, now, as soon as I may,” said Henry; and it seemed that he was the older and Robert a little boy.
+“Why, I’ll go, now, as soon as I may,” said Henry;
 s=henry;e:henry=serious
+
+and it seemed that he was the older and Robert a little boy.
+s=
 
 “Henry, will you do two things for me before you go? Will you be thinking tonight of the long sleeplessness I’ll have because of you, and of how lost my days will be. And will you remember the hours your mother will fret about your underclothing and the state of your religion.”
 s=robert
 
-“That’s the first thing, Henry; but second, will you go up to old Merlin on the crag-top tomorrow and tell him of your going and listen to his words?”<e>TODO: acts of king arthur image</e>
-e:robert=serious
+“That’s the first thing, Henry; but second, will you <u>go up to old Merlin</u> on the crag-top tomorrow and tell him of your going and listen to his words?”<d><book>The Acts of King Arthur and His Noble Knights</book></d>
+e:robert=serious;b=morgan-hearth-merlin
 
 “He is wiser than you or I may ever be. There is a kind of magic he practices which may be a help to you. Will you do these two things, son?”
-e:robert=wary
+e:robert=wary;b=morgan-hearth
 
 Henry had become very sad.
 s=none
@@ -424,11 +412,14 @@ s=none
 “I would like to stay, my father, but you know﻿—”
 s=henry;e:henry=unhappy
 
-“Yes, boy.” Robert nodded.
+“Yes, boy.”
 s=robert;e:robert=serious
 
+Robert nodded.
+s=
+
 “It is my sorrow that I do know. I cannot be angry nor forbid your going, because I understand. I wish I might prevent it and whip you, thinking that I helped you.”
-e:robert=sadsmile
+e:robert=sadsmile;s=robert
 
 “But go to bed, Henry, and think and think when the light is out and the dark in around you.”
 e:robert=weary
@@ -436,11 +427,8 @@ e:robert=weary
 Old Robert sat dreaming in his chair after the boy had gone.
 s=none
 
-“Why do men like me want sons?” he wondered.
-t=robert;e:robert=thinking
-
-“It must be because they hope in their poor beaten souls that these new men, who are their blood, will do the things they were not strong enough nor wise enough nor brave enough to do.”
-e:robert=contemplative
+“Why do men like me want sons?” he wondered. “It must be because they hope in their poor beaten souls that these new men, who are their blood, will do the things they were not strong enough nor wise enough nor brave enough to do.”
+s=robert;e:robert=thinking
 
 “It is rather like another chance with life; like a new bag of coins at a table of luck after your fortune is gone. Perhaps the boy is doing what I might have done had I been brave enough years past.”
 e:robert=thinking
