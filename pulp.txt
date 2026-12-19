@@ -59,7 +59,7 @@ And so Old Robert sipped the burned ale of his own experimenting and smiled into
 
 
 Even his aged mother, Gwenliana, here beside him, shivering to the fire as though the very wind sounds about the house called in the cold to her, was not so judged incompetent.
-n:gwenliana=Gwenliana
+n:gwenliana=Gwenliana Morgan
 
 In the cottages there was a little fear of her and a great respect. Any day when she sat in the garden holding her necromantic court, you might see some farm lad blushing and hugging his hat across his chest while he listened to Gwenliana’s magic.
 
@@ -1453,16 +1453,13 @@ Down a long street he went until he came at last to the docks with their fields 
 There was loading of bundles and barrels and slaughtered animals into some of the ships, and others were sending out of their curved bellies goods in queer foreign boxes and sacks of braided straw.
 
 
-A tremendous bustle of excitement lived about the docks. The boy felt that holiday tingle which had come to him when men were putting up pavilions for a fair at home.
+A tremendous bustle of excitement lived about the docks. The boy felt <u>that holiday tingle</u> which had come to him when men were putting up pavilions for a fair at home.
+b=cardiff-street-santa
 
+A loud song burst out of a ship just getting underway, and the words were clear, beautiful foreign words. The water slapping smooth hulls was a joy to him to the point of pain. He felt that he had come home again to a known, loved place, after days and nights of mad delirium.
+b=cardiff-street
 
-A loud song burst out of a ship just getting underway, and the words were clear, beautiful foreign words. The water slapping smooth hulls was a joy to him to the point of pain.
-
-
-He felt that he had come home again to a known, loved place, after days and nights of mad delirium. Now a great song of many voices came from the moving barque, and its brown anchor rose from the water; its sails dropped from the yards and caught the morning wind.
-
-
-The barque slid from its berth and moved softly down the channel.
+Now a great song of many voices came from the moving barque, and its brown anchor rose from the water; its sails dropped from the yards and caught the morning wind. The barque slid from its berth and moved softly down the channel.
 
 
 Onward he walked to where the ships were careened, showing weeds and barnacles, gathered in many oceans, hanging to their shining sides.
@@ -1513,11 +1510,11 @@ Swedes and Danes and Finns were in from the whalers of the north ocean, dirty me
 Scattered among these foreign men were a few Cambrian farmers, looking frightened and self-conscious and alone. They had brought pigs and sheep from the country for victualing the ships, and now were bolting their food so that they might get home again before nightfall.
 
 
-These looked for security to three man-o’-war’s men wearing the King’s uniform who talked together by the door.
-
+These looked for security to three man-o’-war’s men wearing <u>the King’s uniform</u> who talked together by the door.
+b=three-dogs-cromwell
 
 Young Henry lost himself in the lovely clamor of the room. He was hearing new speech and seeing new sights: the earrings of the Genoese; the short knife-like swords of the Dutch; the colors of faces from beet red to wind-bitten brown.
-
+b=three-dogs
 
 All day he might have stood there with no knowledge in him of the passing of time.
 
