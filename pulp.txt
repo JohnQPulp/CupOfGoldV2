@@ -848,7 +848,7 @@ s=merlin;e:merlin=contemplative;b=merlin-house-abe
 b=merlin-house
 
 Now the night was closing in quickly, and Henry jumped to his feet.
-s=none;b=merlin-house;f:b:merlin-house=brightness(85%)
+s=none;b=merlin-house;
 
 “Oh, but I must be going! The dark is in!”
 s=henry;e:henry=nervous
@@ -872,10 +872,10 @@ s=none
 s=merlin;e:merlin=happy
 
 Henry looked back once as the black silhouette of the house sank behind the crag’s shoulder, but no light had flashed behind the windows. Old Merlin sat there pleading with his harps, and they echoed him jeeringly.
-;s=;f:b:merlin-house=brightness(85%) blur(3px)
+;s=;
 
 The boy quickened his steps down the path. All below was a black lake; and the farm lights stars’ reflections in its deep. The wind had died, leaving a thick silence on the hills.
-b=crag-path;f:b:crag-path=brightness(85%) blur(3px)
+f:b:merlin-house=blur(3px)
 
 Everywhere the sad, soundless ghosts flitted about their haunting. Henry walked carefully, his eyes on the path which glimmered pale blue before him.
 
@@ -889,14 +889,11 @@ b=crag-path
 He did not like her; sometimes he thought he had discovered hatred for her, and this he nursed and warmed only to feel it grow to a desire to see her.
 
 
-She was a thing of mystery. All girls and women hoarded something they never spoke of.<e>TODO: milk</e>
+She was a thing of mystery. All girls and women hoarded something they never spoke of.
+b=crag-path-milk
 
-
-His mother had terrific secrets about biscuits, and cried, sometimes, for no known reason.
-
-
-Another life went on inside of women﻿—some women﻿—ran parallel to their outward lives and yet never crossed them.
-
+His mother had terrific secrets about biscuits, and cried, sometimes, for no known reason. Another life went on inside of women﻿—some women﻿—ran parallel to their outward lives and yet never crossed them.
+b=crag-path
 
 A year before, Elizabeth had been a pretty child who whispered to the other girls and giggled and pulled hair when he was about; and then suddenly she had changed.
 
@@ -904,29 +901,23 @@ A year before, Elizabeth had been a pretty child who whispered to the other girl
 It was nothing Henry could see, exactly, but rather he felt that a deep, quiet understanding had been given her. It frightened him, this wisdom which had come all at once to Elizabeth.
 
 
-Then there was her body﻿—different somehow from his, and capable, it was whispered, of strange pleasures and alchemies. Even this flowering body she kept a secret thing.<e>Modernism and its consequences.</e>
+Then there was her body﻿—different somehow from his, and capable, it was whispered, of strange pleasures and alchemies. Even this flowering body she kept a secret thing.
+b=crag-path-mirror
 
-
-A time ago they had gone together to swim in the river, and she had been unconscious of it; but now she covered herself carefully from him and appeared stricken with the thought that he might see.
-
-
-Her new character frightened and embarrassed Henry.
-
+A time ago they had gone together to swim in the river, and she had been unconscious of it; but now she covered herself carefully from him and appeared stricken with the thought that he might see. Her new character frightened and embarrassed Henry.
+b=crag-path
 
 Sometimes he dreamed of her, and waked in agony lest she should ever know his dream.
 
 
-And sometimes it was a strange, shadowy composite of Elizabeth and his mother that came to him in the night. After such a dream, the day brought loathing of himself and her.<e>TODO: freud</e>
-
-
-He considered himself an unnatural monster and her a kind of succubus incarnate.<e>Self-insert btw.</e>
-
+And sometimes it was a strange, shadowy composite of Elizabeth and his mother that came to him in the night. After such a dream, the day brought loathing of himself and her. He considered himself an unnatural monster and her a kind of succubus incarnate.
+b=crag-path-mirror
 
 And he could tell no one of these things. The people would shun him.
-
+b=crag-path
 
 He thought perhaps he would like to see her before he left. There was a strange power in her this year, a drawing yet repelling power which swayed his desire like a windblown reed.
-
+b=crag-path
 
 Other boys might have gone to her in the night and kissed her, after they had boasted a little of their going; but then, the other boys did not dream as he did, nor did they think of her, as he sometimes did, as a loathsome being.
 
@@ -940,8 +931,11 @@ No, certainly, he would not go to her. Where had Merlin﻿—where had anyone﻿
 Footsteps were coming down the path behind him, loud clashes in the quiet night, and soon a quick, thin figure came up with him.
 
 
-“Might it be William?” Henry asked politely, while the road-mender stopped in the path and shifted his pick from one shoulder to the other.
-s=henry;x:henry=;e:henry=curious
+“Might it be William?” Henry asked politely,
+s=henry;x:henry=;e:henry=curious;m=break,1
+
+while the road-mender stopped in the path and shifted his pick from one shoulder to the other.
+s=
 
 “It’s William right enough. And what are you doing on the path, and the dark come?”
 n:william=William;s=william;;e:william=annoyed;z:william=72,47,20
@@ -964,10 +958,10 @@ e:william=curious
 “Why, you see, I’m going to the Indies and﻿—”
 s=henry;e:henry=excited
 
-“The Indies, and are you? Ah, well﻿—I was at London once. And all the people at London are thieves, dirty thieves. There was a man with a board and little flat sticks on it. ‘Try your skill, friend?’”
+“The Indies, and are you? Ah, well﻿—I was at London once. And all the people at London are thieves, dirty thieves. There was a man with a board and little flat sticks on it.”
 s=william;e:william=excited
 
-“he says. ‘What stick has a black mark on the underside of it?’ ‘That one,’ says I; and so it was. But the next time﻿—Ah, well, he was a thief, too; all of them thieves.”
+“‘Try your skill, friend?’ he says. ‘What stick has a black mark on the underside of it?’ ‘That one,’ says I; and so it was. But the next time﻿—Ah, well, he was a thief, too; all of them thieves.”
 e:william=angry
 
 “People there are at London, and they do nothing but drive about and about in carriages, up one street and down another, bowing to each other, while good men sweat out their lives in the fields and the mines to keep them bowing there.”
@@ -976,14 +970,11 @@ e:william=annoyed
 “What chance have I or you, say, with all the fine, soft places taken up by robbers?”
 
 
-“And can you tell me the thieving price of an egg at London?”<e>TODO: cromwell</e>
-e:william=upset
+“And can you tell me the thieving price of an egg at London?”
+e:william=upset;b=crag-path-egg
 
-“I must take this road now,” said Henry.
-s=henry;e:henry=serious
-
-“I must go home.”
-
+“I must take this road now,” said Henry. “I must go home.”
+s=henry;e:henry=serious;b=crag-path
 
 “Indies.”
 s=william;e:william=sadsmile
@@ -1013,7 +1004,7 @@ Henry could see the black outline of her figure through her dress. He saw the fi
 
 
 Without thought and without reason he ran away into the dark, gasping and almost sobbing under his breath.
-
+f:b:twym-cottage-night=blur(3px)
 
 ### V
 r=title
