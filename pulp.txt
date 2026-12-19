@@ -1303,14 +1303,14 @@ He was coming to new country which he had never seen before, and below the morni
 He passed through villages whose names were unknown to him; friendly little clusters of rude huts, and the people staring at him as at a stranger. It was a joyous thing to young Henry.
 
 
-Always he had stared at others who were strangers, dreaming their destinations and the delicious mystery that sent them forth. The name of Stranger made them grand beings with mighty purposes.
+Always he had stared at others who were strangers, dreaming their destinations and the <u>delicious mystery</u> that sent them forth.
+b=wales-valley-delicious
 
+The name of Stranger made them grand beings with mighty purposes. And now he was a stranger to be thought about and stared at with a certain reverence.
+b=wales-valley
 
-And now he was a stranger to be thought about and stared at with a certain reverence. He wanted to shout,
+He wanted to shout, “I’m on my way to the Indies,” to widen their dull eyes for them and raise their respect. Silly, spineless creatures, he thought them, with no dream and no will to leave their sodden, dumpy huts.
 
-
-“I’m on my way to the Indies,” to widen their dull eyes for them and raise their respect. Silly, spineless creatures, he thought them, with no dream and no will to leave their sodden, dumpy huts.
-m=dialogue,1
 
 The land changed. He was coming out of the mountains to a broad, unbounded country of little rolls and flat lands. He saw large burrows like the holes of tremendous gophers, and dirty black men coming out of them with sacks of coals on their backs.
 
@@ -1325,64 +1325,55 @@ In the late afternoon an army of black clouds drew over the sky. A wind rushed o
 
 
 Still he went on into the gathering storm until it was armed with sleet which pricked his face viciously, and until the cold went piercing through his jacket.
-f:b:wales-valley=blur(3px)
+
 
 There were occasional houses to either side of the road, but Henry would seek shelter and food at none of them. He did not know the customs of this place, nor the prices of things, and his five pounds must be intact when he came at last to Cardiff.
 
 
-At length, when his hands were blue and his face raw with the wild sleet, he crawled into a lonely, stone barn filled with the summer’s hay. It was warm, there, and quiet after the screaming of the wind in his ears.
-b=barn-night;f:b:barn-night=blur(3px)
+At length, when his hands were blue and his face raw with the wild sleet, he crawled into a lonely, stone barn filled with the summer’s hay.
+b=barn-night
+
+It was warm, there, and quiet after the screaming of the wind in his ears.
+
 
 The hay was sweet with the honey dried in its stems. Henry burrowed into the soft bed and slept.
 
 
 —
-
+;f:b:barn-night=blur(3px)
 
 It was dark night when he awakened. Half-dreaming, he remembered where he was, and at once the thoughts which he had shut from him the day before thronged back with clamoring, strident voices.
 ;f:b:barn-night=
 
-“You are a fool,” said one.
-t=henry;e:henry=fearful
-
-“Remember the big room and the pikes and the bright fire! Where are they now? Oh, you will not see them any more. They are gone out like things of dreams, and you do not even know where dreams go. You are a fool!”
-
+“<u>You are a fool</u>,” said one. “Remember the big room and the pikes and the bright fire! Where are they now? Oh, you will not see them any more. They are gone out like things of dreams, and you do not even know where dreams go. <u>You are a fool</u>!”
+;e:henry=fearful;m=dialogue,2;b=barn-night-lines
 
 “No, no; listen to me! Think of me! Why did you not wait for Elizabeth? Were you afraid? Yes, you were afraid. This boy is a coward, brothers. He is afraid of a small girl with yellow hair﻿—a tenant’s daughter.”
-e:henry=nervous
+e:henry=nervous;b=barn-night
 
 A sad, slow voice broke in.
 t=none
 
 “Think of your mother, Henry. She was sitting straight and still when you last saw her. And you did not go to her. You only looked from the doorway as you went.”
-t=henry;e:henry=unhappy
+;e:henry=unhappy;m=dialogue,5
 
-“Perhaps she has died in her chair, with the look of hurt in her eyes. How can you tell? And Robert, your own father﻿—Will you think of him, now﻿—lonely, and sad, and lost.”
+“Perhaps she has died in her chair, with the look of hurt in her eyes. How can you tell? And Robert, your own father﻿—Will you think of him, now﻿—lonely, and sad, and lost. It’s your doing, Henry; because you wanted to go to the Indies you did not think of anyone else.”
 e:henry=upset
 
-“It’s your doing, Henry; because you wanted to go to the Indies you did not think of anyone else.”
-e:henry=unhappy
-
-“And what do you know of the future?” asked a tiny, fearful voice.
+“And what do you know of the future?” asked a tiny, fearful voice. “It will be cold, and perhaps you will freeze. Or some stranger may kill you for your money, little as it is. Such things have happened.”
 e:henry=fearful
 
-“It will be cold, and perhaps you will freeze. Or some stranger may kill you for your money, little as it is. Such things have happened. Always there has been someone to look after you and to see that you were comfortable.”
-
-
-“Oh, you will starve! you will freeze! you will die! I am sure of it!”
+“Always there has been someone to look after you and to see that you were comfortable. Oh, you will starve! you will freeze! you will die! I am sure of it!”
 e:henry=upset
 
-Then the noises of the barn edged in among his tormentors. The storm was past, but a breeze sighed around corners with infinite, ghostly sadness. Now and again it voiced a little wail of sorrow.
+Then the noises of the barn edged in among his tormentors. The storm was past, but a breeze sighed around corners with infinite, ghostly sadness. Now and again it voiced a little wail of sorrow. There was a creaking in the hay as though every straw squirmed and tried to move stealthily.
 t=none
 
-There was a creaking in the hay as though every straw squirmed and tried to move stealthily. Bats flitted about in the dark gnashing their tiny teeth, and the mice were screaming horribly.
-
-
-Bats and mice seemed to be glaring at him from obscurity with small, mean eyes.
-
+Bats flitted about in the dark gnashing their tiny teeth, and the mice were screaming horribly. Bats and mice seemed to be glaring at him from obscurity with small, mean eyes.<d><book>Of Mice and Men<book></d>
+b=barn-night-and
 
 He had been alone before, but never so thoroughly alone, among new things, in a place he did not know. The terror was growing and swelling in his breast.
-
+b=barn-night
 
 Time had become an idling worm which crawled ahead the merest trifle, stopped and waggled its blind head, and crawled again. It seemed that hours passed over him like slow, sailing clouds while he lay shivering with fright.
 
