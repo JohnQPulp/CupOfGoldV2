@@ -1021,8 +1021,11 @@ s=henry;x:henry=;e:henry=excited
 “That I cannot! It’s wicked nonsense is in it. A little child you are, and not to be trusted from home at all. Besides, your own father is going to tell you it may not be.”
 s=mother;e:mother=annoyed
 
-The strong jaw of the boy set like a rock and the muscles stood out in his cheeks. Suddenly there came a flash of anger into his eyes.
-s=none
+The strong jaw of the boy set like a rock and the muscles stood out in his cheeks.
+s=none;b=morgan-hearth-giga
+
+Suddenly there came a flash of anger into his eyes.
+b=morgan-hearth
 
 “Then, Mother, if you will not understand, I tell you that I am going the morrow﻿—in spite of all of you.”
 s=henry;e:henry=angry
@@ -1033,11 +1036,8 @@ s=none
 “I’m sorry, Mother﻿—so very sorry; but why can you not let me go as my father can? I don’t want to hurt you, but I must go. Won’t you see that?”
 s=henry;e:henry=unhappy
 
-He put his arm about her, but she would not look at him.
+He put his arm about her, but she would not look at him. Her eyes stared blankly straight in front of her.
 s=none
-
-Her eyes stared blankly straight in front of her.
-
 
 She was so sure that her view was right. Throughout her life she had insulted and browbeaten and scolded her family, and they had known her little tyranny to be the outcropping of her love for them.
 
@@ -1057,11 +1057,8 @@ s=henry;e:henry=serious
 “Well﻿—it was only a chance,” murmured Robert.
 s=robert;e:robert=unhappy
 
-“You’ve hurt your mother badly, boy,” he went on.
+“You’ve hurt your mother badly, boy,” he went on. “I’ve never seen her so﻿—so quiet.”
 e:robert=weary
-
-“I’ve never seen her so﻿—so quiet.”
-e:robert=nervous
 
 Then Robert straightened himself and his voice became firm.
 s=none
@@ -1091,7 +1088,7 @@ She made no sign that she heard him, and Robert himself poured the pot and broug
 s=none
 
 It is a cruel thing to lose a son for whom you have lived continuously. Somehow, she had imagined him always beside her﻿—a little boy, and always beside her.
-f:b:morgan-hearth=blur(3px)
+
 
 She tried to think of the coming days, and Henry not there, but the thought was shattered on the bleak wall of a lean imagination.
 
@@ -1099,17 +1096,17 @@ She tried to think of the coming days, and Henry not there, but the thought was 
 She attempted to consider him ungrateful so to run away from her; she recalled the harsh blow he had dealt her﻿—but always the mind snapped back. Henry was her little boy, and, naturally, he could not be mean nor treacherous.
 
 
-In some way, when all this talk and pain had drifted into the thin air, he would be yet beside her, deliciously underfoot.<e>Adverb.</e>
+In some way, when all this talk and pain had drifted into the thin air, he would be yet beside her, <u>deliciously underfoot</u>.
+b=morgan-hearth-delicious
 
-
-Her mind which had been always a scalpel of reality, her imagination which dealt purely with the present outsides of things, went fondling back to the baby who had crawled and stumbled and learned to talk.
-
+Her mind which had been always a scalpel of reality, her imagination which dealt purely with the present outsides of things, <u>went fondling back</u> to the baby who had crawled and stumbled and learned to talk.
+b=morgan-hearth-fondling
 
 She forgot that he was going away at all, so deeply was she laved in a reverie of the silver past.
-
+b=morgan-hearth
 
 He was being baptized in a long white dress. All the water of baptism collected in one big drop and rolled down his blobby nose, and she, in her passion for tidiness, wiped it off with a handkerchief and then wondered if he shouldn’t be baptized again.
-
+f:b:morgan-hearth=blur(3px)
 
 The young Curate was perspiring and choking over his words. He was lately come to the parish and was only a local boy anyway. He was really too young, she thought, to be trusted with an affair of this importance.
 
@@ -1160,13 +1157,10 @@ s=gwenliana;e:gwenliana=excited
 e:gwenliana=happy
 
 Henry went to her and sat at her feet while she talked. There is truly a spell in the ancient Cumric tongue. It is a speech made for prophecy.
-s=none
+s=none;b=morgan-hearth-cumric
 
-“Of course,” Gwenliana said,
-s=gwenliana;e:gwenliana=contemplative
-
-“if I had only known of this today I should have got the shoulder bone of a new-killed sheep. It’s a means of greater antiquity and better thought of than just snap-prophecy.”
-e:gwenliana=thinking
+“Of course,” Gwenliana said, “if I had only known of this today I should have got the shoulder bone of a new-killed sheep. It’s a means of greater antiquity and better thought of than just snap-prophecy.”
+s=gwenliana;e:gwenliana=contemplative;b=morgan-hearth
 
 “And since I have grown old and rusty and lame I cannot go about any more to meet the spirits that wander the high-road. You cannot do as well if there is not the means in you to walk among the strolling dead and listen to their thoughts.”
 e:gwenliana=unhappy
@@ -1207,11 +1201,11 @@ s=gwenliana;e:gwenliana=excited
 Henry’s face lighted up with pleasure.
 s=none
 
-“The whisper of thy name shall be a foregathering command to the warriors of the world. Thou shalt sack the cities of the infidel and spoil him of his plunderings. The terror will precede thee like a screaming eagle over the shields of men.”
-s=gwenliana
+“The whisper of thy name shall be a foregathering command to the warriors of the world. Thou shalt sack <u>the cities of the infidel</u> and spoil him of his plunderings. The terror will precede thee like a screaming eagle over the shields of men.”
+s=gwenliana;b=morgan-hearth-papists
 
 She knew, now, that her forecast was a success, but she hastened on to greater glories.
-s=none
+s=none;b=morgan-hearth
 
 “The government of islands and continents shall be thine, and thou shalt bring justice and peace to them. And at last, when thou art girded with honor and repute, thou shalt marry a white-souled maiden of mighty rank﻿—a girl of good family, and wealthy,” she finished.
 s=gwenliana;e:gwenliana=contemplative
@@ -1219,26 +1213,17 @@ s=gwenliana;e:gwenliana=contemplative
 Her eyes opened and she glanced about for their approbation.
 s=none
 
-“I could have done better with a sheep’s shoulder,” she said plaintively,
+“I could have done better with a sheep’s shoulder,” she said plaintively, “or if I could be walking about on the high-road now and then; but age robs you of your little pleasures and leaves you with only a cold, quiet waiting.”
 s=gwenliana;e:gwenliana=unhappy
 
-“or if I could be walking about on the high-road now and then; but age robs you of your little pleasures and leaves you with only a cold, quiet waiting.”
-e:gwenliana=weary
-
-“Ah, well, mother, it was a good prophecy,” said Old Robert;
+“Ah, well, mother, it was a good prophecy,” said Old Robert; “as good as I ever heard you make. You are just coming to the peak of your occult strength, I think.”
 s=robert;e:robert=happy
 
-“as good as I ever heard you make. You are just coming to the peak of your occult strength, I think. And you have taken away my dread and reassured me about Henry’s going. Now I am only proud of what my boy is to be.”
-
-
-“Only I wish he didn’t have to kill people.”
+“And you have taken away my dread and reassured me about Henry’s going. Now I am only proud of what my boy is to be. Only I wish he didn’t have to kill people.”
 e:robert=unhappy
 
-“Well, then﻿—if you think it was really good!” said Gwenliana happily.
+“Well, then﻿—if you think it was really good!” said Gwenliana happily. “It did seem to me that the air was propitious and my eyes clear tonight. Still, I should have liked a sheep’s shoulder.”
 s=gwenliana;e:gwenliana=happy
-
-“It did seem to me that the air was propitious and my eyes clear tonight. Still, I should have liked a sheep’s shoulder.”
-e:gwenliana=contemplative
 
 She closed her eyes contentedly and went to dozing.
 s=none
