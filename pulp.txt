@@ -1523,7 +1523,7 @@ A big hand took his elbow, a hand gloved in calluses; and Henry looked down into
 
 
 “Will you be sitting here, young man, alongside of an honest sailor out of Cork named Tim?”
-n:tim=Tim;s=tim;e:tim=happy;z:tim=72,65,18
+n:tim=Tim;s=tim;e:tim=happy;z:tim=72,65,16
 
 As he spoke he squeezed violently against his neighbor, flinging him sideways and leaving a narrow space on the bench end for the boy. There are no men like the Irish for being brutally gentle.
 s=none
@@ -1531,32 +1531,29 @@ s=none
 And Henry, as he took the seat, did not know that the sailor out of Cork had seen his gold piece.
 
 
-“Thank you,” he said.
+“Thank you,” he said. “And where is it that you go sailing?”
 s=henry;e:henry=happy
 
-“And where is it that you go sailing?”
-e:henry=curious
-
-“Ah! any place that ships go I do be sailing,” replied Tim.
+“Ah! any place that ships go I do be sailing,” replied Tim. “I’m an honest sailor out of Cork with no fault on me save never having the shine of a coin to my pocket.”
 s=tim;e:tim=happy
 
-“I’m an honest sailor out of Cork with no fault on me save never having the shine of a coin to my pocket. And I wonder, now, how I’m to be paying for the fine breakfast, and me with never a shine,” he said slowly and emphatically.
+“And I wonder, now, how I’m to be paying for the fine breakfast, and me with never a shine,” he said slowly and emphatically.
 e:tim=smirking
 
 “Why, if you have no money, I’ll buy your breakfast﻿—so you will be telling me of the sea and ships.”
 s=henry;e:henry=happy
 
-“I knew it was a gentleman you were,” Tim cried.
+“I knew it was a gentleman you were,” Tim cried. “I knew it the minute my eyes landed on you soft like﻿—And a small drink to be starting with?”
 s=tim;e:tim=happy
 
-“I knew it the minute my eyes landed on you soft like﻿—And a small drink to be starting with?” He shouted for his drink without waiting for Henry’s consent, and when it came, raised the brown liquor to his eyes.
-e:tim=smirking
+He shouted for his drink without waiting for Henry’s consent, and when it came, raised the brown liquor to his eyes.
+s=
 
 “*Uisquebaugh*, the Irish call it. That means water of life; and the English call it ‘Whiskey’﻿—only water. Why! if water had the fine body and honest glow of this, it’s sailing I would give up and take to swimming!”
-e:tim=smirking
+e:tim=smirking;s=tim;b=three-dogs-know
 
 He laughed uproariously and tipped the glass up.
-s=none
+s=none;b=three-dogs
 
 “I’m going to the Indies,” Henry observed, with thought to bring him back to talking of the sea.
 s=henry;e:henry=curious
@@ -1568,25 +1565,25 @@ s=tim;e:tim=wary
 e:tim=annoyed
 
 “I do not understand the religion of him; there’s never an Ave Mary about it, and so how can it be religion at all?”
-e:tim=confused
+e:tim=confused;b=three-dogs-ave
 
 “Do you think﻿—do you think, perhaps﻿—I could go in your ship with you?” Henry asked chokingly.
-s=henry;e:henry=nervous
+s=henry;e:henry=nervous;b=three-dogs
 
 The lids drew down over the ingenuous eyes of Tim.
 s=none
 
-“If it was ten pound you had,” he said slowly, and then, seeing the sorrow on the boy’s face,
-s=tim;e:tim=smirking
+“If it was ten pound you had,” he said slowly,
+s=tim;e:tim=smirking;m=break,1
+
+and then, seeing the sorrow on the boy’s face,
+s=
 
 “five, I mean﻿—”
-e:tim=thinking
+e:tim=thinking;s=tim
 
-“I have something over four, now,”
-s=henry;m=break,1;e:henry=unhappy
-
-Henry broke in, with sadness.
-s=none
+“I have something over four, now,” Henry broke in, with sadness.
+s=henry;e:henry=unhappy
 
 “Well, and four might do it, too. You give me your four pound, and I’ll be talking with the master. It’s not a bad man when you get to be knowing him, only queer and religious.”
 s=tim;e:tim=nervous
@@ -1597,11 +1594,8 @@ e:tim=happy
 His face bloomed with a great smile.
 s=none
 
-“Come,” he said;
+“Come,” he said; “let’s be drinking that you go with us in the *Bristol Girl*. *Uisquebaugh* for me and wine of Oporto for you!”
 s=tim
-
-“let’s be drinking that you go with us in the *Bristol Girl*. *Uisquebaugh* for me and wine of Oporto for you!”
-e:tim=excited
 
 Then breakfast arrived and they fell to eating.
 s=none
@@ -1618,19 +1612,13 @@ s=none
 “Why, if there was ever a name to me but Tim you might find it kicking around in a wheel rut at Cork. The father and mother of me did not wait to be telling me my name. But Tim was on me without giving.”
 s=tim;e:tim=contemplative
 
-“Tim is a kind of free name that you can just take and no one to mention it, like the little papers the Dissenters be leaving in the streets, and they scuttling off not to be seen with them.”
+“Tim is a kind of free name that you can just take and no one to mention it, like the little papers the Dissenters be leaving in the streets, and they scuttling off not to be seen with them. You can breathe Tim like the air, and no one to put hand on you.”
 e:tim=happy
-
-“You can breathe Tim like the air, and no one to put hand on you.”
-e:tim=sadsmile
 
 Breakfast over, they went into the street, busy with the trade of carters and orange boys and peddling old women.
 b=cardiff-street;s=none;f:b:cardiff-street=;f=fade
 
-The town was crying its thousand wares, and it seemed that delicate things from the far, unearthly corners of the world had been brought by the ships and dumped like clods on the dusty counters of Cardiff:
-
-
-lemons; cases of coffee and tea and cocoa; bright Eastern rugs; and the weird medicines of India to make you see things that are not, and to feel pleasures that fly away again.
+The town was crying its thousand wares, and it seemed that delicate things from the far, unearthly corners of the world had been brought by the ships and dumped like clods on the dusty counters of Cardiff: lemons; cases of coffee and tea and cocoa; bright Eastern rugs; and the weird medicines of India to make you see things that are not, and to feel pleasures that fly away again.
 
 
 Standing in the streets were barrels and earthen jugs of wine from the banks of the Loire and the Peruvian slopes.
@@ -1642,8 +1630,11 @@ They came again to the docks and the beautiful ships. The smell of tar and sunbu
 At last, far down the row, Henry saw a great black ship, and *Bristol Girl* painted in letters of gold on her prow. And the town and all the flat hulks became ugly and squalid beside this beauty of the sea.
 
 
-The curved running lines of her and the sensuous sureness of her were tonic things to make you gasp in your breath with pleasure. New white sails clung to her yards like long, slender cocoons of silk worms, and there was fresh yellow paint on her decks.
+The curved running lines of her and the sensuous sureness of her were tonic things to make you gasp in your breath with pleasure.
+b=cardiff-street-ship
 
+New white sails clung to her yards like long, slender cocoons of silk worms, and there was fresh yellow paint on her decks.
+b=cardiff-street
 
 She lay there lifting slightly on a slow swell, champing, impatient to be flying off to any land of your imagination. A black Sheban queen she was, among the dull brown boats of the harbor.
 
@@ -1660,16 +1651,13 @@ s=tim;x:tim=;e:tim=excited
 Henry stood in the waist while the big seaman walked aft and pulled his cap before a lean skeleton of a man in a worn uniform.
 ;s=none
 
-“I have a boy,” he said, though Henry could not hear;
+“I have a boy,” he said, though Henry could not hear; “a boy that’s set his heart on the Indies, and I’m thinking you might be liking to take him, sir.”
 s=tim;e:tim=wary
-
-“a boy that’s set his heart on the Indies, and I’m thinking you might be liking to take him, sir.”
-
 
 The hungry master scowled at him.
 s=none
 
-“Is he a strong boy who might be some good in the Islands, Bo’s’n? So many of them die within the month, and there you have trouble the next trip.”
+“Is he a strong boy who might be some good in the Islands, Bo’s’n? So many of them die within the month, and there you have trouble the next trip.”<e>🅱️’o’s’n</e>
 n:captain=John Q. Master;s=captain;e:captain=serious
 
 “He is there, behind me, sir. You can see him yourself, standing there﻿—and very well made and close knit he is too.”
@@ -1681,11 +1669,11 @@ s=none
 “He is a strong boy, all right; and good work for you, Tim.”
 s=captain;e:captain=smirking;z:captain=72,55,20
 
-“You shall have drink money of it and a little extra ration of rum at sea.”<e>TODO: "…extra ration of <s>rum</s> Captain Morgan™ Genuine Quality Signature Spiced Rum (Caribbean Rum with Spice and Other Natural Flavors) at sea."</e>
-
+“You shall have drink money of it and a little extra ration of rum at sea.”
+b=cardiff-street-rum
 
 “But does he know anything about the arrangement?”
-e:captain=suspicious
+e:captain=suspicious;b=cardiff-street
 
 “Never a bit.”
 s=tim;e:tim=wary
@@ -1699,17 +1687,11 @@ s=none
 “You can be going with us in the ship,” the sailor cried, and Henry could not move for his pleasure.
 s=tim;e:tim=happy
 
-“But,” Tim continued seriously,
+“But,” Tim continued seriously, “the four pound is not enough for passage. You’ll be working a bit in the galley and we sailing.”
 e:tim=serious
 
-“the four pound is not enough for passage. You’ll be working a bit in the galley and we sailing.”
-
-
-“Anything,” Henry said,
+“Anything,” Henry said, “anything I’ll do, so only I can go with you.”
 s=henry
-
-“anything I’ll do, so only I can go with you.”
-
 
 “Then let’s ourselves go ashore and have a toast to a fine, free voyage; *uisquebaugh* for me, and that same grand wine for you.”
 s=tim;e:tim=happy
@@ -1723,11 +1705,11 @@ But at length the warm wine of Oporto filled the boy with a pleasant sadness. He
 It would show Tim that he had his sorrows﻿—that he was not just a feather-head boy with a craving to go to the Indies. He would reveal his depths.
 
 
-“Do you know, Tim,” he said,
+“Do you know, Tim,” he said, “there was a girl I came away from, and she was named Elizabeth. Her hair was gold﻿—gold like the morning.”
 s=henry;x:henry=;e:henry=contemplative
 
-“there was a girl I came away from, and she was named Elizabeth. Her hair was gold﻿—gold like the morning. And on the night before I came away, I called to her and she came to me in the dark; the dark was all about us like a tent, and cold.”
-
+“And on the night before I came away, I called to her and she came to me in the dark; the dark was all about us like a tent, and cold.”
+b=twym-cottage-night;f:b:twym-cottage-night=blur(3px)
 
 “She cried and cried for me to stay, even when I told her of the fine things and the trinkets and the silks I would bring back to her in a little time.”
 e:henry=sadsmile
@@ -1736,19 +1718,16 @@ e:henry=sadsmile
 e:henry=unhappy
 
 The full tears came into his eyes.
-s=none
+s=none;b=cardiff-street
 
-“I know,” said Tim softly.
+“I know,” said Tim softly. “I know it’s a sad thing to a man to be leaving a girl and running off to sea. Haven’t I left hundreds of them﻿—and all beautiful? But here’s another cup to you, boy.”
 s=tim;x:tim=;e:tim=sadsmile
 
-“I know it’s a sad thing to a man to be leaving a girl and running off to sea. Haven’t I left hundreds of them﻿—and all beautiful? But here’s another cup to you, boy.”
-e:tim=smirking
+“Wine is better to a woman than all the sweet pastes of France, and a man drinking it. Wine makes every woman lovely.”
+e:tim=smirking;b=cardiff-street-wine
 
-“Wine is better to a woman than all the sweet pastes of France, and a man drinking it. Wine makes every woman lovely. Ah!”
-e:tim=smirking
-
-“if the homely ones would only put out a little font of wine in the doors of their houses like the holy water to a church, there would be more marriage in the towns. A man would never know the lack they had for looks.”
-
+“Ah! if the homely ones would only put out a little font of wine in the doors of their houses like the holy water to a church, there would be more marriage in the towns. A man would never know the lack they had for looks.”
+b=cardiff-street
 
 “But have another cup of the grand wine, sad boy, and it may be a princess, and you leaving her behind you.”
 e:tim=sadsmile
