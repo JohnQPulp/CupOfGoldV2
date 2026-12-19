@@ -1369,7 +1369,7 @@ e:henry=upset
 Then the noises of the barn edged in among his tormentors. The storm was past, but a breeze sighed around corners with infinite, ghostly sadness. Now and again it voiced a little wail of sorrow. There was a creaking in the hay as though every straw squirmed and tried to move stealthily.
 t=none
 
-Bats flitted about in the dark gnashing their tiny teeth, and the mice were screaming horribly. Bats and mice seemed to be glaring at him from obscurity with small, mean eyes.<d><book>Of Mice and Men<book></d>
+Bats flitted about in the dark gnashing their tiny teeth, and the mice were screaming horribly. Bats and mice seemed to be glaring at him from obscurity with small, mean eyes.<d><book>Of Mice and Men</book></d>
 b=barn-night-and
 
 He had been alone before, but never so thoroughly alone, among new things, in a place he did not know. The terror was growing and swelling in his breast.
@@ -1393,19 +1393,13 @@ b=atlantic
 It was a bitter thing to England there imprisoned by the sea. But finally Drake had burst the barrier and sailed the forbidden oceans in his little *Golden Hind*.
 
 
-The great red ships of Spain considered Drake only a tiny, stinging fly, an annoying thing to be killed for its buzzing;
-
-
-but when the fly had gutted their floating castles, burned a town or two, and even set a trap for the sacred treasure train across the isthmus, they were forced to alter their conception.
+The great red ships of Spain considered Drake only a tiny, stinging fly, an annoying thing to be killed for its buzzing; but when the fly had gutted their floating castles, burned a town or two, and even set a trap for the sacred treasure train across the isthmus, they were forced to alter their conception.
 
 
 The fly was a hornet, a scorpion, a viper, a dragon. They named him El Draque, and a fear of the English grew up in the New World.
 
 
-When the Armada fell before the English and the angry sea, Spain was terrified at this new force which emanated from such a very little island.
-
-
-It was sad to think of these bright carven ships lying on the bottom or torn to fragments on the Irish coast.
+When the Armada fell before the English and the angry sea, Spain was terrified at this new force which emanated from such a very little island. It was sad to think of these bright carven ships lying on the bottom or torn to fragments on the Irish coast.
 
 
 And Britain thrust her hand into the Caribbean; a few islands came under her power﻿—Jamaica, Barbados. Now the products of the home island could be sold in colonies.
@@ -1420,28 +1414,22 @@ Younger sons, spendthrifts, ruined gentlemen sailed out for the Indies. It was a
 The king had only to grant him land in the Indies and then express the desire that he live on his property and cultivate the rich soil there for the good of the English crown.
 
 
-The outsailing ships were crowded with colonists; gamblers, touts, pimps, dissenters, papists﻿—all to own the land, and none to work it.<e>TODO: taxi</e>
-
+The outsailing ships were crowded with colonists; gamblers, touts, pimps, dissenters, papists﻿—all to own the land, and none to work it.
+b=atlantic-taxi
 
 The slave ships of Portugal and the Netherlands could not move black flesh from Africa fast enough to supply the increasing demands of those who clamored for workers.
+b=atlantic
+
+Then felons were gathered out of the prisons, and vagrants from the streets of London; beggars who stood all day before the church doors; those suspected of witchcraft or treason or leprosy or papism; and all these were sent to work the plantations under orders of indenture.
 
 
-Then felons were gathered out of the prisons, and vagrants from the streets of London; beggars who stood all day before the church doors; those suspected of witchcraft or treason or leprosy or papism;
+It was a brilliant plan; the labor needed was supplied, and the crown actually received money for the worthless bodies of those it once fed and clothed and hanged.
 
 
-and all these were sent to work the plantations under orders of indenture. It was a brilliant plan; the labor needed was supplied, and the crown actually received money for the worthless bodies of those it once fed and clothed and hanged.
+More could be made of this. Whole sheaves of orders of indenture, ready sealed by the government, with blank spaces for names, were sold to certain captains of ships. They were given instructions to act with extreme discretion about the names they filled in.
 
 
-More could be made of this. Whole sheaves of orders of indenture, ready sealed by the government, with blank spaces for names, were sold to certain captains of ships.
-
-
-They were given instructions to act with extreme discretion about the names they filled in.
-
-
-And rows of coffee and oranges and cane and cocoa grew and ever spread out on the islands. There was some little trouble, of course, when the terms of indenture ran out.
-
-
-But the slums of London bred new slaves quickly enough, God knew! and the king was never without a fine supply of enemies.
+And rows of coffee and oranges and cane and cocoa grew and ever spread out on the islands. There was some little trouble, of course, when the terms of indenture ran out. But the slums of London bred new slaves quickly enough, God knew! and the king was never without a fine supply of enemies.
 
 
 England was becoming a sea power with her governors and palaces and clerks in the New World, and ships of manufactured things were sailing out of Liverpool and Bristol in ever increasing numbers.
