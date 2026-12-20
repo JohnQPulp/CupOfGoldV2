@@ -1723,7 +1723,7 @@ s=none;b=cardiff-street
 “I know,” said Tim softly. “I know it’s a sad thing to a man to be leaving a girl and running off to sea. Haven’t I left hundreds of them﻿—and all beautiful? But here’s another cup to you, boy.”
 s=tim;x:tim=;e:tim=sadsmile
 
-“Wine is better to a woman than all the sweet pastes of France, and a man drinking it. Wine makes every woman lovely.”
+“Wine is better to a woman than all the sweet pastes of France, and a man drinking it. Wine makes every woman lovely.”<d><book>Tortilla Flat</book></d>
 e:tim=smirking;b=cardiff-street-wine
 
 “Ah! if the homely ones would only put out a little font of wine in the doors of their houses like the holy water to a church, there would be more marriage in the towns. A man would never know the lack they had for looks.”
@@ -1772,10 +1772,10 @@ Four wild days the persistent storm chased them out to sea with the ship in joy 
 
 
 And in this time Henry exulted like a young god. The wind’s frenzy was his frenzy. He would stand on the deck, braced against a mast, face into the wind, cutting it with his chin as the prow cut the water, and a chanting exultation filled his chest to bursting﻿—joy like a pain.
-
+b=bristol-deck-lord
 
 The cold wiped off the lenses of his eyes so that he saw more clearly into the drawn distance lying in a circle around him. Here was the old desire surfeited with a new; for the winds brought longing to have sweeping wings and the whole, endless sky for scope.
-
+b=bristol-deck
 
 The ship was a rocking, quaking prison for him who would fly ahead and up. Ah! to be a god and ride on the storm! not under it. Here was the intoxication of the winds, a desire which satisfied desire while it led his yearning onward.
 
@@ -1796,7 +1796,7 @@ His fingers seemed each a nimble intelligence as they worked, for their master n
 
 
 “So you would know the secrets of the lines?” he said, without moving his gaze from the horizon.
-n:oldsailor=John Q. Sailor;s=oldsailor;x:oldsailor=hat;e:oldsailor=happy;z:oldsailor=90,13,19
+n:oldsailor=John Q. Sailor;s=oldsailor;x:oldsailor=hat;e:oldsailor=happy;z:oldsailor=90,15,19
 
 “Well, you must just watch. It’s so long I’ve been doing it that my old head has forgotten how; only my fingers remember. If I think what I’m doing I get muddled up. Will you be a sailor and go aloft one day?”
 e:oldsailor=contemplative
@@ -1804,7 +1804,7 @@ e:oldsailor=contemplative
 “Why, I’d like to, if I could learn the workings,” Henry said.
 s=henry;x:henry=;e:henry=excited
 
-“It’s not so hard to learn the workings. You must learn first to bear things that landsmen never heard of. That’s the first thing. It’s very cruel, but you may never leave it once you start.”
+“It’s not so hard to learn the workings. You must learn first to bear things that landsmen never heard of. That’s the first thing. It’s very cruel, but you may never leave it once you start.”<e>Sodomy.</e>
 s=oldsailor;e:oldsailor=wary
 
 “Here I’ve been trying to take my old hulk ashore and berth it in front of a fire for a dozen years. I want to think awhile and die. But it’s no use. Every time I find myself running my legs off to get aboard some ship or other.”
@@ -1813,22 +1813,16 @@ e:oldsailor=weary
 He was interrupted by a vicious ringing of the ship’s bell.
 s=none
 
-“Come,” he said,
+“Come,” he said, “the master will be telling us the hot tales now.”
 s=oldsailor
-
-“the master will be telling us the hot tales now.”
-e:oldsailor=smirking
 
 The skull-faced master stood before his crew, armed with his God. The men looked fearfully at him, as small birds gaze at an approaching snake, for his faith was in his eyes and words of fury fell from his thin lips.
 s=none
 
-“God has struck you with only the title of his shattering might,” he shouted.
+“God has struck you with only the title of his shattering might,” he shouted. “He has shown you the strength of His little finger that you may repent before you go screaming in hellfire.”
 s=captain;e:captain=angry
 
-“He has shown you the strength of His little finger that you may repent before you go screaming in hellfire. Hear the name of the Lord in the frightful wind and repent you of your whorings and your blasphemies!”
-
-
-“Ah! He will punish you even for the wicked thoughts in your heads.”
+“Hear the name of the Lord in the frightful wind and repent you of your whorings and your blasphemies! Ah! He will punish you even for the wicked thoughts in your heads.”
 e:captain=annoyed
 
 “There is a parable in the sea that should close about your throats like a freezing hand and choke you with the terror. But now the storm is done you have forgotten it. You are happy, and contrition is not in you.”
@@ -1844,19 +1838,16 @@ s=none
 s=oldsailor;e:oldsailor=annoyed
 
 “Do not be taking stock in his crazy talk. Who made the storm﻿—God or devil﻿—made it for itself and took joy of it. What being could hurl the wind so would not be bothering himself about a chip of a boat floating in immensity.”
-e:oldsailor=serious
+e:oldsailor=serious;b=bristol-deck-odyssey
 
 “I know I would not, if I were that god or devil.”
-e:oldsailor=thinking
+e:oldsailor=thinking;b=bristol-deck
 
 The Bo’s’n, Tim, had come up with his last words, and now he took Henry’s arm protectingly.
 s=none
 
-“True for you,” he said;
+“True for you,” he said; “but do not let it get back to him that you say such things or even hear them with your ears, or he will be demonstrating the might of God to you with a rope’s end.”
 s=tim;x:tim=;e:tim=serious
-
-“but do not let it get back to him that you say such things or even hear them with your ears, or he will be demonstrating the might of God to you with a rope’s end.”
-e:tim=wary
 
 “He and his God are a hard pair to be getting down on you, and you a boy scrubbing pots in the galley.”
 e:tim=nervous
@@ -1873,29 +1864,23 @@ He learned the short and long haul chanteys, the one quick and nervous and the o
 To his lips came the peculiar, clean swearing of sailors; phrases of filth and blasphemy and horror, washed white by their utter lack of meaning in his mouth.
 
 
-And in the nights he lay back quietly while the men talked of wonders seen and imagined;
-
-
-of mile-long serpents which coiled about ships and crushed and swallowed them, and of turtles so huge that they had trees and streams and whole villages on their backs and only sank once in five hundred years.
+And in the nights he lay back quietly while the men talked of wonders seen and imagined; of mile-long serpents which coiled about ships and crushed and swallowed them, and of turtles so huge that they had trees and streams and whole villages on their backs and only sank once in five hundred years.
 
 
 Under the swinging lamps they told how Finns could whistle up a deadly storm for their revenge; how there were sea-rats that swam to the ships and gnawed holes through the planking until the ships sank.
 
 
 They spoke shudderingly of how one, sighting the dread, slimy kraken, might never see land again for the curse that was on him.
-
+b=bristol-deck-kraken
 
 Water spouts were in their speech, and mooing cows that lived in the sea and suckled their calves like land cows; and ghost ships sailing endlessly about the ocean looking for a lost port, their gear worked by seamen who were bleached skeletons.
-
+b=bristol-deck
 
 And Henry, lying there, reached breathless for their words with his avidity.
 
 
-“On such a night,” Tim stretched himself and said,
+“On such a night,” Tim stretched himself and said, “I know nothing of your big snakes at all, nor have I seen the kraken, God save me! But I’ve a bit of a tale myself if you’ll be listening.”
 s=tim;e:tim=wary
-
-“I know nothing of your big snakes at all, nor have I seen the kraken, God save me! But I’ve a bit of a tale myself if you’ll be listening.”
-
 
 “ ’Twas when I was a boy like this one here, and I sailing in a free ship that tucked about the ocean picking up here and there﻿—sometimes a few black slaves and now and then a gold ring from a Spanish craft that couldn’t help itself﻿—whatever we could get.”
 e:tim=contemplative
@@ -1906,7 +1891,7 @@ e:tim=wary
 “Well, anyway, as I’m telling you, one morning there was a little barque to the starboard, and we wetting sail to run her down; and so we did, too. Spanish, she was, and little enough in her but salt and green hides.”
 e:tim=excited
 
-“But when we turned out the cabin there was a tall, straight woman with black hair to her, and a long white forehead, and the <u>slenderest fingers</u> I ever looked on with my eyes.”<e>The <i>372 Pages</i> superlative.</e>
+“But when we turned out the cabin there was a tall, straight woman with black hair to her, and a long white forehead, and the <u>slenderest fingers</u> I ever looked on with my eyes.”<e>The <a href='https://372pages.com/'>superlative</a>.</e>
 e:tim=contemplative
 
 “So we took her aboard of us and didn’t take the rest. The captain was for leading the woman to the quarter deck alongside of him, when the bo’s’n stepped up.”
@@ -1939,29 +1924,32 @@ e:tim=contemplative
 “You can know there was little enough sleeping that night. Those that did dust off cried and moaned in their sleep; and I need not tell you what that same thing signifies.”
 e:tim=fearful
 
-“The next night, up comes the bo’s’n out of the hole screaming like a mad one, and the hair all turned gray on his head. We did be holding him and petting him awhile and finally he managed to whisper,”
+“The next night, up comes the bo’s’n out of the hole screaming like a mad one, and the hair all turned gray on his head.”
 e:tim=wary
 
+“We did be holding him and petting him awhile and finally he managed to whisper,”
+b=bristol-deck-petting
+
 “ ‘I seen it! Oh, my God, I seen it! There was two long, white, soft-looking bands with slender fingers﻿—and they came through the side and started to ripping the planks off like they were paper. Oh, my God! Save me!’”
-e:tim=fearful
+e:tim=fearful;b=bristol-deck
 
 “Then we felt the ship give a list and start to settling down.”
 e:tim=serious
 
-“Well, three of us came floating ashore on an extra spar, and two of them crazed﻿—poor souls﻿—and wild like cats. I never did be hearing whether any others were saved or not, but I’m thinking not.”
+“Well, three of us came floating ashore on an extra spar, and two of them crazed﻿—poor souls﻿—and wild like cats.”<e><i>—The Narrative of Arthur Gordon Tim</i></e><d><book>Narrative of Arthur Gordon Pym</book></d>
 e:tim=weary
 
-“And that’s the nearest I’ve ever seen with my eyes the things you do be talking of. But they say on clear nights in the Indian Ocean you can be seeing the poor murdered Hindu ghosts chasing the dead da Gama about in the sky.”
+“I never did be hearing whether any others were saved or not, but I’m thinking not. And that’s the nearest I’ve ever seen with my eyes the things you do be talking of.”
 e:tim=contemplative
 
-“And I have heard that these same Hindus are a very unfruitful people to pick out, and you going in for murder.”
+“But they say on clear nights in the Indian Ocean you can be seeing the poor murdered Hindu ghosts chasing the dead da Gama about in the sky. And I have heard that these same Hindus are a very unfruitful people to pick out, and you going in for murder.”
 e:tim=smirking
 
 —
-s=none
+s=none;f:b:bristol-deck=blur(3px)
 
 From the first day, the cook had taken it upon himself to instruct young Henry. The man seemed to crave to give information. It was a wistful instruction, as though he feared every minute to be contradicted.
-b=bristol-deck;f=fade
+b=bristol-deck;f:b:bristol-deck=
 
 He was a gray man, the cook, with sad brown eyes like a dog’s eyes. There was something of a priest about him, and something of a dull lecturer, and something of a thug.
 
